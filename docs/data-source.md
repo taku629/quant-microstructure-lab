@@ -43,8 +43,29 @@ Checked on 2026-12-03/04 from this project's build environment.
   `bookTicker` updates per BTCUSDT day on data.binance.vision in 2023
   (`reports/phase15/data_summary.csv`). A later-regime test on it would
   change the feed and the period at once. Tardis.dev's `book_ticker` type
-  should be the tick-by-tick stream, but it could not be downloaded to
-  check (quota).
+  should be the tick-by-tick stream. It could not be downloaded at first
+  (quota). It was downloaded on 2026-12-28 for BTCUSDT 2024-04-01 (see the
+  next item).
+* **`binance-futures` `book_ticker` is close to tick-by-tick, but thinner
+  than the Binance archive** (measured 2026-12-28).
+  * BTCUSDT 2024-04-01 (107.9 MB, SHA-256 `257214fa…3bc2f2`) has
+    12,837,492 rows.
+  * The gap between consecutive exchange timestamps has a median of 1 ms
+    and a 99th percentile of 98 ms, and 43% of gaps are zero.
+  * Capture minus exchange time has a median of 5.1 ms. No row repeats the
+    previous state.
+  * It has 461,555 mid changes.
+
+  The nearest archive day we could compare is BTCUSDT 2024-03-01 on
+  data.binance.vision. It has 38,973,486 rows and 417,661 mid changes,
+  and 68% of its gaps are zero. Tardis.dev's `book_ticker` for that day
+  could not be downloaded (code 277, wait about 654 h), so the two feeds
+  have **not** been compared on the same day. The counts suggest that
+  `book_ticker` keeps about as many price changes per day, but only about
+  a third of the updates. Size-only updates within the same millisecond
+  seem to be merged. Features that sum over events (OFI) may differ
+  between the two feeds. A later-regime test would need overlap days in
+  both feeds to measure this.
 * `scripts/fetch_tardis_free.py` downloads free files (default:
   `binance-futures` `book_ticker` and `trades`, nine contracts,
   2024-04 … 2026-12). It records each file's SHA-256 in a manifest and
