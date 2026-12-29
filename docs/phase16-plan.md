@@ -1,4 +1,4 @@
-# Phase 16 plan (draft, not final)
+# Phase 16 plan
 
 ## Why this phase
 
@@ -204,4 +204,13 @@ Every other cell is new.
 
 ## Check results
 
-*Draft: the check is running; results will be added here before the plan is final.*
+**Passed: 936 of 936 items identical over all 72 symbol-days**
+(`reports/phase16/check_vs_phase7.csv`; one file per symbol-day in
+`reports/phase16/check/`). Every symbol-day passed all 13 items:
+* grid times and the Phase 7 signal;
+* returns recomputed at 100 ms, 500 ms and 1 s;
+* S0 at 1, 5 and 50 ms and the Phase 7 oracle cell, under both queue
+  models.
+
+The check ran three symbol-days at a time and took about an hour. No
+oracle cell other than Phase 7's has been simulated.

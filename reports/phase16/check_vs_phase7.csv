@@ -1,0 +1,937 @@
+item,identical,symbol,date
+grid times = Phase 7 signal times,True,ADAUSDT,2023-08-01
+Phase 4 ret_100ms = Phase 7 signal ret,True,ADAUSDT,2023-08-01
+recomputed ret_100ms = Phase 4 grid,True,ADAUSDT,2023-08-01
+recomputed ret_500ms = Phase 4 grid,True,ADAUSDT,2023-08-01
+recomputed ret_1000ms = Phase 4 grid,True,ADAUSDT,2023-08-01
+S0 L=1 pessimistic: fills and PnL = Phase 7,True,ADAUSDT,2023-08-01
+S0 L=5 pessimistic: fills and PnL = Phase 7,True,ADAUSDT,2023-08-01
+S0 L=50 pessimistic: fills and PnL = Phase 7,True,ADAUSDT,2023-08-01
+oracle L=5 pessimistic: fills and PnL = Phase 7,True,ADAUSDT,2023-08-01
+S0 L=1 proportional: fills and PnL = Phase 7,True,ADAUSDT,2023-08-01
+S0 L=5 proportional: fills and PnL = Phase 7,True,ADAUSDT,2023-08-01
+S0 L=50 proportional: fills and PnL = Phase 7,True,ADAUSDT,2023-08-01
+oracle L=5 proportional: fills and PnL = Phase 7,True,ADAUSDT,2023-08-01
+grid times = Phase 7 signal times,True,ADAUSDT,2023-09-01
+Phase 4 ret_100ms = Phase 7 signal ret,True,ADAUSDT,2023-09-01
+recomputed ret_100ms = Phase 4 grid,True,ADAUSDT,2023-09-01
+recomputed ret_500ms = Phase 4 grid,True,ADAUSDT,2023-09-01
+recomputed ret_1000ms = Phase 4 grid,True,ADAUSDT,2023-09-01
+S0 L=1 pessimistic: fills and PnL = Phase 7,True,ADAUSDT,2023-09-01
+S0 L=5 pessimistic: fills and PnL = Phase 7,True,ADAUSDT,2023-09-01
+S0 L=50 pessimistic: fills and PnL = Phase 7,True,ADAUSDT,2023-09-01
+oracle L=5 pessimistic: fills and PnL = Phase 7,True,ADAUSDT,2023-09-01
+S0 L=1 proportional: fills and PnL = Phase 7,True,ADAUSDT,2023-09-01
+S0 L=5 proportional: fills and PnL = Phase 7,True,ADAUSDT,2023-09-01
+S0 L=50 proportional: fills and PnL = Phase 7,True,ADAUSDT,2023-09-01
+oracle L=5 proportional: fills and PnL = Phase 7,True,ADAUSDT,2023-09-01
+grid times = Phase 7 signal times,True,ADAUSDT,2023-10-01
+Phase 4 ret_100ms = Phase 7 signal ret,True,ADAUSDT,2023-10-01
+recomputed ret_100ms = Phase 4 grid,True,ADAUSDT,2023-10-01
+recomputed ret_500ms = Phase 4 grid,True,ADAUSDT,2023-10-01
+recomputed ret_1000ms = Phase 4 grid,True,ADAUSDT,2023-10-01
+S0 L=1 pessimistic: fills and PnL = Phase 7,True,ADAUSDT,2023-10-01
+S0 L=5 pessimistic: fills and PnL = Phase 7,True,ADAUSDT,2023-10-01
+S0 L=50 pessimistic: fills and PnL = Phase 7,True,ADAUSDT,2023-10-01
+oracle L=5 pessimistic: fills and PnL = Phase 7,True,ADAUSDT,2023-10-01
+S0 L=1 proportional: fills and PnL = Phase 7,True,ADAUSDT,2023-10-01
+S0 L=5 proportional: fills and PnL = Phase 7,True,ADAUSDT,2023-10-01
+S0 L=50 proportional: fills and PnL = Phase 7,True,ADAUSDT,2023-10-01
+oracle L=5 proportional: fills and PnL = Phase 7,True,ADAUSDT,2023-10-01
+grid times = Phase 7 signal times,True,ADAUSDT,2023-11-01
+Phase 4 ret_100ms = Phase 7 signal ret,True,ADAUSDT,2023-11-01
+recomputed ret_100ms = Phase 4 grid,True,ADAUSDT,2023-11-01
+recomputed ret_500ms = Phase 4 grid,True,ADAUSDT,2023-11-01
+recomputed ret_1000ms = Phase 4 grid,True,ADAUSDT,2023-11-01
+S0 L=1 pessimistic: fills and PnL = Phase 7,True,ADAUSDT,2023-11-01
+S0 L=5 pessimistic: fills and PnL = Phase 7,True,ADAUSDT,2023-11-01
+S0 L=50 pessimistic: fills and PnL = Phase 7,True,ADAUSDT,2023-11-01
+oracle L=5 pessimistic: fills and PnL = Phase 7,True,ADAUSDT,2023-11-01
+S0 L=1 proportional: fills and PnL = Phase 7,True,ADAUSDT,2023-11-01
+S0 L=5 proportional: fills and PnL = Phase 7,True,ADAUSDT,2023-11-01
+S0 L=50 proportional: fills and PnL = Phase 7,True,ADAUSDT,2023-11-01
+oracle L=5 proportional: fills and PnL = Phase 7,True,ADAUSDT,2023-11-01
+grid times = Phase 7 signal times,True,ADAUSDT,2023-12-01
+Phase 4 ret_100ms = Phase 7 signal ret,True,ADAUSDT,2023-12-01
+recomputed ret_100ms = Phase 4 grid,True,ADAUSDT,2023-12-01
+recomputed ret_500ms = Phase 4 grid,True,ADAUSDT,2023-12-01
+recomputed ret_1000ms = Phase 4 grid,True,ADAUSDT,2023-12-01
+S0 L=1 pessimistic: fills and PnL = Phase 7,True,ADAUSDT,2023-12-01
+S0 L=5 pessimistic: fills and PnL = Phase 7,True,ADAUSDT,2023-12-01
+S0 L=50 pessimistic: fills and PnL = Phase 7,True,ADAUSDT,2023-12-01
+oracle L=5 pessimistic: fills and PnL = Phase 7,True,ADAUSDT,2023-12-01
+S0 L=1 proportional: fills and PnL = Phase 7,True,ADAUSDT,2023-12-01
+S0 L=5 proportional: fills and PnL = Phase 7,True,ADAUSDT,2023-12-01
+S0 L=50 proportional: fills and PnL = Phase 7,True,ADAUSDT,2023-12-01
+oracle L=5 proportional: fills and PnL = Phase 7,True,ADAUSDT,2023-12-01
+grid times = Phase 7 signal times,True,ADAUSDT,2024-01-01
+Phase 4 ret_100ms = Phase 7 signal ret,True,ADAUSDT,2024-01-01
+recomputed ret_100ms = Phase 4 grid,True,ADAUSDT,2024-01-01
+recomputed ret_500ms = Phase 4 grid,True,ADAUSDT,2024-01-01
+recomputed ret_1000ms = Phase 4 grid,True,ADAUSDT,2024-01-01
+S0 L=1 pessimistic: fills and PnL = Phase 7,True,ADAUSDT,2024-01-01
+S0 L=5 pessimistic: fills and PnL = Phase 7,True,ADAUSDT,2024-01-01
+S0 L=50 pessimistic: fills and PnL = Phase 7,True,ADAUSDT,2024-01-01
+oracle L=5 pessimistic: fills and PnL = Phase 7,True,ADAUSDT,2024-01-01
+S0 L=1 proportional: fills and PnL = Phase 7,True,ADAUSDT,2024-01-01
+S0 L=5 proportional: fills and PnL = Phase 7,True,ADAUSDT,2024-01-01
+S0 L=50 proportional: fills and PnL = Phase 7,True,ADAUSDT,2024-01-01
+oracle L=5 proportional: fills and PnL = Phase 7,True,ADAUSDT,2024-01-01
+grid times = Phase 7 signal times,True,ADAUSDT,2024-02-01
+Phase 4 ret_100ms = Phase 7 signal ret,True,ADAUSDT,2024-02-01
+recomputed ret_100ms = Phase 4 grid,True,ADAUSDT,2024-02-01
+recomputed ret_500ms = Phase 4 grid,True,ADAUSDT,2024-02-01
+recomputed ret_1000ms = Phase 4 grid,True,ADAUSDT,2024-02-01
+S0 L=1 pessimistic: fills and PnL = Phase 7,True,ADAUSDT,2024-02-01
+S0 L=5 pessimistic: fills and PnL = Phase 7,True,ADAUSDT,2024-02-01
+S0 L=50 pessimistic: fills and PnL = Phase 7,True,ADAUSDT,2024-02-01
+oracle L=5 pessimistic: fills and PnL = Phase 7,True,ADAUSDT,2024-02-01
+S0 L=1 proportional: fills and PnL = Phase 7,True,ADAUSDT,2024-02-01
+S0 L=5 proportional: fills and PnL = Phase 7,True,ADAUSDT,2024-02-01
+S0 L=50 proportional: fills and PnL = Phase 7,True,ADAUSDT,2024-02-01
+oracle L=5 proportional: fills and PnL = Phase 7,True,ADAUSDT,2024-02-01
+grid times = Phase 7 signal times,True,ADAUSDT,2024-03-01
+Phase 4 ret_100ms = Phase 7 signal ret,True,ADAUSDT,2024-03-01
+recomputed ret_100ms = Phase 4 grid,True,ADAUSDT,2024-03-01
+recomputed ret_500ms = Phase 4 grid,True,ADAUSDT,2024-03-01
+recomputed ret_1000ms = Phase 4 grid,True,ADAUSDT,2024-03-01
+S0 L=1 pessimistic: fills and PnL = Phase 7,True,ADAUSDT,2024-03-01
+S0 L=5 pessimistic: fills and PnL = Phase 7,True,ADAUSDT,2024-03-01
+S0 L=50 pessimistic: fills and PnL = Phase 7,True,ADAUSDT,2024-03-01
+oracle L=5 pessimistic: fills and PnL = Phase 7,True,ADAUSDT,2024-03-01
+S0 L=1 proportional: fills and PnL = Phase 7,True,ADAUSDT,2024-03-01
+S0 L=5 proportional: fills and PnL = Phase 7,True,ADAUSDT,2024-03-01
+S0 L=50 proportional: fills and PnL = Phase 7,True,ADAUSDT,2024-03-01
+oracle L=5 proportional: fills and PnL = Phase 7,True,ADAUSDT,2024-03-01
+grid times = Phase 7 signal times,True,BNBUSDT,2023-08-01
+Phase 4 ret_100ms = Phase 7 signal ret,True,BNBUSDT,2023-08-01
+recomputed ret_100ms = Phase 4 grid,True,BNBUSDT,2023-08-01
+recomputed ret_500ms = Phase 4 grid,True,BNBUSDT,2023-08-01
+recomputed ret_1000ms = Phase 4 grid,True,BNBUSDT,2023-08-01
+S0 L=1 pessimistic: fills and PnL = Phase 7,True,BNBUSDT,2023-08-01
+S0 L=5 pessimistic: fills and PnL = Phase 7,True,BNBUSDT,2023-08-01
+S0 L=50 pessimistic: fills and PnL = Phase 7,True,BNBUSDT,2023-08-01
+oracle L=5 pessimistic: fills and PnL = Phase 7,True,BNBUSDT,2023-08-01
+S0 L=1 proportional: fills and PnL = Phase 7,True,BNBUSDT,2023-08-01
+S0 L=5 proportional: fills and PnL = Phase 7,True,BNBUSDT,2023-08-01
+S0 L=50 proportional: fills and PnL = Phase 7,True,BNBUSDT,2023-08-01
+oracle L=5 proportional: fills and PnL = Phase 7,True,BNBUSDT,2023-08-01
+grid times = Phase 7 signal times,True,BNBUSDT,2023-09-01
+Phase 4 ret_100ms = Phase 7 signal ret,True,BNBUSDT,2023-09-01
+recomputed ret_100ms = Phase 4 grid,True,BNBUSDT,2023-09-01
+recomputed ret_500ms = Phase 4 grid,True,BNBUSDT,2023-09-01
+recomputed ret_1000ms = Phase 4 grid,True,BNBUSDT,2023-09-01
+S0 L=1 pessimistic: fills and PnL = Phase 7,True,BNBUSDT,2023-09-01
+S0 L=5 pessimistic: fills and PnL = Phase 7,True,BNBUSDT,2023-09-01
+S0 L=50 pessimistic: fills and PnL = Phase 7,True,BNBUSDT,2023-09-01
+oracle L=5 pessimistic: fills and PnL = Phase 7,True,BNBUSDT,2023-09-01
+S0 L=1 proportional: fills and PnL = Phase 7,True,BNBUSDT,2023-09-01
+S0 L=5 proportional: fills and PnL = Phase 7,True,BNBUSDT,2023-09-01
+S0 L=50 proportional: fills and PnL = Phase 7,True,BNBUSDT,2023-09-01
+oracle L=5 proportional: fills and PnL = Phase 7,True,BNBUSDT,2023-09-01
+grid times = Phase 7 signal times,True,BNBUSDT,2023-10-01
+Phase 4 ret_100ms = Phase 7 signal ret,True,BNBUSDT,2023-10-01
+recomputed ret_100ms = Phase 4 grid,True,BNBUSDT,2023-10-01
+recomputed ret_500ms = Phase 4 grid,True,BNBUSDT,2023-10-01
+recomputed ret_1000ms = Phase 4 grid,True,BNBUSDT,2023-10-01
+S0 L=1 pessimistic: fills and PnL = Phase 7,True,BNBUSDT,2023-10-01
+S0 L=5 pessimistic: fills and PnL = Phase 7,True,BNBUSDT,2023-10-01
+S0 L=50 pessimistic: fills and PnL = Phase 7,True,BNBUSDT,2023-10-01
+oracle L=5 pessimistic: fills and PnL = Phase 7,True,BNBUSDT,2023-10-01
+S0 L=1 proportional: fills and PnL = Phase 7,True,BNBUSDT,2023-10-01
+S0 L=5 proportional: fills and PnL = Phase 7,True,BNBUSDT,2023-10-01
+S0 L=50 proportional: fills and PnL = Phase 7,True,BNBUSDT,2023-10-01
+oracle L=5 proportional: fills and PnL = Phase 7,True,BNBUSDT,2023-10-01
+grid times = Phase 7 signal times,True,BNBUSDT,2023-11-01
+Phase 4 ret_100ms = Phase 7 signal ret,True,BNBUSDT,2023-11-01
+recomputed ret_100ms = Phase 4 grid,True,BNBUSDT,2023-11-01
+recomputed ret_500ms = Phase 4 grid,True,BNBUSDT,2023-11-01
+recomputed ret_1000ms = Phase 4 grid,True,BNBUSDT,2023-11-01
+S0 L=1 pessimistic: fills and PnL = Phase 7,True,BNBUSDT,2023-11-01
+S0 L=5 pessimistic: fills and PnL = Phase 7,True,BNBUSDT,2023-11-01
+S0 L=50 pessimistic: fills and PnL = Phase 7,True,BNBUSDT,2023-11-01
+oracle L=5 pessimistic: fills and PnL = Phase 7,True,BNBUSDT,2023-11-01
+S0 L=1 proportional: fills and PnL = Phase 7,True,BNBUSDT,2023-11-01
+S0 L=5 proportional: fills and PnL = Phase 7,True,BNBUSDT,2023-11-01
+S0 L=50 proportional: fills and PnL = Phase 7,True,BNBUSDT,2023-11-01
+oracle L=5 proportional: fills and PnL = Phase 7,True,BNBUSDT,2023-11-01
+grid times = Phase 7 signal times,True,BNBUSDT,2023-12-01
+Phase 4 ret_100ms = Phase 7 signal ret,True,BNBUSDT,2023-12-01
+recomputed ret_100ms = Phase 4 grid,True,BNBUSDT,2023-12-01
+recomputed ret_500ms = Phase 4 grid,True,BNBUSDT,2023-12-01
+recomputed ret_1000ms = Phase 4 grid,True,BNBUSDT,2023-12-01
+S0 L=1 pessimistic: fills and PnL = Phase 7,True,BNBUSDT,2023-12-01
+S0 L=5 pessimistic: fills and PnL = Phase 7,True,BNBUSDT,2023-12-01
+S0 L=50 pessimistic: fills and PnL = Phase 7,True,BNBUSDT,2023-12-01
+oracle L=5 pessimistic: fills and PnL = Phase 7,True,BNBUSDT,2023-12-01
+S0 L=1 proportional: fills and PnL = Phase 7,True,BNBUSDT,2023-12-01
+S0 L=5 proportional: fills and PnL = Phase 7,True,BNBUSDT,2023-12-01
+S0 L=50 proportional: fills and PnL = Phase 7,True,BNBUSDT,2023-12-01
+oracle L=5 proportional: fills and PnL = Phase 7,True,BNBUSDT,2023-12-01
+grid times = Phase 7 signal times,True,BNBUSDT,2024-01-01
+Phase 4 ret_100ms = Phase 7 signal ret,True,BNBUSDT,2024-01-01
+recomputed ret_100ms = Phase 4 grid,True,BNBUSDT,2024-01-01
+recomputed ret_500ms = Phase 4 grid,True,BNBUSDT,2024-01-01
+recomputed ret_1000ms = Phase 4 grid,True,BNBUSDT,2024-01-01
+S0 L=1 pessimistic: fills and PnL = Phase 7,True,BNBUSDT,2024-01-01
+S0 L=5 pessimistic: fills and PnL = Phase 7,True,BNBUSDT,2024-01-01
+S0 L=50 pessimistic: fills and PnL = Phase 7,True,BNBUSDT,2024-01-01
+oracle L=5 pessimistic: fills and PnL = Phase 7,True,BNBUSDT,2024-01-01
+S0 L=1 proportional: fills and PnL = Phase 7,True,BNBUSDT,2024-01-01
+S0 L=5 proportional: fills and PnL = Phase 7,True,BNBUSDT,2024-01-01
+S0 L=50 proportional: fills and PnL = Phase 7,True,BNBUSDT,2024-01-01
+oracle L=5 proportional: fills and PnL = Phase 7,True,BNBUSDT,2024-01-01
+grid times = Phase 7 signal times,True,BNBUSDT,2024-02-01
+Phase 4 ret_100ms = Phase 7 signal ret,True,BNBUSDT,2024-02-01
+recomputed ret_100ms = Phase 4 grid,True,BNBUSDT,2024-02-01
+recomputed ret_500ms = Phase 4 grid,True,BNBUSDT,2024-02-01
+recomputed ret_1000ms = Phase 4 grid,True,BNBUSDT,2024-02-01
+S0 L=1 pessimistic: fills and PnL = Phase 7,True,BNBUSDT,2024-02-01
+S0 L=5 pessimistic: fills and PnL = Phase 7,True,BNBUSDT,2024-02-01
+S0 L=50 pessimistic: fills and PnL = Phase 7,True,BNBUSDT,2024-02-01
+oracle L=5 pessimistic: fills and PnL = Phase 7,True,BNBUSDT,2024-02-01
+S0 L=1 proportional: fills and PnL = Phase 7,True,BNBUSDT,2024-02-01
+S0 L=5 proportional: fills and PnL = Phase 7,True,BNBUSDT,2024-02-01
+S0 L=50 proportional: fills and PnL = Phase 7,True,BNBUSDT,2024-02-01
+oracle L=5 proportional: fills and PnL = Phase 7,True,BNBUSDT,2024-02-01
+grid times = Phase 7 signal times,True,BNBUSDT,2024-03-01
+Phase 4 ret_100ms = Phase 7 signal ret,True,BNBUSDT,2024-03-01
+recomputed ret_100ms = Phase 4 grid,True,BNBUSDT,2024-03-01
+recomputed ret_500ms = Phase 4 grid,True,BNBUSDT,2024-03-01
+recomputed ret_1000ms = Phase 4 grid,True,BNBUSDT,2024-03-01
+S0 L=1 pessimistic: fills and PnL = Phase 7,True,BNBUSDT,2024-03-01
+S0 L=5 pessimistic: fills and PnL = Phase 7,True,BNBUSDT,2024-03-01
+S0 L=50 pessimistic: fills and PnL = Phase 7,True,BNBUSDT,2024-03-01
+oracle L=5 pessimistic: fills and PnL = Phase 7,True,BNBUSDT,2024-03-01
+S0 L=1 proportional: fills and PnL = Phase 7,True,BNBUSDT,2024-03-01
+S0 L=5 proportional: fills and PnL = Phase 7,True,BNBUSDT,2024-03-01
+S0 L=50 proportional: fills and PnL = Phase 7,True,BNBUSDT,2024-03-01
+oracle L=5 proportional: fills and PnL = Phase 7,True,BNBUSDT,2024-03-01
+grid times = Phase 7 signal times,True,BTCUSDT,2023-08-01
+Phase 4 ret_100ms = Phase 7 signal ret,True,BTCUSDT,2023-08-01
+recomputed ret_100ms = Phase 4 grid,True,BTCUSDT,2023-08-01
+recomputed ret_500ms = Phase 4 grid,True,BTCUSDT,2023-08-01
+recomputed ret_1000ms = Phase 4 grid,True,BTCUSDT,2023-08-01
+S0 L=1 pessimistic: fills and PnL = Phase 7,True,BTCUSDT,2023-08-01
+S0 L=5 pessimistic: fills and PnL = Phase 7,True,BTCUSDT,2023-08-01
+S0 L=50 pessimistic: fills and PnL = Phase 7,True,BTCUSDT,2023-08-01
+oracle L=5 pessimistic: fills and PnL = Phase 7,True,BTCUSDT,2023-08-01
+S0 L=1 proportional: fills and PnL = Phase 7,True,BTCUSDT,2023-08-01
+S0 L=5 proportional: fills and PnL = Phase 7,True,BTCUSDT,2023-08-01
+S0 L=50 proportional: fills and PnL = Phase 7,True,BTCUSDT,2023-08-01
+oracle L=5 proportional: fills and PnL = Phase 7,True,BTCUSDT,2023-08-01
+grid times = Phase 7 signal times,True,BTCUSDT,2023-09-01
+Phase 4 ret_100ms = Phase 7 signal ret,True,BTCUSDT,2023-09-01
+recomputed ret_100ms = Phase 4 grid,True,BTCUSDT,2023-09-01
+recomputed ret_500ms = Phase 4 grid,True,BTCUSDT,2023-09-01
+recomputed ret_1000ms = Phase 4 grid,True,BTCUSDT,2023-09-01
+S0 L=1 pessimistic: fills and PnL = Phase 7,True,BTCUSDT,2023-09-01
+S0 L=5 pessimistic: fills and PnL = Phase 7,True,BTCUSDT,2023-09-01
+S0 L=50 pessimistic: fills and PnL = Phase 7,True,BTCUSDT,2023-09-01
+oracle L=5 pessimistic: fills and PnL = Phase 7,True,BTCUSDT,2023-09-01
+S0 L=1 proportional: fills and PnL = Phase 7,True,BTCUSDT,2023-09-01
+S0 L=5 proportional: fills and PnL = Phase 7,True,BTCUSDT,2023-09-01
+S0 L=50 proportional: fills and PnL = Phase 7,True,BTCUSDT,2023-09-01
+oracle L=5 proportional: fills and PnL = Phase 7,True,BTCUSDT,2023-09-01
+grid times = Phase 7 signal times,True,BTCUSDT,2023-10-01
+Phase 4 ret_100ms = Phase 7 signal ret,True,BTCUSDT,2023-10-01
+recomputed ret_100ms = Phase 4 grid,True,BTCUSDT,2023-10-01
+recomputed ret_500ms = Phase 4 grid,True,BTCUSDT,2023-10-01
+recomputed ret_1000ms = Phase 4 grid,True,BTCUSDT,2023-10-01
+S0 L=1 pessimistic: fills and PnL = Phase 7,True,BTCUSDT,2023-10-01
+S0 L=5 pessimistic: fills and PnL = Phase 7,True,BTCUSDT,2023-10-01
+S0 L=50 pessimistic: fills and PnL = Phase 7,True,BTCUSDT,2023-10-01
+oracle L=5 pessimistic: fills and PnL = Phase 7,True,BTCUSDT,2023-10-01
+S0 L=1 proportional: fills and PnL = Phase 7,True,BTCUSDT,2023-10-01
+S0 L=5 proportional: fills and PnL = Phase 7,True,BTCUSDT,2023-10-01
+S0 L=50 proportional: fills and PnL = Phase 7,True,BTCUSDT,2023-10-01
+oracle L=5 proportional: fills and PnL = Phase 7,True,BTCUSDT,2023-10-01
+grid times = Phase 7 signal times,True,BTCUSDT,2023-11-01
+Phase 4 ret_100ms = Phase 7 signal ret,True,BTCUSDT,2023-11-01
+recomputed ret_100ms = Phase 4 grid,True,BTCUSDT,2023-11-01
+recomputed ret_500ms = Phase 4 grid,True,BTCUSDT,2023-11-01
+recomputed ret_1000ms = Phase 4 grid,True,BTCUSDT,2023-11-01
+S0 L=1 pessimistic: fills and PnL = Phase 7,True,BTCUSDT,2023-11-01
+S0 L=5 pessimistic: fills and PnL = Phase 7,True,BTCUSDT,2023-11-01
+S0 L=50 pessimistic: fills and PnL = Phase 7,True,BTCUSDT,2023-11-01
+oracle L=5 pessimistic: fills and PnL = Phase 7,True,BTCUSDT,2023-11-01
+S0 L=1 proportional: fills and PnL = Phase 7,True,BTCUSDT,2023-11-01
+S0 L=5 proportional: fills and PnL = Phase 7,True,BTCUSDT,2023-11-01
+S0 L=50 proportional: fills and PnL = Phase 7,True,BTCUSDT,2023-11-01
+oracle L=5 proportional: fills and PnL = Phase 7,True,BTCUSDT,2023-11-01
+grid times = Phase 7 signal times,True,BTCUSDT,2023-12-01
+Phase 4 ret_100ms = Phase 7 signal ret,True,BTCUSDT,2023-12-01
+recomputed ret_100ms = Phase 4 grid,True,BTCUSDT,2023-12-01
+recomputed ret_500ms = Phase 4 grid,True,BTCUSDT,2023-12-01
+recomputed ret_1000ms = Phase 4 grid,True,BTCUSDT,2023-12-01
+S0 L=1 pessimistic: fills and PnL = Phase 7,True,BTCUSDT,2023-12-01
+S0 L=5 pessimistic: fills and PnL = Phase 7,True,BTCUSDT,2023-12-01
+S0 L=50 pessimistic: fills and PnL = Phase 7,True,BTCUSDT,2023-12-01
+oracle L=5 pessimistic: fills and PnL = Phase 7,True,BTCUSDT,2023-12-01
+S0 L=1 proportional: fills and PnL = Phase 7,True,BTCUSDT,2023-12-01
+S0 L=5 proportional: fills and PnL = Phase 7,True,BTCUSDT,2023-12-01
+S0 L=50 proportional: fills and PnL = Phase 7,True,BTCUSDT,2023-12-01
+oracle L=5 proportional: fills and PnL = Phase 7,True,BTCUSDT,2023-12-01
+grid times = Phase 7 signal times,True,BTCUSDT,2024-01-01
+Phase 4 ret_100ms = Phase 7 signal ret,True,BTCUSDT,2024-01-01
+recomputed ret_100ms = Phase 4 grid,True,BTCUSDT,2024-01-01
+recomputed ret_500ms = Phase 4 grid,True,BTCUSDT,2024-01-01
+recomputed ret_1000ms = Phase 4 grid,True,BTCUSDT,2024-01-01
+S0 L=1 pessimistic: fills and PnL = Phase 7,True,BTCUSDT,2024-01-01
+S0 L=5 pessimistic: fills and PnL = Phase 7,True,BTCUSDT,2024-01-01
+S0 L=50 pessimistic: fills and PnL = Phase 7,True,BTCUSDT,2024-01-01
+oracle L=5 pessimistic: fills and PnL = Phase 7,True,BTCUSDT,2024-01-01
+S0 L=1 proportional: fills and PnL = Phase 7,True,BTCUSDT,2024-01-01
+S0 L=5 proportional: fills and PnL = Phase 7,True,BTCUSDT,2024-01-01
+S0 L=50 proportional: fills and PnL = Phase 7,True,BTCUSDT,2024-01-01
+oracle L=5 proportional: fills and PnL = Phase 7,True,BTCUSDT,2024-01-01
+grid times = Phase 7 signal times,True,BTCUSDT,2024-02-01
+Phase 4 ret_100ms = Phase 7 signal ret,True,BTCUSDT,2024-02-01
+recomputed ret_100ms = Phase 4 grid,True,BTCUSDT,2024-02-01
+recomputed ret_500ms = Phase 4 grid,True,BTCUSDT,2024-02-01
+recomputed ret_1000ms = Phase 4 grid,True,BTCUSDT,2024-02-01
+S0 L=1 pessimistic: fills and PnL = Phase 7,True,BTCUSDT,2024-02-01
+S0 L=5 pessimistic: fills and PnL = Phase 7,True,BTCUSDT,2024-02-01
+S0 L=50 pessimistic: fills and PnL = Phase 7,True,BTCUSDT,2024-02-01
+oracle L=5 pessimistic: fills and PnL = Phase 7,True,BTCUSDT,2024-02-01
+S0 L=1 proportional: fills and PnL = Phase 7,True,BTCUSDT,2024-02-01
+S0 L=5 proportional: fills and PnL = Phase 7,True,BTCUSDT,2024-02-01
+S0 L=50 proportional: fills and PnL = Phase 7,True,BTCUSDT,2024-02-01
+oracle L=5 proportional: fills and PnL = Phase 7,True,BTCUSDT,2024-02-01
+grid times = Phase 7 signal times,True,BTCUSDT,2024-03-01
+Phase 4 ret_100ms = Phase 7 signal ret,True,BTCUSDT,2024-03-01
+recomputed ret_100ms = Phase 4 grid,True,BTCUSDT,2024-03-01
+recomputed ret_500ms = Phase 4 grid,True,BTCUSDT,2024-03-01
+recomputed ret_1000ms = Phase 4 grid,True,BTCUSDT,2024-03-01
+S0 L=1 pessimistic: fills and PnL = Phase 7,True,BTCUSDT,2024-03-01
+S0 L=5 pessimistic: fills and PnL = Phase 7,True,BTCUSDT,2024-03-01
+S0 L=50 pessimistic: fills and PnL = Phase 7,True,BTCUSDT,2024-03-01
+oracle L=5 pessimistic: fills and PnL = Phase 7,True,BTCUSDT,2024-03-01
+S0 L=1 proportional: fills and PnL = Phase 7,True,BTCUSDT,2024-03-01
+S0 L=5 proportional: fills and PnL = Phase 7,True,BTCUSDT,2024-03-01
+S0 L=50 proportional: fills and PnL = Phase 7,True,BTCUSDT,2024-03-01
+oracle L=5 proportional: fills and PnL = Phase 7,True,BTCUSDT,2024-03-01
+grid times = Phase 7 signal times,True,DOGEUSDT,2023-08-01
+Phase 4 ret_100ms = Phase 7 signal ret,True,DOGEUSDT,2023-08-01
+recomputed ret_100ms = Phase 4 grid,True,DOGEUSDT,2023-08-01
+recomputed ret_500ms = Phase 4 grid,True,DOGEUSDT,2023-08-01
+recomputed ret_1000ms = Phase 4 grid,True,DOGEUSDT,2023-08-01
+S0 L=1 pessimistic: fills and PnL = Phase 7,True,DOGEUSDT,2023-08-01
+S0 L=5 pessimistic: fills and PnL = Phase 7,True,DOGEUSDT,2023-08-01
+S0 L=50 pessimistic: fills and PnL = Phase 7,True,DOGEUSDT,2023-08-01
+oracle L=5 pessimistic: fills and PnL = Phase 7,True,DOGEUSDT,2023-08-01
+S0 L=1 proportional: fills and PnL = Phase 7,True,DOGEUSDT,2023-08-01
+S0 L=5 proportional: fills and PnL = Phase 7,True,DOGEUSDT,2023-08-01
+S0 L=50 proportional: fills and PnL = Phase 7,True,DOGEUSDT,2023-08-01
+oracle L=5 proportional: fills and PnL = Phase 7,True,DOGEUSDT,2023-08-01
+grid times = Phase 7 signal times,True,DOGEUSDT,2023-09-01
+Phase 4 ret_100ms = Phase 7 signal ret,True,DOGEUSDT,2023-09-01
+recomputed ret_100ms = Phase 4 grid,True,DOGEUSDT,2023-09-01
+recomputed ret_500ms = Phase 4 grid,True,DOGEUSDT,2023-09-01
+recomputed ret_1000ms = Phase 4 grid,True,DOGEUSDT,2023-09-01
+S0 L=1 pessimistic: fills and PnL = Phase 7,True,DOGEUSDT,2023-09-01
+S0 L=5 pessimistic: fills and PnL = Phase 7,True,DOGEUSDT,2023-09-01
+S0 L=50 pessimistic: fills and PnL = Phase 7,True,DOGEUSDT,2023-09-01
+oracle L=5 pessimistic: fills and PnL = Phase 7,True,DOGEUSDT,2023-09-01
+S0 L=1 proportional: fills and PnL = Phase 7,True,DOGEUSDT,2023-09-01
+S0 L=5 proportional: fills and PnL = Phase 7,True,DOGEUSDT,2023-09-01
+S0 L=50 proportional: fills and PnL = Phase 7,True,DOGEUSDT,2023-09-01
+oracle L=5 proportional: fills and PnL = Phase 7,True,DOGEUSDT,2023-09-01
+grid times = Phase 7 signal times,True,DOGEUSDT,2023-10-01
+Phase 4 ret_100ms = Phase 7 signal ret,True,DOGEUSDT,2023-10-01
+recomputed ret_100ms = Phase 4 grid,True,DOGEUSDT,2023-10-01
+recomputed ret_500ms = Phase 4 grid,True,DOGEUSDT,2023-10-01
+recomputed ret_1000ms = Phase 4 grid,True,DOGEUSDT,2023-10-01
+S0 L=1 pessimistic: fills and PnL = Phase 7,True,DOGEUSDT,2023-10-01
+S0 L=5 pessimistic: fills and PnL = Phase 7,True,DOGEUSDT,2023-10-01
+S0 L=50 pessimistic: fills and PnL = Phase 7,True,DOGEUSDT,2023-10-01
+oracle L=5 pessimistic: fills and PnL = Phase 7,True,DOGEUSDT,2023-10-01
+S0 L=1 proportional: fills and PnL = Phase 7,True,DOGEUSDT,2023-10-01
+S0 L=5 proportional: fills and PnL = Phase 7,True,DOGEUSDT,2023-10-01
+S0 L=50 proportional: fills and PnL = Phase 7,True,DOGEUSDT,2023-10-01
+oracle L=5 proportional: fills and PnL = Phase 7,True,DOGEUSDT,2023-10-01
+grid times = Phase 7 signal times,True,DOGEUSDT,2023-11-01
+Phase 4 ret_100ms = Phase 7 signal ret,True,DOGEUSDT,2023-11-01
+recomputed ret_100ms = Phase 4 grid,True,DOGEUSDT,2023-11-01
+recomputed ret_500ms = Phase 4 grid,True,DOGEUSDT,2023-11-01
+recomputed ret_1000ms = Phase 4 grid,True,DOGEUSDT,2023-11-01
+S0 L=1 pessimistic: fills and PnL = Phase 7,True,DOGEUSDT,2023-11-01
+S0 L=5 pessimistic: fills and PnL = Phase 7,True,DOGEUSDT,2023-11-01
+S0 L=50 pessimistic: fills and PnL = Phase 7,True,DOGEUSDT,2023-11-01
+oracle L=5 pessimistic: fills and PnL = Phase 7,True,DOGEUSDT,2023-11-01
+S0 L=1 proportional: fills and PnL = Phase 7,True,DOGEUSDT,2023-11-01
+S0 L=5 proportional: fills and PnL = Phase 7,True,DOGEUSDT,2023-11-01
+S0 L=50 proportional: fills and PnL = Phase 7,True,DOGEUSDT,2023-11-01
+oracle L=5 proportional: fills and PnL = Phase 7,True,DOGEUSDT,2023-11-01
+grid times = Phase 7 signal times,True,DOGEUSDT,2023-12-01
+Phase 4 ret_100ms = Phase 7 signal ret,True,DOGEUSDT,2023-12-01
+recomputed ret_100ms = Phase 4 grid,True,DOGEUSDT,2023-12-01
+recomputed ret_500ms = Phase 4 grid,True,DOGEUSDT,2023-12-01
+recomputed ret_1000ms = Phase 4 grid,True,DOGEUSDT,2023-12-01
+S0 L=1 pessimistic: fills and PnL = Phase 7,True,DOGEUSDT,2023-12-01
+S0 L=5 pessimistic: fills and PnL = Phase 7,True,DOGEUSDT,2023-12-01
+S0 L=50 pessimistic: fills and PnL = Phase 7,True,DOGEUSDT,2023-12-01
+oracle L=5 pessimistic: fills and PnL = Phase 7,True,DOGEUSDT,2023-12-01
+S0 L=1 proportional: fills and PnL = Phase 7,True,DOGEUSDT,2023-12-01
+S0 L=5 proportional: fills and PnL = Phase 7,True,DOGEUSDT,2023-12-01
+S0 L=50 proportional: fills and PnL = Phase 7,True,DOGEUSDT,2023-12-01
+oracle L=5 proportional: fills and PnL = Phase 7,True,DOGEUSDT,2023-12-01
+grid times = Phase 7 signal times,True,DOGEUSDT,2024-01-01
+Phase 4 ret_100ms = Phase 7 signal ret,True,DOGEUSDT,2024-01-01
+recomputed ret_100ms = Phase 4 grid,True,DOGEUSDT,2024-01-01
+recomputed ret_500ms = Phase 4 grid,True,DOGEUSDT,2024-01-01
+recomputed ret_1000ms = Phase 4 grid,True,DOGEUSDT,2024-01-01
+S0 L=1 pessimistic: fills and PnL = Phase 7,True,DOGEUSDT,2024-01-01
+S0 L=5 pessimistic: fills and PnL = Phase 7,True,DOGEUSDT,2024-01-01
+S0 L=50 pessimistic: fills and PnL = Phase 7,True,DOGEUSDT,2024-01-01
+oracle L=5 pessimistic: fills and PnL = Phase 7,True,DOGEUSDT,2024-01-01
+S0 L=1 proportional: fills and PnL = Phase 7,True,DOGEUSDT,2024-01-01
+S0 L=5 proportional: fills and PnL = Phase 7,True,DOGEUSDT,2024-01-01
+S0 L=50 proportional: fills and PnL = Phase 7,True,DOGEUSDT,2024-01-01
+oracle L=5 proportional: fills and PnL = Phase 7,True,DOGEUSDT,2024-01-01
+grid times = Phase 7 signal times,True,DOGEUSDT,2024-02-01
+Phase 4 ret_100ms = Phase 7 signal ret,True,DOGEUSDT,2024-02-01
+recomputed ret_100ms = Phase 4 grid,True,DOGEUSDT,2024-02-01
+recomputed ret_500ms = Phase 4 grid,True,DOGEUSDT,2024-02-01
+recomputed ret_1000ms = Phase 4 grid,True,DOGEUSDT,2024-02-01
+S0 L=1 pessimistic: fills and PnL = Phase 7,True,DOGEUSDT,2024-02-01
+S0 L=5 pessimistic: fills and PnL = Phase 7,True,DOGEUSDT,2024-02-01
+S0 L=50 pessimistic: fills and PnL = Phase 7,True,DOGEUSDT,2024-02-01
+oracle L=5 pessimistic: fills and PnL = Phase 7,True,DOGEUSDT,2024-02-01
+S0 L=1 proportional: fills and PnL = Phase 7,True,DOGEUSDT,2024-02-01
+S0 L=5 proportional: fills and PnL = Phase 7,True,DOGEUSDT,2024-02-01
+S0 L=50 proportional: fills and PnL = Phase 7,True,DOGEUSDT,2024-02-01
+oracle L=5 proportional: fills and PnL = Phase 7,True,DOGEUSDT,2024-02-01
+grid times = Phase 7 signal times,True,DOGEUSDT,2024-03-01
+Phase 4 ret_100ms = Phase 7 signal ret,True,DOGEUSDT,2024-03-01
+recomputed ret_100ms = Phase 4 grid,True,DOGEUSDT,2024-03-01
+recomputed ret_500ms = Phase 4 grid,True,DOGEUSDT,2024-03-01
+recomputed ret_1000ms = Phase 4 grid,True,DOGEUSDT,2024-03-01
+S0 L=1 pessimistic: fills and PnL = Phase 7,True,DOGEUSDT,2024-03-01
+S0 L=5 pessimistic: fills and PnL = Phase 7,True,DOGEUSDT,2024-03-01
+S0 L=50 pessimistic: fills and PnL = Phase 7,True,DOGEUSDT,2024-03-01
+oracle L=5 pessimistic: fills and PnL = Phase 7,True,DOGEUSDT,2024-03-01
+S0 L=1 proportional: fills and PnL = Phase 7,True,DOGEUSDT,2024-03-01
+S0 L=5 proportional: fills and PnL = Phase 7,True,DOGEUSDT,2024-03-01
+S0 L=50 proportional: fills and PnL = Phase 7,True,DOGEUSDT,2024-03-01
+oracle L=5 proportional: fills and PnL = Phase 7,True,DOGEUSDT,2024-03-01
+grid times = Phase 7 signal times,True,ETHUSDT,2023-08-01
+Phase 4 ret_100ms = Phase 7 signal ret,True,ETHUSDT,2023-08-01
+recomputed ret_100ms = Phase 4 grid,True,ETHUSDT,2023-08-01
+recomputed ret_500ms = Phase 4 grid,True,ETHUSDT,2023-08-01
+recomputed ret_1000ms = Phase 4 grid,True,ETHUSDT,2023-08-01
+S0 L=1 pessimistic: fills and PnL = Phase 7,True,ETHUSDT,2023-08-01
+S0 L=5 pessimistic: fills and PnL = Phase 7,True,ETHUSDT,2023-08-01
+S0 L=50 pessimistic: fills and PnL = Phase 7,True,ETHUSDT,2023-08-01
+oracle L=5 pessimistic: fills and PnL = Phase 7,True,ETHUSDT,2023-08-01
+S0 L=1 proportional: fills and PnL = Phase 7,True,ETHUSDT,2023-08-01
+S0 L=5 proportional: fills and PnL = Phase 7,True,ETHUSDT,2023-08-01
+S0 L=50 proportional: fills and PnL = Phase 7,True,ETHUSDT,2023-08-01
+oracle L=5 proportional: fills and PnL = Phase 7,True,ETHUSDT,2023-08-01
+grid times = Phase 7 signal times,True,ETHUSDT,2023-09-01
+Phase 4 ret_100ms = Phase 7 signal ret,True,ETHUSDT,2023-09-01
+recomputed ret_100ms = Phase 4 grid,True,ETHUSDT,2023-09-01
+recomputed ret_500ms = Phase 4 grid,True,ETHUSDT,2023-09-01
+recomputed ret_1000ms = Phase 4 grid,True,ETHUSDT,2023-09-01
+S0 L=1 pessimistic: fills and PnL = Phase 7,True,ETHUSDT,2023-09-01
+S0 L=5 pessimistic: fills and PnL = Phase 7,True,ETHUSDT,2023-09-01
+S0 L=50 pessimistic: fills and PnL = Phase 7,True,ETHUSDT,2023-09-01
+oracle L=5 pessimistic: fills and PnL = Phase 7,True,ETHUSDT,2023-09-01
+S0 L=1 proportional: fills and PnL = Phase 7,True,ETHUSDT,2023-09-01
+S0 L=5 proportional: fills and PnL = Phase 7,True,ETHUSDT,2023-09-01
+S0 L=50 proportional: fills and PnL = Phase 7,True,ETHUSDT,2023-09-01
+oracle L=5 proportional: fills and PnL = Phase 7,True,ETHUSDT,2023-09-01
+grid times = Phase 7 signal times,True,ETHUSDT,2023-10-01
+Phase 4 ret_100ms = Phase 7 signal ret,True,ETHUSDT,2023-10-01
+recomputed ret_100ms = Phase 4 grid,True,ETHUSDT,2023-10-01
+recomputed ret_500ms = Phase 4 grid,True,ETHUSDT,2023-10-01
+recomputed ret_1000ms = Phase 4 grid,True,ETHUSDT,2023-10-01
+S0 L=1 pessimistic: fills and PnL = Phase 7,True,ETHUSDT,2023-10-01
+S0 L=5 pessimistic: fills and PnL = Phase 7,True,ETHUSDT,2023-10-01
+S0 L=50 pessimistic: fills and PnL = Phase 7,True,ETHUSDT,2023-10-01
+oracle L=5 pessimistic: fills and PnL = Phase 7,True,ETHUSDT,2023-10-01
+S0 L=1 proportional: fills and PnL = Phase 7,True,ETHUSDT,2023-10-01
+S0 L=5 proportional: fills and PnL = Phase 7,True,ETHUSDT,2023-10-01
+S0 L=50 proportional: fills and PnL = Phase 7,True,ETHUSDT,2023-10-01
+oracle L=5 proportional: fills and PnL = Phase 7,True,ETHUSDT,2023-10-01
+grid times = Phase 7 signal times,True,ETHUSDT,2023-11-01
+Phase 4 ret_100ms = Phase 7 signal ret,True,ETHUSDT,2023-11-01
+recomputed ret_100ms = Phase 4 grid,True,ETHUSDT,2023-11-01
+recomputed ret_500ms = Phase 4 grid,True,ETHUSDT,2023-11-01
+recomputed ret_1000ms = Phase 4 grid,True,ETHUSDT,2023-11-01
+S0 L=1 pessimistic: fills and PnL = Phase 7,True,ETHUSDT,2023-11-01
+S0 L=5 pessimistic: fills and PnL = Phase 7,True,ETHUSDT,2023-11-01
+S0 L=50 pessimistic: fills and PnL = Phase 7,True,ETHUSDT,2023-11-01
+oracle L=5 pessimistic: fills and PnL = Phase 7,True,ETHUSDT,2023-11-01
+S0 L=1 proportional: fills and PnL = Phase 7,True,ETHUSDT,2023-11-01
+S0 L=5 proportional: fills and PnL = Phase 7,True,ETHUSDT,2023-11-01
+S0 L=50 proportional: fills and PnL = Phase 7,True,ETHUSDT,2023-11-01
+oracle L=5 proportional: fills and PnL = Phase 7,True,ETHUSDT,2023-11-01
+grid times = Phase 7 signal times,True,ETHUSDT,2023-12-01
+Phase 4 ret_100ms = Phase 7 signal ret,True,ETHUSDT,2023-12-01
+recomputed ret_100ms = Phase 4 grid,True,ETHUSDT,2023-12-01
+recomputed ret_500ms = Phase 4 grid,True,ETHUSDT,2023-12-01
+recomputed ret_1000ms = Phase 4 grid,True,ETHUSDT,2023-12-01
+S0 L=1 pessimistic: fills and PnL = Phase 7,True,ETHUSDT,2023-12-01
+S0 L=5 pessimistic: fills and PnL = Phase 7,True,ETHUSDT,2023-12-01
+S0 L=50 pessimistic: fills and PnL = Phase 7,True,ETHUSDT,2023-12-01
+oracle L=5 pessimistic: fills and PnL = Phase 7,True,ETHUSDT,2023-12-01
+S0 L=1 proportional: fills and PnL = Phase 7,True,ETHUSDT,2023-12-01
+S0 L=5 proportional: fills and PnL = Phase 7,True,ETHUSDT,2023-12-01
+S0 L=50 proportional: fills and PnL = Phase 7,True,ETHUSDT,2023-12-01
+oracle L=5 proportional: fills and PnL = Phase 7,True,ETHUSDT,2023-12-01
+grid times = Phase 7 signal times,True,ETHUSDT,2024-01-01
+Phase 4 ret_100ms = Phase 7 signal ret,True,ETHUSDT,2024-01-01
+recomputed ret_100ms = Phase 4 grid,True,ETHUSDT,2024-01-01
+recomputed ret_500ms = Phase 4 grid,True,ETHUSDT,2024-01-01
+recomputed ret_1000ms = Phase 4 grid,True,ETHUSDT,2024-01-01
+S0 L=1 pessimistic: fills and PnL = Phase 7,True,ETHUSDT,2024-01-01
+S0 L=5 pessimistic: fills and PnL = Phase 7,True,ETHUSDT,2024-01-01
+S0 L=50 pessimistic: fills and PnL = Phase 7,True,ETHUSDT,2024-01-01
+oracle L=5 pessimistic: fills and PnL = Phase 7,True,ETHUSDT,2024-01-01
+S0 L=1 proportional: fills and PnL = Phase 7,True,ETHUSDT,2024-01-01
+S0 L=5 proportional: fills and PnL = Phase 7,True,ETHUSDT,2024-01-01
+S0 L=50 proportional: fills and PnL = Phase 7,True,ETHUSDT,2024-01-01
+oracle L=5 proportional: fills and PnL = Phase 7,True,ETHUSDT,2024-01-01
+grid times = Phase 7 signal times,True,ETHUSDT,2024-02-01
+Phase 4 ret_100ms = Phase 7 signal ret,True,ETHUSDT,2024-02-01
+recomputed ret_100ms = Phase 4 grid,True,ETHUSDT,2024-02-01
+recomputed ret_500ms = Phase 4 grid,True,ETHUSDT,2024-02-01
+recomputed ret_1000ms = Phase 4 grid,True,ETHUSDT,2024-02-01
+S0 L=1 pessimistic: fills and PnL = Phase 7,True,ETHUSDT,2024-02-01
+S0 L=5 pessimistic: fills and PnL = Phase 7,True,ETHUSDT,2024-02-01
+S0 L=50 pessimistic: fills and PnL = Phase 7,True,ETHUSDT,2024-02-01
+oracle L=5 pessimistic: fills and PnL = Phase 7,True,ETHUSDT,2024-02-01
+S0 L=1 proportional: fills and PnL = Phase 7,True,ETHUSDT,2024-02-01
+S0 L=5 proportional: fills and PnL = Phase 7,True,ETHUSDT,2024-02-01
+S0 L=50 proportional: fills and PnL = Phase 7,True,ETHUSDT,2024-02-01
+oracle L=5 proportional: fills and PnL = Phase 7,True,ETHUSDT,2024-02-01
+grid times = Phase 7 signal times,True,ETHUSDT,2024-03-01
+Phase 4 ret_100ms = Phase 7 signal ret,True,ETHUSDT,2024-03-01
+recomputed ret_100ms = Phase 4 grid,True,ETHUSDT,2024-03-01
+recomputed ret_500ms = Phase 4 grid,True,ETHUSDT,2024-03-01
+recomputed ret_1000ms = Phase 4 grid,True,ETHUSDT,2024-03-01
+S0 L=1 pessimistic: fills and PnL = Phase 7,True,ETHUSDT,2024-03-01
+S0 L=5 pessimistic: fills and PnL = Phase 7,True,ETHUSDT,2024-03-01
+S0 L=50 pessimistic: fills and PnL = Phase 7,True,ETHUSDT,2024-03-01
+oracle L=5 pessimistic: fills and PnL = Phase 7,True,ETHUSDT,2024-03-01
+S0 L=1 proportional: fills and PnL = Phase 7,True,ETHUSDT,2024-03-01
+S0 L=5 proportional: fills and PnL = Phase 7,True,ETHUSDT,2024-03-01
+S0 L=50 proportional: fills and PnL = Phase 7,True,ETHUSDT,2024-03-01
+oracle L=5 proportional: fills and PnL = Phase 7,True,ETHUSDT,2024-03-01
+grid times = Phase 7 signal times,True,LINKUSDT,2023-08-01
+Phase 4 ret_100ms = Phase 7 signal ret,True,LINKUSDT,2023-08-01
+recomputed ret_100ms = Phase 4 grid,True,LINKUSDT,2023-08-01
+recomputed ret_500ms = Phase 4 grid,True,LINKUSDT,2023-08-01
+recomputed ret_1000ms = Phase 4 grid,True,LINKUSDT,2023-08-01
+S0 L=1 pessimistic: fills and PnL = Phase 7,True,LINKUSDT,2023-08-01
+S0 L=5 pessimistic: fills and PnL = Phase 7,True,LINKUSDT,2023-08-01
+S0 L=50 pessimistic: fills and PnL = Phase 7,True,LINKUSDT,2023-08-01
+oracle L=5 pessimistic: fills and PnL = Phase 7,True,LINKUSDT,2023-08-01
+S0 L=1 proportional: fills and PnL = Phase 7,True,LINKUSDT,2023-08-01
+S0 L=5 proportional: fills and PnL = Phase 7,True,LINKUSDT,2023-08-01
+S0 L=50 proportional: fills and PnL = Phase 7,True,LINKUSDT,2023-08-01
+oracle L=5 proportional: fills and PnL = Phase 7,True,LINKUSDT,2023-08-01
+grid times = Phase 7 signal times,True,LINKUSDT,2023-09-01
+Phase 4 ret_100ms = Phase 7 signal ret,True,LINKUSDT,2023-09-01
+recomputed ret_100ms = Phase 4 grid,True,LINKUSDT,2023-09-01
+recomputed ret_500ms = Phase 4 grid,True,LINKUSDT,2023-09-01
+recomputed ret_1000ms = Phase 4 grid,True,LINKUSDT,2023-09-01
+S0 L=1 pessimistic: fills and PnL = Phase 7,True,LINKUSDT,2023-09-01
+S0 L=5 pessimistic: fills and PnL = Phase 7,True,LINKUSDT,2023-09-01
+S0 L=50 pessimistic: fills and PnL = Phase 7,True,LINKUSDT,2023-09-01
+oracle L=5 pessimistic: fills and PnL = Phase 7,True,LINKUSDT,2023-09-01
+S0 L=1 proportional: fills and PnL = Phase 7,True,LINKUSDT,2023-09-01
+S0 L=5 proportional: fills and PnL = Phase 7,True,LINKUSDT,2023-09-01
+S0 L=50 proportional: fills and PnL = Phase 7,True,LINKUSDT,2023-09-01
+oracle L=5 proportional: fills and PnL = Phase 7,True,LINKUSDT,2023-09-01
+grid times = Phase 7 signal times,True,LINKUSDT,2023-10-01
+Phase 4 ret_100ms = Phase 7 signal ret,True,LINKUSDT,2023-10-01
+recomputed ret_100ms = Phase 4 grid,True,LINKUSDT,2023-10-01
+recomputed ret_500ms = Phase 4 grid,True,LINKUSDT,2023-10-01
+recomputed ret_1000ms = Phase 4 grid,True,LINKUSDT,2023-10-01
+S0 L=1 pessimistic: fills and PnL = Phase 7,True,LINKUSDT,2023-10-01
+S0 L=5 pessimistic: fills and PnL = Phase 7,True,LINKUSDT,2023-10-01
+S0 L=50 pessimistic: fills and PnL = Phase 7,True,LINKUSDT,2023-10-01
+oracle L=5 pessimistic: fills and PnL = Phase 7,True,LINKUSDT,2023-10-01
+S0 L=1 proportional: fills and PnL = Phase 7,True,LINKUSDT,2023-10-01
+S0 L=5 proportional: fills and PnL = Phase 7,True,LINKUSDT,2023-10-01
+S0 L=50 proportional: fills and PnL = Phase 7,True,LINKUSDT,2023-10-01
+oracle L=5 proportional: fills and PnL = Phase 7,True,LINKUSDT,2023-10-01
+grid times = Phase 7 signal times,True,LINKUSDT,2023-11-01
+Phase 4 ret_100ms = Phase 7 signal ret,True,LINKUSDT,2023-11-01
+recomputed ret_100ms = Phase 4 grid,True,LINKUSDT,2023-11-01
+recomputed ret_500ms = Phase 4 grid,True,LINKUSDT,2023-11-01
+recomputed ret_1000ms = Phase 4 grid,True,LINKUSDT,2023-11-01
+S0 L=1 pessimistic: fills and PnL = Phase 7,True,LINKUSDT,2023-11-01
+S0 L=5 pessimistic: fills and PnL = Phase 7,True,LINKUSDT,2023-11-01
+S0 L=50 pessimistic: fills and PnL = Phase 7,True,LINKUSDT,2023-11-01
+oracle L=5 pessimistic: fills and PnL = Phase 7,True,LINKUSDT,2023-11-01
+S0 L=1 proportional: fills and PnL = Phase 7,True,LINKUSDT,2023-11-01
+S0 L=5 proportional: fills and PnL = Phase 7,True,LINKUSDT,2023-11-01
+S0 L=50 proportional: fills and PnL = Phase 7,True,LINKUSDT,2023-11-01
+oracle L=5 proportional: fills and PnL = Phase 7,True,LINKUSDT,2023-11-01
+grid times = Phase 7 signal times,True,LINKUSDT,2023-12-01
+Phase 4 ret_100ms = Phase 7 signal ret,True,LINKUSDT,2023-12-01
+recomputed ret_100ms = Phase 4 grid,True,LINKUSDT,2023-12-01
+recomputed ret_500ms = Phase 4 grid,True,LINKUSDT,2023-12-01
+recomputed ret_1000ms = Phase 4 grid,True,LINKUSDT,2023-12-01
+S0 L=1 pessimistic: fills and PnL = Phase 7,True,LINKUSDT,2023-12-01
+S0 L=5 pessimistic: fills and PnL = Phase 7,True,LINKUSDT,2023-12-01
+S0 L=50 pessimistic: fills and PnL = Phase 7,True,LINKUSDT,2023-12-01
+oracle L=5 pessimistic: fills and PnL = Phase 7,True,LINKUSDT,2023-12-01
+S0 L=1 proportional: fills and PnL = Phase 7,True,LINKUSDT,2023-12-01
+S0 L=5 proportional: fills and PnL = Phase 7,True,LINKUSDT,2023-12-01
+S0 L=50 proportional: fills and PnL = Phase 7,True,LINKUSDT,2023-12-01
+oracle L=5 proportional: fills and PnL = Phase 7,True,LINKUSDT,2023-12-01
+grid times = Phase 7 signal times,True,LINKUSDT,2024-01-01
+Phase 4 ret_100ms = Phase 7 signal ret,True,LINKUSDT,2024-01-01
+recomputed ret_100ms = Phase 4 grid,True,LINKUSDT,2024-01-01
+recomputed ret_500ms = Phase 4 grid,True,LINKUSDT,2024-01-01
+recomputed ret_1000ms = Phase 4 grid,True,LINKUSDT,2024-01-01
+S0 L=1 pessimistic: fills and PnL = Phase 7,True,LINKUSDT,2024-01-01
+S0 L=5 pessimistic: fills and PnL = Phase 7,True,LINKUSDT,2024-01-01
+S0 L=50 pessimistic: fills and PnL = Phase 7,True,LINKUSDT,2024-01-01
+oracle L=5 pessimistic: fills and PnL = Phase 7,True,LINKUSDT,2024-01-01
+S0 L=1 proportional: fills and PnL = Phase 7,True,LINKUSDT,2024-01-01
+S0 L=5 proportional: fills and PnL = Phase 7,True,LINKUSDT,2024-01-01
+S0 L=50 proportional: fills and PnL = Phase 7,True,LINKUSDT,2024-01-01
+oracle L=5 proportional: fills and PnL = Phase 7,True,LINKUSDT,2024-01-01
+grid times = Phase 7 signal times,True,LINKUSDT,2024-02-01
+Phase 4 ret_100ms = Phase 7 signal ret,True,LINKUSDT,2024-02-01
+recomputed ret_100ms = Phase 4 grid,True,LINKUSDT,2024-02-01
+recomputed ret_500ms = Phase 4 grid,True,LINKUSDT,2024-02-01
+recomputed ret_1000ms = Phase 4 grid,True,LINKUSDT,2024-02-01
+S0 L=1 pessimistic: fills and PnL = Phase 7,True,LINKUSDT,2024-02-01
+S0 L=5 pessimistic: fills and PnL = Phase 7,True,LINKUSDT,2024-02-01
+S0 L=50 pessimistic: fills and PnL = Phase 7,True,LINKUSDT,2024-02-01
+oracle L=5 pessimistic: fills and PnL = Phase 7,True,LINKUSDT,2024-02-01
+S0 L=1 proportional: fills and PnL = Phase 7,True,LINKUSDT,2024-02-01
+S0 L=5 proportional: fills and PnL = Phase 7,True,LINKUSDT,2024-02-01
+S0 L=50 proportional: fills and PnL = Phase 7,True,LINKUSDT,2024-02-01
+oracle L=5 proportional: fills and PnL = Phase 7,True,LINKUSDT,2024-02-01
+grid times = Phase 7 signal times,True,LINKUSDT,2024-03-01
+Phase 4 ret_100ms = Phase 7 signal ret,True,LINKUSDT,2024-03-01
+recomputed ret_100ms = Phase 4 grid,True,LINKUSDT,2024-03-01
+recomputed ret_500ms = Phase 4 grid,True,LINKUSDT,2024-03-01
+recomputed ret_1000ms = Phase 4 grid,True,LINKUSDT,2024-03-01
+S0 L=1 pessimistic: fills and PnL = Phase 7,True,LINKUSDT,2024-03-01
+S0 L=5 pessimistic: fills and PnL = Phase 7,True,LINKUSDT,2024-03-01
+S0 L=50 pessimistic: fills and PnL = Phase 7,True,LINKUSDT,2024-03-01
+oracle L=5 pessimistic: fills and PnL = Phase 7,True,LINKUSDT,2024-03-01
+S0 L=1 proportional: fills and PnL = Phase 7,True,LINKUSDT,2024-03-01
+S0 L=5 proportional: fills and PnL = Phase 7,True,LINKUSDT,2024-03-01
+S0 L=50 proportional: fills and PnL = Phase 7,True,LINKUSDT,2024-03-01
+oracle L=5 proportional: fills and PnL = Phase 7,True,LINKUSDT,2024-03-01
+grid times = Phase 7 signal times,True,LTCUSDT,2023-08-01
+Phase 4 ret_100ms = Phase 7 signal ret,True,LTCUSDT,2023-08-01
+recomputed ret_100ms = Phase 4 grid,True,LTCUSDT,2023-08-01
+recomputed ret_500ms = Phase 4 grid,True,LTCUSDT,2023-08-01
+recomputed ret_1000ms = Phase 4 grid,True,LTCUSDT,2023-08-01
+S0 L=1 pessimistic: fills and PnL = Phase 7,True,LTCUSDT,2023-08-01
+S0 L=5 pessimistic: fills and PnL = Phase 7,True,LTCUSDT,2023-08-01
+S0 L=50 pessimistic: fills and PnL = Phase 7,True,LTCUSDT,2023-08-01
+oracle L=5 pessimistic: fills and PnL = Phase 7,True,LTCUSDT,2023-08-01
+S0 L=1 proportional: fills and PnL = Phase 7,True,LTCUSDT,2023-08-01
+S0 L=5 proportional: fills and PnL = Phase 7,True,LTCUSDT,2023-08-01
+S0 L=50 proportional: fills and PnL = Phase 7,True,LTCUSDT,2023-08-01
+oracle L=5 proportional: fills and PnL = Phase 7,True,LTCUSDT,2023-08-01
+grid times = Phase 7 signal times,True,LTCUSDT,2023-09-01
+Phase 4 ret_100ms = Phase 7 signal ret,True,LTCUSDT,2023-09-01
+recomputed ret_100ms = Phase 4 grid,True,LTCUSDT,2023-09-01
+recomputed ret_500ms = Phase 4 grid,True,LTCUSDT,2023-09-01
+recomputed ret_1000ms = Phase 4 grid,True,LTCUSDT,2023-09-01
+S0 L=1 pessimistic: fills and PnL = Phase 7,True,LTCUSDT,2023-09-01
+S0 L=5 pessimistic: fills and PnL = Phase 7,True,LTCUSDT,2023-09-01
+S0 L=50 pessimistic: fills and PnL = Phase 7,True,LTCUSDT,2023-09-01
+oracle L=5 pessimistic: fills and PnL = Phase 7,True,LTCUSDT,2023-09-01
+S0 L=1 proportional: fills and PnL = Phase 7,True,LTCUSDT,2023-09-01
+S0 L=5 proportional: fills and PnL = Phase 7,True,LTCUSDT,2023-09-01
+S0 L=50 proportional: fills and PnL = Phase 7,True,LTCUSDT,2023-09-01
+oracle L=5 proportional: fills and PnL = Phase 7,True,LTCUSDT,2023-09-01
+grid times = Phase 7 signal times,True,LTCUSDT,2023-10-01
+Phase 4 ret_100ms = Phase 7 signal ret,True,LTCUSDT,2023-10-01
+recomputed ret_100ms = Phase 4 grid,True,LTCUSDT,2023-10-01
+recomputed ret_500ms = Phase 4 grid,True,LTCUSDT,2023-10-01
+recomputed ret_1000ms = Phase 4 grid,True,LTCUSDT,2023-10-01
+S0 L=1 pessimistic: fills and PnL = Phase 7,True,LTCUSDT,2023-10-01
+S0 L=5 pessimistic: fills and PnL = Phase 7,True,LTCUSDT,2023-10-01
+S0 L=50 pessimistic: fills and PnL = Phase 7,True,LTCUSDT,2023-10-01
+oracle L=5 pessimistic: fills and PnL = Phase 7,True,LTCUSDT,2023-10-01
+S0 L=1 proportional: fills and PnL = Phase 7,True,LTCUSDT,2023-10-01
+S0 L=5 proportional: fills and PnL = Phase 7,True,LTCUSDT,2023-10-01
+S0 L=50 proportional: fills and PnL = Phase 7,True,LTCUSDT,2023-10-01
+oracle L=5 proportional: fills and PnL = Phase 7,True,LTCUSDT,2023-10-01
+grid times = Phase 7 signal times,True,LTCUSDT,2023-11-01
+Phase 4 ret_100ms = Phase 7 signal ret,True,LTCUSDT,2023-11-01
+recomputed ret_100ms = Phase 4 grid,True,LTCUSDT,2023-11-01
+recomputed ret_500ms = Phase 4 grid,True,LTCUSDT,2023-11-01
+recomputed ret_1000ms = Phase 4 grid,True,LTCUSDT,2023-11-01
+S0 L=1 pessimistic: fills and PnL = Phase 7,True,LTCUSDT,2023-11-01
+S0 L=5 pessimistic: fills and PnL = Phase 7,True,LTCUSDT,2023-11-01
+S0 L=50 pessimistic: fills and PnL = Phase 7,True,LTCUSDT,2023-11-01
+oracle L=5 pessimistic: fills and PnL = Phase 7,True,LTCUSDT,2023-11-01
+S0 L=1 proportional: fills and PnL = Phase 7,True,LTCUSDT,2023-11-01
+S0 L=5 proportional: fills and PnL = Phase 7,True,LTCUSDT,2023-11-01
+S0 L=50 proportional: fills and PnL = Phase 7,True,LTCUSDT,2023-11-01
+oracle L=5 proportional: fills and PnL = Phase 7,True,LTCUSDT,2023-11-01
+grid times = Phase 7 signal times,True,LTCUSDT,2023-12-01
+Phase 4 ret_100ms = Phase 7 signal ret,True,LTCUSDT,2023-12-01
+recomputed ret_100ms = Phase 4 grid,True,LTCUSDT,2023-12-01
+recomputed ret_500ms = Phase 4 grid,True,LTCUSDT,2023-12-01
+recomputed ret_1000ms = Phase 4 grid,True,LTCUSDT,2023-12-01
+S0 L=1 pessimistic: fills and PnL = Phase 7,True,LTCUSDT,2023-12-01
+S0 L=5 pessimistic: fills and PnL = Phase 7,True,LTCUSDT,2023-12-01
+S0 L=50 pessimistic: fills and PnL = Phase 7,True,LTCUSDT,2023-12-01
+oracle L=5 pessimistic: fills and PnL = Phase 7,True,LTCUSDT,2023-12-01
+S0 L=1 proportional: fills and PnL = Phase 7,True,LTCUSDT,2023-12-01
+S0 L=5 proportional: fills and PnL = Phase 7,True,LTCUSDT,2023-12-01
+S0 L=50 proportional: fills and PnL = Phase 7,True,LTCUSDT,2023-12-01
+oracle L=5 proportional: fills and PnL = Phase 7,True,LTCUSDT,2023-12-01
+grid times = Phase 7 signal times,True,LTCUSDT,2024-01-01
+Phase 4 ret_100ms = Phase 7 signal ret,True,LTCUSDT,2024-01-01
+recomputed ret_100ms = Phase 4 grid,True,LTCUSDT,2024-01-01
+recomputed ret_500ms = Phase 4 grid,True,LTCUSDT,2024-01-01
+recomputed ret_1000ms = Phase 4 grid,True,LTCUSDT,2024-01-01
+S0 L=1 pessimistic: fills and PnL = Phase 7,True,LTCUSDT,2024-01-01
+S0 L=5 pessimistic: fills and PnL = Phase 7,True,LTCUSDT,2024-01-01
+S0 L=50 pessimistic: fills and PnL = Phase 7,True,LTCUSDT,2024-01-01
+oracle L=5 pessimistic: fills and PnL = Phase 7,True,LTCUSDT,2024-01-01
+S0 L=1 proportional: fills and PnL = Phase 7,True,LTCUSDT,2024-01-01
+S0 L=5 proportional: fills and PnL = Phase 7,True,LTCUSDT,2024-01-01
+S0 L=50 proportional: fills and PnL = Phase 7,True,LTCUSDT,2024-01-01
+oracle L=5 proportional: fills and PnL = Phase 7,True,LTCUSDT,2024-01-01
+grid times = Phase 7 signal times,True,LTCUSDT,2024-02-01
+Phase 4 ret_100ms = Phase 7 signal ret,True,LTCUSDT,2024-02-01
+recomputed ret_100ms = Phase 4 grid,True,LTCUSDT,2024-02-01
+recomputed ret_500ms = Phase 4 grid,True,LTCUSDT,2024-02-01
+recomputed ret_1000ms = Phase 4 grid,True,LTCUSDT,2024-02-01
+S0 L=1 pessimistic: fills and PnL = Phase 7,True,LTCUSDT,2024-02-01
+S0 L=5 pessimistic: fills and PnL = Phase 7,True,LTCUSDT,2024-02-01
+S0 L=50 pessimistic: fills and PnL = Phase 7,True,LTCUSDT,2024-02-01
+oracle L=5 pessimistic: fills and PnL = Phase 7,True,LTCUSDT,2024-02-01
+S0 L=1 proportional: fills and PnL = Phase 7,True,LTCUSDT,2024-02-01
+S0 L=5 proportional: fills and PnL = Phase 7,True,LTCUSDT,2024-02-01
+S0 L=50 proportional: fills and PnL = Phase 7,True,LTCUSDT,2024-02-01
+oracle L=5 proportional: fills and PnL = Phase 7,True,LTCUSDT,2024-02-01
+grid times = Phase 7 signal times,True,LTCUSDT,2024-03-01
+Phase 4 ret_100ms = Phase 7 signal ret,True,LTCUSDT,2024-03-01
+recomputed ret_100ms = Phase 4 grid,True,LTCUSDT,2024-03-01
+recomputed ret_500ms = Phase 4 grid,True,LTCUSDT,2024-03-01
+recomputed ret_1000ms = Phase 4 grid,True,LTCUSDT,2024-03-01
+S0 L=1 pessimistic: fills and PnL = Phase 7,True,LTCUSDT,2024-03-01
+S0 L=5 pessimistic: fills and PnL = Phase 7,True,LTCUSDT,2024-03-01
+S0 L=50 pessimistic: fills and PnL = Phase 7,True,LTCUSDT,2024-03-01
+oracle L=5 pessimistic: fills and PnL = Phase 7,True,LTCUSDT,2024-03-01
+S0 L=1 proportional: fills and PnL = Phase 7,True,LTCUSDT,2024-03-01
+S0 L=5 proportional: fills and PnL = Phase 7,True,LTCUSDT,2024-03-01
+S0 L=50 proportional: fills and PnL = Phase 7,True,LTCUSDT,2024-03-01
+oracle L=5 proportional: fills and PnL = Phase 7,True,LTCUSDT,2024-03-01
+grid times = Phase 7 signal times,True,SOLUSDT,2023-08-01
+Phase 4 ret_100ms = Phase 7 signal ret,True,SOLUSDT,2023-08-01
+recomputed ret_100ms = Phase 4 grid,True,SOLUSDT,2023-08-01
+recomputed ret_500ms = Phase 4 grid,True,SOLUSDT,2023-08-01
+recomputed ret_1000ms = Phase 4 grid,True,SOLUSDT,2023-08-01
+S0 L=1 pessimistic: fills and PnL = Phase 7,True,SOLUSDT,2023-08-01
+S0 L=5 pessimistic: fills and PnL = Phase 7,True,SOLUSDT,2023-08-01
+S0 L=50 pessimistic: fills and PnL = Phase 7,True,SOLUSDT,2023-08-01
+oracle L=5 pessimistic: fills and PnL = Phase 7,True,SOLUSDT,2023-08-01
+S0 L=1 proportional: fills and PnL = Phase 7,True,SOLUSDT,2023-08-01
+S0 L=5 proportional: fills and PnL = Phase 7,True,SOLUSDT,2023-08-01
+S0 L=50 proportional: fills and PnL = Phase 7,True,SOLUSDT,2023-08-01
+oracle L=5 proportional: fills and PnL = Phase 7,True,SOLUSDT,2023-08-01
+grid times = Phase 7 signal times,True,SOLUSDT,2023-09-01
+Phase 4 ret_100ms = Phase 7 signal ret,True,SOLUSDT,2023-09-01
+recomputed ret_100ms = Phase 4 grid,True,SOLUSDT,2023-09-01
+recomputed ret_500ms = Phase 4 grid,True,SOLUSDT,2023-09-01
+recomputed ret_1000ms = Phase 4 grid,True,SOLUSDT,2023-09-01
+S0 L=1 pessimistic: fills and PnL = Phase 7,True,SOLUSDT,2023-09-01
+S0 L=5 pessimistic: fills and PnL = Phase 7,True,SOLUSDT,2023-09-01
+S0 L=50 pessimistic: fills and PnL = Phase 7,True,SOLUSDT,2023-09-01
+oracle L=5 pessimistic: fills and PnL = Phase 7,True,SOLUSDT,2023-09-01
+S0 L=1 proportional: fills and PnL = Phase 7,True,SOLUSDT,2023-09-01
+S0 L=5 proportional: fills and PnL = Phase 7,True,SOLUSDT,2023-09-01
+S0 L=50 proportional: fills and PnL = Phase 7,True,SOLUSDT,2023-09-01
+oracle L=5 proportional: fills and PnL = Phase 7,True,SOLUSDT,2023-09-01
+grid times = Phase 7 signal times,True,SOLUSDT,2023-10-01
+Phase 4 ret_100ms = Phase 7 signal ret,True,SOLUSDT,2023-10-01
+recomputed ret_100ms = Phase 4 grid,True,SOLUSDT,2023-10-01
+recomputed ret_500ms = Phase 4 grid,True,SOLUSDT,2023-10-01
+recomputed ret_1000ms = Phase 4 grid,True,SOLUSDT,2023-10-01
+S0 L=1 pessimistic: fills and PnL = Phase 7,True,SOLUSDT,2023-10-01
+S0 L=5 pessimistic: fills and PnL = Phase 7,True,SOLUSDT,2023-10-01
+S0 L=50 pessimistic: fills and PnL = Phase 7,True,SOLUSDT,2023-10-01
+oracle L=5 pessimistic: fills and PnL = Phase 7,True,SOLUSDT,2023-10-01
+S0 L=1 proportional: fills and PnL = Phase 7,True,SOLUSDT,2023-10-01
+S0 L=5 proportional: fills and PnL = Phase 7,True,SOLUSDT,2023-10-01
+S0 L=50 proportional: fills and PnL = Phase 7,True,SOLUSDT,2023-10-01
+oracle L=5 proportional: fills and PnL = Phase 7,True,SOLUSDT,2023-10-01
+grid times = Phase 7 signal times,True,SOLUSDT,2023-11-01
+Phase 4 ret_100ms = Phase 7 signal ret,True,SOLUSDT,2023-11-01
+recomputed ret_100ms = Phase 4 grid,True,SOLUSDT,2023-11-01
+recomputed ret_500ms = Phase 4 grid,True,SOLUSDT,2023-11-01
+recomputed ret_1000ms = Phase 4 grid,True,SOLUSDT,2023-11-01
+S0 L=1 pessimistic: fills and PnL = Phase 7,True,SOLUSDT,2023-11-01
+S0 L=5 pessimistic: fills and PnL = Phase 7,True,SOLUSDT,2023-11-01
+S0 L=50 pessimistic: fills and PnL = Phase 7,True,SOLUSDT,2023-11-01
+oracle L=5 pessimistic: fills and PnL = Phase 7,True,SOLUSDT,2023-11-01
+S0 L=1 proportional: fills and PnL = Phase 7,True,SOLUSDT,2023-11-01
+S0 L=5 proportional: fills and PnL = Phase 7,True,SOLUSDT,2023-11-01
+S0 L=50 proportional: fills and PnL = Phase 7,True,SOLUSDT,2023-11-01
+oracle L=5 proportional: fills and PnL = Phase 7,True,SOLUSDT,2023-11-01
+grid times = Phase 7 signal times,True,SOLUSDT,2023-12-01
+Phase 4 ret_100ms = Phase 7 signal ret,True,SOLUSDT,2023-12-01
+recomputed ret_100ms = Phase 4 grid,True,SOLUSDT,2023-12-01
+recomputed ret_500ms = Phase 4 grid,True,SOLUSDT,2023-12-01
+recomputed ret_1000ms = Phase 4 grid,True,SOLUSDT,2023-12-01
+S0 L=1 pessimistic: fills and PnL = Phase 7,True,SOLUSDT,2023-12-01
+S0 L=5 pessimistic: fills and PnL = Phase 7,True,SOLUSDT,2023-12-01
+S0 L=50 pessimistic: fills and PnL = Phase 7,True,SOLUSDT,2023-12-01
+oracle L=5 pessimistic: fills and PnL = Phase 7,True,SOLUSDT,2023-12-01
+S0 L=1 proportional: fills and PnL = Phase 7,True,SOLUSDT,2023-12-01
+S0 L=5 proportional: fills and PnL = Phase 7,True,SOLUSDT,2023-12-01
+S0 L=50 proportional: fills and PnL = Phase 7,True,SOLUSDT,2023-12-01
+oracle L=5 proportional: fills and PnL = Phase 7,True,SOLUSDT,2023-12-01
+grid times = Phase 7 signal times,True,SOLUSDT,2024-01-01
+Phase 4 ret_100ms = Phase 7 signal ret,True,SOLUSDT,2024-01-01
+recomputed ret_100ms = Phase 4 grid,True,SOLUSDT,2024-01-01
+recomputed ret_500ms = Phase 4 grid,True,SOLUSDT,2024-01-01
+recomputed ret_1000ms = Phase 4 grid,True,SOLUSDT,2024-01-01
+S0 L=1 pessimistic: fills and PnL = Phase 7,True,SOLUSDT,2024-01-01
+S0 L=5 pessimistic: fills and PnL = Phase 7,True,SOLUSDT,2024-01-01
+S0 L=50 pessimistic: fills and PnL = Phase 7,True,SOLUSDT,2024-01-01
+oracle L=5 pessimistic: fills and PnL = Phase 7,True,SOLUSDT,2024-01-01
+S0 L=1 proportional: fills and PnL = Phase 7,True,SOLUSDT,2024-01-01
+S0 L=5 proportional: fills and PnL = Phase 7,True,SOLUSDT,2024-01-01
+S0 L=50 proportional: fills and PnL = Phase 7,True,SOLUSDT,2024-01-01
+oracle L=5 proportional: fills and PnL = Phase 7,True,SOLUSDT,2024-01-01
+grid times = Phase 7 signal times,True,SOLUSDT,2024-02-01
+Phase 4 ret_100ms = Phase 7 signal ret,True,SOLUSDT,2024-02-01
+recomputed ret_100ms = Phase 4 grid,True,SOLUSDT,2024-02-01
+recomputed ret_500ms = Phase 4 grid,True,SOLUSDT,2024-02-01
+recomputed ret_1000ms = Phase 4 grid,True,SOLUSDT,2024-02-01
+S0 L=1 pessimistic: fills and PnL = Phase 7,True,SOLUSDT,2024-02-01
+S0 L=5 pessimistic: fills and PnL = Phase 7,True,SOLUSDT,2024-02-01
+S0 L=50 pessimistic: fills and PnL = Phase 7,True,SOLUSDT,2024-02-01
+oracle L=5 pessimistic: fills and PnL = Phase 7,True,SOLUSDT,2024-02-01
+S0 L=1 proportional: fills and PnL = Phase 7,True,SOLUSDT,2024-02-01
+S0 L=5 proportional: fills and PnL = Phase 7,True,SOLUSDT,2024-02-01
+S0 L=50 proportional: fills and PnL = Phase 7,True,SOLUSDT,2024-02-01
+oracle L=5 proportional: fills and PnL = Phase 7,True,SOLUSDT,2024-02-01
+grid times = Phase 7 signal times,True,SOLUSDT,2024-03-01
+Phase 4 ret_100ms = Phase 7 signal ret,True,SOLUSDT,2024-03-01
+recomputed ret_100ms = Phase 4 grid,True,SOLUSDT,2024-03-01
+recomputed ret_500ms = Phase 4 grid,True,SOLUSDT,2024-03-01
+recomputed ret_1000ms = Phase 4 grid,True,SOLUSDT,2024-03-01
+S0 L=1 pessimistic: fills and PnL = Phase 7,True,SOLUSDT,2024-03-01
+S0 L=5 pessimistic: fills and PnL = Phase 7,True,SOLUSDT,2024-03-01
+S0 L=50 pessimistic: fills and PnL = Phase 7,True,SOLUSDT,2024-03-01
+oracle L=5 pessimistic: fills and PnL = Phase 7,True,SOLUSDT,2024-03-01
+S0 L=1 proportional: fills and PnL = Phase 7,True,SOLUSDT,2024-03-01
+S0 L=5 proportional: fills and PnL = Phase 7,True,SOLUSDT,2024-03-01
+S0 L=50 proportional: fills and PnL = Phase 7,True,SOLUSDT,2024-03-01
+oracle L=5 proportional: fills and PnL = Phase 7,True,SOLUSDT,2024-03-01
+grid times = Phase 7 signal times,True,XRPUSDT,2023-08-01
+Phase 4 ret_100ms = Phase 7 signal ret,True,XRPUSDT,2023-08-01
+recomputed ret_100ms = Phase 4 grid,True,XRPUSDT,2023-08-01
+recomputed ret_500ms = Phase 4 grid,True,XRPUSDT,2023-08-01
+recomputed ret_1000ms = Phase 4 grid,True,XRPUSDT,2023-08-01
+S0 L=1 pessimistic: fills and PnL = Phase 7,True,XRPUSDT,2023-08-01
+S0 L=5 pessimistic: fills and PnL = Phase 7,True,XRPUSDT,2023-08-01
+S0 L=50 pessimistic: fills and PnL = Phase 7,True,XRPUSDT,2023-08-01
+oracle L=5 pessimistic: fills and PnL = Phase 7,True,XRPUSDT,2023-08-01
+S0 L=1 proportional: fills and PnL = Phase 7,True,XRPUSDT,2023-08-01
+S0 L=5 proportional: fills and PnL = Phase 7,True,XRPUSDT,2023-08-01
+S0 L=50 proportional: fills and PnL = Phase 7,True,XRPUSDT,2023-08-01
+oracle L=5 proportional: fills and PnL = Phase 7,True,XRPUSDT,2023-08-01
+grid times = Phase 7 signal times,True,XRPUSDT,2023-09-01
+Phase 4 ret_100ms = Phase 7 signal ret,True,XRPUSDT,2023-09-01
+recomputed ret_100ms = Phase 4 grid,True,XRPUSDT,2023-09-01
+recomputed ret_500ms = Phase 4 grid,True,XRPUSDT,2023-09-01
+recomputed ret_1000ms = Phase 4 grid,True,XRPUSDT,2023-09-01
+S0 L=1 pessimistic: fills and PnL = Phase 7,True,XRPUSDT,2023-09-01
+S0 L=5 pessimistic: fills and PnL = Phase 7,True,XRPUSDT,2023-09-01
+S0 L=50 pessimistic: fills and PnL = Phase 7,True,XRPUSDT,2023-09-01
+oracle L=5 pessimistic: fills and PnL = Phase 7,True,XRPUSDT,2023-09-01
+S0 L=1 proportional: fills and PnL = Phase 7,True,XRPUSDT,2023-09-01
+S0 L=5 proportional: fills and PnL = Phase 7,True,XRPUSDT,2023-09-01
+S0 L=50 proportional: fills and PnL = Phase 7,True,XRPUSDT,2023-09-01
+oracle L=5 proportional: fills and PnL = Phase 7,True,XRPUSDT,2023-09-01
+grid times = Phase 7 signal times,True,XRPUSDT,2023-10-01
+Phase 4 ret_100ms = Phase 7 signal ret,True,XRPUSDT,2023-10-01
+recomputed ret_100ms = Phase 4 grid,True,XRPUSDT,2023-10-01
+recomputed ret_500ms = Phase 4 grid,True,XRPUSDT,2023-10-01
+recomputed ret_1000ms = Phase 4 grid,True,XRPUSDT,2023-10-01
+S0 L=1 pessimistic: fills and PnL = Phase 7,True,XRPUSDT,2023-10-01
+S0 L=5 pessimistic: fills and PnL = Phase 7,True,XRPUSDT,2023-10-01
+S0 L=50 pessimistic: fills and PnL = Phase 7,True,XRPUSDT,2023-10-01
+oracle L=5 pessimistic: fills and PnL = Phase 7,True,XRPUSDT,2023-10-01
+S0 L=1 proportional: fills and PnL = Phase 7,True,XRPUSDT,2023-10-01
+S0 L=5 proportional: fills and PnL = Phase 7,True,XRPUSDT,2023-10-01
+S0 L=50 proportional: fills and PnL = Phase 7,True,XRPUSDT,2023-10-01
+oracle L=5 proportional: fills and PnL = Phase 7,True,XRPUSDT,2023-10-01
+grid times = Phase 7 signal times,True,XRPUSDT,2023-11-01
+Phase 4 ret_100ms = Phase 7 signal ret,True,XRPUSDT,2023-11-01
+recomputed ret_100ms = Phase 4 grid,True,XRPUSDT,2023-11-01
+recomputed ret_500ms = Phase 4 grid,True,XRPUSDT,2023-11-01
+recomputed ret_1000ms = Phase 4 grid,True,XRPUSDT,2023-11-01
+S0 L=1 pessimistic: fills and PnL = Phase 7,True,XRPUSDT,2023-11-01
+S0 L=5 pessimistic: fills and PnL = Phase 7,True,XRPUSDT,2023-11-01
+S0 L=50 pessimistic: fills and PnL = Phase 7,True,XRPUSDT,2023-11-01
+oracle L=5 pessimistic: fills and PnL = Phase 7,True,XRPUSDT,2023-11-01
+S0 L=1 proportional: fills and PnL = Phase 7,True,XRPUSDT,2023-11-01
+S0 L=5 proportional: fills and PnL = Phase 7,True,XRPUSDT,2023-11-01
+S0 L=50 proportional: fills and PnL = Phase 7,True,XRPUSDT,2023-11-01
+oracle L=5 proportional: fills and PnL = Phase 7,True,XRPUSDT,2023-11-01
+grid times = Phase 7 signal times,True,XRPUSDT,2023-12-01
+Phase 4 ret_100ms = Phase 7 signal ret,True,XRPUSDT,2023-12-01
+recomputed ret_100ms = Phase 4 grid,True,XRPUSDT,2023-12-01
+recomputed ret_500ms = Phase 4 grid,True,XRPUSDT,2023-12-01
+recomputed ret_1000ms = Phase 4 grid,True,XRPUSDT,2023-12-01
+S0 L=1 pessimistic: fills and PnL = Phase 7,True,XRPUSDT,2023-12-01
+S0 L=5 pessimistic: fills and PnL = Phase 7,True,XRPUSDT,2023-12-01
+S0 L=50 pessimistic: fills and PnL = Phase 7,True,XRPUSDT,2023-12-01
+oracle L=5 pessimistic: fills and PnL = Phase 7,True,XRPUSDT,2023-12-01
+S0 L=1 proportional: fills and PnL = Phase 7,True,XRPUSDT,2023-12-01
+S0 L=5 proportional: fills and PnL = Phase 7,True,XRPUSDT,2023-12-01
+S0 L=50 proportional: fills and PnL = Phase 7,True,XRPUSDT,2023-12-01
+oracle L=5 proportional: fills and PnL = Phase 7,True,XRPUSDT,2023-12-01
+grid times = Phase 7 signal times,True,XRPUSDT,2024-01-01
+Phase 4 ret_100ms = Phase 7 signal ret,True,XRPUSDT,2024-01-01
+recomputed ret_100ms = Phase 4 grid,True,XRPUSDT,2024-01-01
+recomputed ret_500ms = Phase 4 grid,True,XRPUSDT,2024-01-01
+recomputed ret_1000ms = Phase 4 grid,True,XRPUSDT,2024-01-01
+S0 L=1 pessimistic: fills and PnL = Phase 7,True,XRPUSDT,2024-01-01
+S0 L=5 pessimistic: fills and PnL = Phase 7,True,XRPUSDT,2024-01-01
+S0 L=50 pessimistic: fills and PnL = Phase 7,True,XRPUSDT,2024-01-01
+oracle L=5 pessimistic: fills and PnL = Phase 7,True,XRPUSDT,2024-01-01
+S0 L=1 proportional: fills and PnL = Phase 7,True,XRPUSDT,2024-01-01
+S0 L=5 proportional: fills and PnL = Phase 7,True,XRPUSDT,2024-01-01
+S0 L=50 proportional: fills and PnL = Phase 7,True,XRPUSDT,2024-01-01
+oracle L=5 proportional: fills and PnL = Phase 7,True,XRPUSDT,2024-01-01
+grid times = Phase 7 signal times,True,XRPUSDT,2024-02-01
+Phase 4 ret_100ms = Phase 7 signal ret,True,XRPUSDT,2024-02-01
+recomputed ret_100ms = Phase 4 grid,True,XRPUSDT,2024-02-01
+recomputed ret_500ms = Phase 4 grid,True,XRPUSDT,2024-02-01
+recomputed ret_1000ms = Phase 4 grid,True,XRPUSDT,2024-02-01
+S0 L=1 pessimistic: fills and PnL = Phase 7,True,XRPUSDT,2024-02-01
+S0 L=5 pessimistic: fills and PnL = Phase 7,True,XRPUSDT,2024-02-01
+S0 L=50 pessimistic: fills and PnL = Phase 7,True,XRPUSDT,2024-02-01
+oracle L=5 pessimistic: fills and PnL = Phase 7,True,XRPUSDT,2024-02-01
+S0 L=1 proportional: fills and PnL = Phase 7,True,XRPUSDT,2024-02-01
+S0 L=5 proportional: fills and PnL = Phase 7,True,XRPUSDT,2024-02-01
+S0 L=50 proportional: fills and PnL = Phase 7,True,XRPUSDT,2024-02-01
+oracle L=5 proportional: fills and PnL = Phase 7,True,XRPUSDT,2024-02-01
+grid times = Phase 7 signal times,True,XRPUSDT,2024-03-01
+Phase 4 ret_100ms = Phase 7 signal ret,True,XRPUSDT,2024-03-01
+recomputed ret_100ms = Phase 4 grid,True,XRPUSDT,2024-03-01
+recomputed ret_500ms = Phase 4 grid,True,XRPUSDT,2024-03-01
+recomputed ret_1000ms = Phase 4 grid,True,XRPUSDT,2024-03-01
+S0 L=1 pessimistic: fills and PnL = Phase 7,True,XRPUSDT,2024-03-01
+S0 L=5 pessimistic: fills and PnL = Phase 7,True,XRPUSDT,2024-03-01
+S0 L=50 pessimistic: fills and PnL = Phase 7,True,XRPUSDT,2024-03-01
+oracle L=5 pessimistic: fills and PnL = Phase 7,True,XRPUSDT,2024-03-01
+S0 L=1 proportional: fills and PnL = Phase 7,True,XRPUSDT,2024-03-01
+S0 L=5 proportional: fills and PnL = Phase 7,True,XRPUSDT,2024-03-01
+S0 L=50 proportional: fills and PnL = Phase 7,True,XRPUSDT,2024-03-01
+oracle L=5 proportional: fills and PnL = Phase 7,True,XRPUSDT,2024-03-01
