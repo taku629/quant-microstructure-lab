@@ -1,0 +1,14 @@
+item,identical,symbol,date
+grid times = Phase 7 signal times,True,BTCUSDT,2023-08-01
+Phase 4 ret_100ms = Phase 7 signal ret,True,BTCUSDT,2023-08-01
+recomputed ret_100ms = Phase 4 grid,True,BTCUSDT,2023-08-01
+recomputed ret_500ms = Phase 4 grid,True,BTCUSDT,2023-08-01
+recomputed ret_1000ms = Phase 4 grid,True,BTCUSDT,2023-08-01
+S0 L=1 pessimistic: fills and PnL = Phase 7,True,BTCUSDT,2023-08-01
+S0 L=5 pessimistic: fills and PnL = Phase 7,True,BTCUSDT,2023-08-01
+S0 L=50 pessimistic: fills and PnL = Phase 7,True,BTCUSDT,2023-08-01
+oracle L=5 pessimistic: fills and PnL = Phase 7,True,BTCUSDT,2023-08-01
+S0 L=1 proportional: fills and PnL = Phase 7,True,BTCUSDT,2023-08-01
+S0 L=5 proportional: fills and PnL = Phase 7,True,BTCUSDT,2023-08-01
+S0 L=50 proportional: fills and PnL = Phase 7,True,BTCUSDT,2023-08-01
+oracle L=5 proportional: fills and PnL = Phase 7,True,BTCUSDT,2023-08-01
