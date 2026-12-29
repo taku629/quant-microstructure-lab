@@ -66,8 +66,12 @@ def load_day(date: dt.date, root: Path, symbol: str = "BTCUSDT",
                       "bookticker_sha256": binance_archive.sha256(bpath), "trades_sha256": binance_archive.sha256(tpath)}
 
 
-def build_day(date: dt.date, root: Path, symbol: str = "BTCUSDT", tick: float | None = TICK) -> Day:
-    book, tr, info = load_day(date, root, symbol, tick)
+def build_day(date: dt.date, root: Path, symbol: str = "BTCUSDT", tick: float | None = TICK,
+              loader=None) -> Day:
+    """Build one symbol-day. ``loader`` defaults to :func:`load_day` (the archive's
+    bookTicker); :func:`qml.tardis_feed.load_day` builds the same grid from a
+    Tardis.dev ``book_ticker`` file."""
+    book, tr, info = (loader or load_day)(date, root, symbol, tick)
     tick = info.get("tick", tick)
     book = features.build_event_features(book, ofi_windows_ms=(), inplace=True)
     pub = (book["local_timestamp"] - book["timestamp"]).to_numpy()

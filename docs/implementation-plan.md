@@ -445,5 +445,12 @@ two untouched 20-day blocks (items 121, 122).
      2024 needs up to 9 GB; the data stage should cap its parallelism by
      measured size, not by day count — `infra`
 
+128. **data: second L1 feed for a later regime** — `qml.tardis_feed` loads
+     Tardis.dev `book_ticker` free files into the same pipeline (checked end
+     to end on BTCUSDT 2024-04-01, no model fitted).
+     `scripts/compare_feeds.py` compares it with the archive on days both
+     cover. It is waiting for overlap days (2023-06 … 2024-03), which the
+     free quota has blocked so far — `data`
+
 Phase 16+ (do **not** start without approval): multi-level depth (Tardis.dev
 free files, once the anonymous quota allows), other venues, larger models.
