@@ -20,6 +20,10 @@ one row to ``reports/feeds/feed_comparison.csv``:
   * the correlation of the 100 ms and 1 s forward returns, and the share
     where their sign agrees.
 
+Each grid is sampled on its own observation clock: the archive's
+``event_time`` and Tardis.dev's capture time, a few ms later. Even identical
+updates would therefore not give a same-mid share of 1.
+
 Usage:
 
     python scripts/fetch_tardis_free.py --symbols BTCUSDT --start 2023-06 --end 2024-03 --data-types book_ticker
@@ -82,7 +86,8 @@ def main(argv: list[str] | None = None) -> int:
     p.add_argument("--end", default="2024-03")
     p.add_argument("--data-root", default=str(ROOT / "data"))
     p.add_argument("--out", default=str(ROOT / "reports" / "feeds"))
-    p.add_argument("--keep-raw", action="store_true", help="keep the archive bookTicker zip after use")
+    p.add_argument("--keep-raw", action="store_true",
+                   help="keep archive zips this run downloaded (zips already cached are always kept)")
     a = p.parse_args(argv)
     root, out = Path(a.data_root), Path(a.out)
     out.mkdir(parents=True, exist_ok=True)
@@ -95,6 +100,8 @@ def main(argv: list[str] | None = None) -> int:
                 print(f"[skip] {s} {d}: no Tardis.dev file")
                 continue
             print(f"[feeds] {s} {d}", flush=True)
+            raw = [binance_archive.local_path(root, "futures/um", t, s, d) for t in ("bookTicker", "trades")]
+            fetched_here = [p for p in raw if not p.exists()]  # only these are deleted afterwards
             da = panel.build_day(d, root, s, tick=None)
             sa = da.summary
             ga = da.grid
@@ -114,8 +121,9 @@ def main(argv: list[str] | None = None) -> int:
             row |= compare(ga, gt)
             rows.append(row)
             pd.DataFrame(rows).to_csv(out / "feed_comparison.csv", index=False)
-            if not a.keep_raw:  # archive bookTicker zips are 0.3–0.6 GB each
-                binance_archive.local_path(root, "futures/um", "bookTicker", s, d).unlink(missing_ok=True)
+            if not a.keep_raw:  # zips this run downloaded (0.3–0.6 GB each); cached ones are kept
+                for p in fetched_here:
+                    p.unlink(missing_ok=True)
     if not rows:
         print("No symbol-day has both feeds yet.")
         return 1
