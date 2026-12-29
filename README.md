@@ -14,11 +14,11 @@ predictability, latency, and transaction costs (simulated, never live).
   [phase 6](docs/results-phase6.md), [phase 7](docs/results-phase7.md), [phase 8](docs/results-phase8.md),
   [phase 9](docs/results-phase9.md), [phase 10](docs/results-phase10.md),
   [phase 11](docs/results-phase11.md), [phase 12](docs/results-phase12.md),
-  [phase 13](docs/results-phase13.md), [phase 14](docs/results-phase14.md) and
-  [phase 15](docs/results-phase15.md), including the hypotheses that were
+  [phase 13](docs/results-phase13.md), [phase 14](docs/results-phase14.md),
+  [phase 15](docs/results-phase15.md) and [phase 16](docs/results-phase16.md), including the hypotheses that were
   **not** supported.
 
-**Status: Phase 15 complete.** What the fifteen phases established, what was
+**Status: Phase 16 complete.** What the sixteen phases established, what was
 overturned and what is untested: [docs/synthesis.md](docs/synthesis.md). Phase 1: data pipeline and descriptive/univariate
 analysis on one day. Phase 2: trades, trade-flow imbalance, Stoikov micro-price,
 ridge models with bootstrap CIs, cost break-even, tick-by-tick vs conflated feeds.
@@ -60,6 +60,9 @@ days that no phase had used (the 4th of each month).
 Phase 15: a second one-shot test. 16 training days, weighted by recency or
 equally, against 2 days, run once on two untouched 20-day blocks of four
 perpetuals.
+Phase 16: why Phase 7's perfect 100 ms oracle still lost. Its horizon, the
+refresh of its signal, the round-trip latency and whether it cancels were
+varied one at a time on Phase 7's quoter.
 No further phase is started. See [docs/research-plan.md](docs/research-plan.md).
 
 ## Reproduce Phase 1 (Ubuntu / WSL2)

@@ -61,6 +61,7 @@ days.
 | Nothing survives taker fees | Phase 2: gross edges 0.16–0.85 bps against ≈ 20 bps round-trip fees | n/a |
 | Passive orders at the touch are adversely selected | Phase 3: −0.6 to −0.7 bps within 1 s. Phase 4: −0.6 (BTC) to −1.3 bps (ADA), on every contract, even with short queues | no (simulated, same panels) |
 | A two-sided quoter at the touch loses, and the 100 ms forecast cannot rescue it | Phase 7: −0.58 to −1.09 bps per fill on every contract. Phases 7–8: withdrawing the side predicted to be picked off helps on no contract and is significantly worse on 4–6 of 9, with ridge, trees or CNN | no (simulated) |
+| Perfect foresight pays a quoter at the touch only through fresh signals and cancels | Phase 16: the quoter breaks even between 100 ms and 500 ms of perfect foresight. A fresh (10 ms) perfect 100 ms signal with a 1 ms round trip roughly breaks even; keeping resting orders gives back most of any gain | no (simulated, Phase 7's days) |
 | Reacting to the public feed puts an order far back in the queue | Phase 5: at 1 ms already behind 2–9× the queue that created the level | no |
 
 ## 2. Overturned or fragile
@@ -77,6 +78,7 @@ result first reported was later weakened or reversed.
 | Weighting recent training days more (half-life 4 days) helps the trees and the CNN | It held on the block it was tuned on (Phases 11–12). On two untouched blocks it is −0.03 and −0.07 pp, and significantly smaller than before | Phase 11 → Phase 15 |
 | The trees beat the CNN | True with 2 training days. With 16 days the CNN is ahead (+0.48 pp at 100 ms, mostly BTCUSDT; +1.01 pp at 500 ms on all 4 contracts) | Phases 8, 9, 13, 15 |
 | Larger-tick contracts are more predictable and give better passive fills | Both reversed: BTC and ETH are the most predictable at 100 ms, and passive fills are worse on large-tick contracts | Phase 4 |
+| Even a perfect 100 ms signal loses 0.24–0.65 bps per fill | Mostly the staleness of Phase 7's oracle: its signal was refreshed every 100 ms, so half its window had passed on average. Refreshed every 10 ms with a 1 ms round trip it loses 0.20 / 0.07 bps per fill and breaks even per day | Phase 7 → Phase 16 |
 
 **Lesson.** Per-contract count rules ("significant on ≥ 7 of 9") with
 8 test days mostly measure statistical power. Which contracts miss changes

@@ -339,6 +339,11 @@ Open items (also in [implementation-plan.md](implementation-plan.md)):
 * **Why the oracle loses.** A perfect 100 ms signal still loses 0.24–0.65 bps
   per fill. How much of that is the 100 ms grid and how much the 5 ms latency
   is not measured.
+  *Addendum (Phase 16):* measured in [results-phase16.md](results-phase16.md).
+  Most of it is the 100 ms grid. With its signal refreshed every 10 ms and a
+  1 ms round trip, the same oracle loses 0.20 (pessimistic) and 0.07
+  (proportional) bps per fill pooled, and breaks even per day. A 1 ms round
+  trip alone, on the 100 ms grid, recovers 0.07–0.08 bps per fill.
 
 ## Code review after the first publication
 

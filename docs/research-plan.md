@@ -151,5 +151,10 @@ pipeline; it is **not** enough for general conclusions.
   days) against 2 days and against equal weights, with the nine-seed CNN and
   the trees, once on two untouched blocks (July 2023, February 2024). More
   days replicate; recency weighting does not.
+* **Phase 16 (done, see [phase16-plan.md](phase16-plan.md), [results-phase16.md](results-phase16.md)).**
+  Why Phase 7's perfect 100 ms oracle lost: horizon, signal refresh,
+  latency and cancel versus keep, varied one at a time on Phase 7's quoter.
+  Mostly the 100 ms refresh; the quoter breaks even between 100 ms and
+  500 ms of perfect foresight.
 * **Later phases (not started; need approval).** Depth beyond L1, other
   venues, larger models. No live trading, ever.

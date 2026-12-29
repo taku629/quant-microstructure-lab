@@ -186,9 +186,8 @@ Open items found during Phase 7
     and 5 at 50 ms; inventory-skewed quoting needs depth beyond L1 — `research`, `data`
 71. **sim: one-way feedback delay** — own fills are learnt one round trip late;
     a separate feedback delay would measure that assumption's effect — `sim`
-72. **research: why the oracle loses** — a perfect 100 ms signal still loses
-    0.24–0.65 bps per fill; grid resolution vs latency not separated —
-    `research`
+72. ~~**research: why the oracle loses**~~ — done in Phase 16: mostly the
+    100 ms refresh of its signal; see [results-phase16.md](results-phase16.md)
 
 Phase 8 (implemented; plan and issue list in [phase8-plan.md](phase8-plan.md),
 results in [results-phase8.md](results-phase8.md))
@@ -452,5 +451,19 @@ two untouched 20-day blocks (items 121, 122).
      cover. It is waiting for overlap days (2023-06 … 2024-03), which the
      free quota has blocked so far — `data`
 
-Phase 16+ (do **not** start without approval): multi-level depth (Tardis.dev
+Phase 16 (implemented; plan in [phase16-plan.md](phase16-plan.md), results
+in [results-phase16.md](results-phase16.md)): the Phase 7 oracle decomposed
+by horizon, refresh, latency and action (item 72).
+
+129. ~~**sim: oracle decomposition**~~ — done: P16-1 … P16-3. The quoter
+     breaks even between 100 ms and 500 ms of perfect foresight; the gain
+     runs through cancels
+130. **sim: break-even foresight** — horizons between 100 ms and 500 ms, and
+     an oracle that is right only with a given probability, to place real
+     forecasts on the same scale — `sim`, `research`
+131. **sim: message limits** — the cancelling oracle sends many more cancels;
+     exchange message limits and cancel-to-fill ratios are not modelled —
+     `sim`
+
+Phase 17+ (do **not** start without approval): multi-level depth (Tardis.dev
 free files, once the anonymous quota allows), other venues, larger models.
