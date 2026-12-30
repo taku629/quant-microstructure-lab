@@ -448,8 +448,15 @@ two untouched 20-day blocks (items 121, 122).
      Tardis.dev `book_ticker` free files into the same pipeline (checked end
      to end on BTCUSDT 2024-04-01, no model fitted).
      `scripts/compare_feeds.py` compares it with the archive on days both
-     cover. It is waiting for overlap days (2023-06 … 2024-03), which the
-     free quota has blocked so far — `data`
+     cover. One overlap day so far (BTCUSDT 2023-06-01,
+     `reports/feeds/feed_comparison.csv`): 11.39 M vs 11.40 M rows, 137,926
+     vs 137,956 mid changes, the same mid on 98.6% of the 100 ms grid,
+     correlation 0.99 for imbalance and 0.94 for 100 ms order-flow
+     imbalance, and 99.0% sign agreement of the 100 ms return; but the
+     correlation of the 100 ms return is only 0.57 (0.86 at 1 s), not yet
+     explained. Median publication delay 5.0 ms (archive) vs 3.0 ms. One
+     day is not enough to plan on; the other overlap days are still
+     blocked by the free quota — `data`
 
 Phase 16 (implemented; plan in [phase16-plan.md](phase16-plan.md), results
 in [results-phase16.md](results-phase16.md)): the Phase 7 oracle decomposed
