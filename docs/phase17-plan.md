@@ -195,4 +195,12 @@ other cell is new.
 
 ## Check results
 
-*Draft: the check is running; results will be added here before the plan is final.*
+**Passed: 1,584 of 1,584 items identical over all 72 symbol-days**
+(`reports/phase17/check_vs_phase16.csv`; one file per symbol-day in
+`reports/phase17/check/`). Every symbol-day passed all 22 items:
+* S0 and the perfect oracle at h = 100 and 500 ms reproduce Phase 16's
+  fills under both queue models;
+* the flip draws are constant within blocks, have the stated share, repeat
+  with the same seed and differ between seeds.
+
+No cell with h = 200 or 300 ms, and no degraded cell, has been simulated.

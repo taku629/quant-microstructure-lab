@@ -1,0 +1,1585 @@
+item,identical,symbol,date
+S0 L=5 pessimistic: fills = Phase 16,True,ADAUSDT,2023-08-01
+oracle h=100 g=10 L=5 pessimistic: fills = Phase 16,True,ADAUSDT,2023-08-01
+oracle h=500 g=10 L=5 pessimistic: fills = Phase 16,True,ADAUSDT,2023-08-01
+S0 L=5 proportional: fills = Phase 16,True,ADAUSDT,2023-08-01
+oracle h=100 g=10 L=5 proportional: fills = Phase 16,True,ADAUSDT,2023-08-01
+oracle h=500 g=10 L=5 proportional: fills = Phase 16,True,ADAUSDT,2023-08-01
+p=0.9: flips constant within each 100 ms block,True,ADAUSDT,2023-08-01
+p=0.9: flip share within 4 s.e. of 1 - p (0.1003),True,ADAUSDT,2023-08-01
+p=0.9: same seed gives the same flips,True,ADAUSDT,2023-08-01
+p=0.9: seeds 0 and 1 differ,True,ADAUSDT,2023-08-01
+p=0.8: flips constant within each 100 ms block,True,ADAUSDT,2023-08-01
+p=0.8: flip share within 4 s.e. of 1 - p (0.1995),True,ADAUSDT,2023-08-01
+p=0.8: same seed gives the same flips,True,ADAUSDT,2023-08-01
+p=0.8: seeds 0 and 1 differ,True,ADAUSDT,2023-08-01
+p=0.7: flips constant within each 100 ms block,True,ADAUSDT,2023-08-01
+p=0.7: flip share within 4 s.e. of 1 - p (0.3000),True,ADAUSDT,2023-08-01
+p=0.7: same seed gives the same flips,True,ADAUSDT,2023-08-01
+p=0.7: seeds 0 and 1 differ,True,ADAUSDT,2023-08-01
+p=0.6: flips constant within each 100 ms block,True,ADAUSDT,2023-08-01
+p=0.6: flip share within 4 s.e. of 1 - p (0.4002),True,ADAUSDT,2023-08-01
+p=0.6: same seed gives the same flips,True,ADAUSDT,2023-08-01
+p=0.6: seeds 0 and 1 differ,True,ADAUSDT,2023-08-01
+S0 L=5 pessimistic: fills = Phase 16,True,ADAUSDT,2023-09-01
+oracle h=100 g=10 L=5 pessimistic: fills = Phase 16,True,ADAUSDT,2023-09-01
+oracle h=500 g=10 L=5 pessimistic: fills = Phase 16,True,ADAUSDT,2023-09-01
+S0 L=5 proportional: fills = Phase 16,True,ADAUSDT,2023-09-01
+oracle h=100 g=10 L=5 proportional: fills = Phase 16,True,ADAUSDT,2023-09-01
+oracle h=500 g=10 L=5 proportional: fills = Phase 16,True,ADAUSDT,2023-09-01
+p=0.9: flips constant within each 100 ms block,True,ADAUSDT,2023-09-01
+p=0.9: flip share within 4 s.e. of 1 - p (0.1001),True,ADAUSDT,2023-09-01
+p=0.9: same seed gives the same flips,True,ADAUSDT,2023-09-01
+p=0.9: seeds 0 and 1 differ,True,ADAUSDT,2023-09-01
+p=0.8: flips constant within each 100 ms block,True,ADAUSDT,2023-09-01
+p=0.8: flip share within 4 s.e. of 1 - p (0.1997),True,ADAUSDT,2023-09-01
+p=0.8: same seed gives the same flips,True,ADAUSDT,2023-09-01
+p=0.8: seeds 0 and 1 differ,True,ADAUSDT,2023-09-01
+p=0.7: flips constant within each 100 ms block,True,ADAUSDT,2023-09-01
+p=0.7: flip share within 4 s.e. of 1 - p (0.2997),True,ADAUSDT,2023-09-01
+p=0.7: same seed gives the same flips,True,ADAUSDT,2023-09-01
+p=0.7: seeds 0 and 1 differ,True,ADAUSDT,2023-09-01
+p=0.6: flips constant within each 100 ms block,True,ADAUSDT,2023-09-01
+p=0.6: flip share within 4 s.e. of 1 - p (0.3998),True,ADAUSDT,2023-09-01
+p=0.6: same seed gives the same flips,True,ADAUSDT,2023-09-01
+p=0.6: seeds 0 and 1 differ,True,ADAUSDT,2023-09-01
+S0 L=5 pessimistic: fills = Phase 16,True,ADAUSDT,2023-10-01
+oracle h=100 g=10 L=5 pessimistic: fills = Phase 16,True,ADAUSDT,2023-10-01
+oracle h=500 g=10 L=5 pessimistic: fills = Phase 16,True,ADAUSDT,2023-10-01
+S0 L=5 proportional: fills = Phase 16,True,ADAUSDT,2023-10-01
+oracle h=100 g=10 L=5 proportional: fills = Phase 16,True,ADAUSDT,2023-10-01
+oracle h=500 g=10 L=5 proportional: fills = Phase 16,True,ADAUSDT,2023-10-01
+p=0.9: flips constant within each 100 ms block,True,ADAUSDT,2023-10-01
+p=0.9: flip share within 4 s.e. of 1 - p (0.0998),True,ADAUSDT,2023-10-01
+p=0.9: same seed gives the same flips,True,ADAUSDT,2023-10-01
+p=0.9: seeds 0 and 1 differ,True,ADAUSDT,2023-10-01
+p=0.8: flips constant within each 100 ms block,True,ADAUSDT,2023-10-01
+p=0.8: flip share within 4 s.e. of 1 - p (0.2006),True,ADAUSDT,2023-10-01
+p=0.8: same seed gives the same flips,True,ADAUSDT,2023-10-01
+p=0.8: seeds 0 and 1 differ,True,ADAUSDT,2023-10-01
+p=0.7: flips constant within each 100 ms block,True,ADAUSDT,2023-10-01
+p=0.7: flip share within 4 s.e. of 1 - p (0.3006),True,ADAUSDT,2023-10-01
+p=0.7: same seed gives the same flips,True,ADAUSDT,2023-10-01
+p=0.7: seeds 0 and 1 differ,True,ADAUSDT,2023-10-01
+p=0.6: flips constant within each 100 ms block,True,ADAUSDT,2023-10-01
+p=0.6: flip share within 4 s.e. of 1 - p (0.4005),True,ADAUSDT,2023-10-01
+p=0.6: same seed gives the same flips,True,ADAUSDT,2023-10-01
+p=0.6: seeds 0 and 1 differ,True,ADAUSDT,2023-10-01
+S0 L=5 pessimistic: fills = Phase 16,True,ADAUSDT,2023-11-01
+oracle h=100 g=10 L=5 pessimistic: fills = Phase 16,True,ADAUSDT,2023-11-01
+oracle h=500 g=10 L=5 pessimistic: fills = Phase 16,True,ADAUSDT,2023-11-01
+S0 L=5 proportional: fills = Phase 16,True,ADAUSDT,2023-11-01
+oracle h=100 g=10 L=5 proportional: fills = Phase 16,True,ADAUSDT,2023-11-01
+oracle h=500 g=10 L=5 proportional: fills = Phase 16,True,ADAUSDT,2023-11-01
+p=0.9: flips constant within each 100 ms block,True,ADAUSDT,2023-11-01
+p=0.9: flip share within 4 s.e. of 1 - p (0.1000),True,ADAUSDT,2023-11-01
+p=0.9: same seed gives the same flips,True,ADAUSDT,2023-11-01
+p=0.9: seeds 0 and 1 differ,True,ADAUSDT,2023-11-01
+p=0.8: flips constant within each 100 ms block,True,ADAUSDT,2023-11-01
+p=0.8: flip share within 4 s.e. of 1 - p (0.2001),True,ADAUSDT,2023-11-01
+p=0.8: same seed gives the same flips,True,ADAUSDT,2023-11-01
+p=0.8: seeds 0 and 1 differ,True,ADAUSDT,2023-11-01
+p=0.7: flips constant within each 100 ms block,True,ADAUSDT,2023-11-01
+p=0.7: flip share within 4 s.e. of 1 - p (0.2992),True,ADAUSDT,2023-11-01
+p=0.7: same seed gives the same flips,True,ADAUSDT,2023-11-01
+p=0.7: seeds 0 and 1 differ,True,ADAUSDT,2023-11-01
+p=0.6: flips constant within each 100 ms block,True,ADAUSDT,2023-11-01
+p=0.6: flip share within 4 s.e. of 1 - p (0.3996),True,ADAUSDT,2023-11-01
+p=0.6: same seed gives the same flips,True,ADAUSDT,2023-11-01
+p=0.6: seeds 0 and 1 differ,True,ADAUSDT,2023-11-01
+S0 L=5 pessimistic: fills = Phase 16,True,ADAUSDT,2023-12-01
+oracle h=100 g=10 L=5 pessimistic: fills = Phase 16,True,ADAUSDT,2023-12-01
+oracle h=500 g=10 L=5 pessimistic: fills = Phase 16,True,ADAUSDT,2023-12-01
+S0 L=5 proportional: fills = Phase 16,True,ADAUSDT,2023-12-01
+oracle h=100 g=10 L=5 proportional: fills = Phase 16,True,ADAUSDT,2023-12-01
+oracle h=500 g=10 L=5 proportional: fills = Phase 16,True,ADAUSDT,2023-12-01
+p=0.9: flips constant within each 100 ms block,True,ADAUSDT,2023-12-01
+p=0.9: flip share within 4 s.e. of 1 - p (0.0999),True,ADAUSDT,2023-12-01
+p=0.9: same seed gives the same flips,True,ADAUSDT,2023-12-01
+p=0.9: seeds 0 and 1 differ,True,ADAUSDT,2023-12-01
+p=0.8: flips constant within each 100 ms block,True,ADAUSDT,2023-12-01
+p=0.8: flip share within 4 s.e. of 1 - p (0.1997),True,ADAUSDT,2023-12-01
+p=0.8: same seed gives the same flips,True,ADAUSDT,2023-12-01
+p=0.8: seeds 0 and 1 differ,True,ADAUSDT,2023-12-01
+p=0.7: flips constant within each 100 ms block,True,ADAUSDT,2023-12-01
+p=0.7: flip share within 4 s.e. of 1 - p (0.3001),True,ADAUSDT,2023-12-01
+p=0.7: same seed gives the same flips,True,ADAUSDT,2023-12-01
+p=0.7: seeds 0 and 1 differ,True,ADAUSDT,2023-12-01
+p=0.6: flips constant within each 100 ms block,True,ADAUSDT,2023-12-01
+p=0.6: flip share within 4 s.e. of 1 - p (0.4011),True,ADAUSDT,2023-12-01
+p=0.6: same seed gives the same flips,True,ADAUSDT,2023-12-01
+p=0.6: seeds 0 and 1 differ,True,ADAUSDT,2023-12-01
+S0 L=5 pessimistic: fills = Phase 16,True,ADAUSDT,2024-01-01
+oracle h=100 g=10 L=5 pessimistic: fills = Phase 16,True,ADAUSDT,2024-01-01
+oracle h=500 g=10 L=5 pessimistic: fills = Phase 16,True,ADAUSDT,2024-01-01
+S0 L=5 proportional: fills = Phase 16,True,ADAUSDT,2024-01-01
+oracle h=100 g=10 L=5 proportional: fills = Phase 16,True,ADAUSDT,2024-01-01
+oracle h=500 g=10 L=5 proportional: fills = Phase 16,True,ADAUSDT,2024-01-01
+p=0.9: flips constant within each 100 ms block,True,ADAUSDT,2024-01-01
+p=0.9: flip share within 4 s.e. of 1 - p (0.1000),True,ADAUSDT,2024-01-01
+p=0.9: same seed gives the same flips,True,ADAUSDT,2024-01-01
+p=0.9: seeds 0 and 1 differ,True,ADAUSDT,2024-01-01
+p=0.8: flips constant within each 100 ms block,True,ADAUSDT,2024-01-01
+p=0.8: flip share within 4 s.e. of 1 - p (0.2000),True,ADAUSDT,2024-01-01
+p=0.8: same seed gives the same flips,True,ADAUSDT,2024-01-01
+p=0.8: seeds 0 and 1 differ,True,ADAUSDT,2024-01-01
+p=0.7: flips constant within each 100 ms block,True,ADAUSDT,2024-01-01
+p=0.7: flip share within 4 s.e. of 1 - p (0.2995),True,ADAUSDT,2024-01-01
+p=0.7: same seed gives the same flips,True,ADAUSDT,2024-01-01
+p=0.7: seeds 0 and 1 differ,True,ADAUSDT,2024-01-01
+p=0.6: flips constant within each 100 ms block,True,ADAUSDT,2024-01-01
+p=0.6: flip share within 4 s.e. of 1 - p (0.4006),True,ADAUSDT,2024-01-01
+p=0.6: same seed gives the same flips,True,ADAUSDT,2024-01-01
+p=0.6: seeds 0 and 1 differ,True,ADAUSDT,2024-01-01
+S0 L=5 pessimistic: fills = Phase 16,True,ADAUSDT,2024-02-01
+oracle h=100 g=10 L=5 pessimistic: fills = Phase 16,True,ADAUSDT,2024-02-01
+oracle h=500 g=10 L=5 pessimistic: fills = Phase 16,True,ADAUSDT,2024-02-01
+S0 L=5 proportional: fills = Phase 16,True,ADAUSDT,2024-02-01
+oracle h=100 g=10 L=5 proportional: fills = Phase 16,True,ADAUSDT,2024-02-01
+oracle h=500 g=10 L=5 proportional: fills = Phase 16,True,ADAUSDT,2024-02-01
+p=0.9: flips constant within each 100 ms block,True,ADAUSDT,2024-02-01
+p=0.9: flip share within 4 s.e. of 1 - p (0.0997),True,ADAUSDT,2024-02-01
+p=0.9: same seed gives the same flips,True,ADAUSDT,2024-02-01
+p=0.9: seeds 0 and 1 differ,True,ADAUSDT,2024-02-01
+p=0.8: flips constant within each 100 ms block,True,ADAUSDT,2024-02-01
+p=0.8: flip share within 4 s.e. of 1 - p (0.1996),True,ADAUSDT,2024-02-01
+p=0.8: same seed gives the same flips,True,ADAUSDT,2024-02-01
+p=0.8: seeds 0 and 1 differ,True,ADAUSDT,2024-02-01
+p=0.7: flips constant within each 100 ms block,True,ADAUSDT,2024-02-01
+p=0.7: flip share within 4 s.e. of 1 - p (0.2998),True,ADAUSDT,2024-02-01
+p=0.7: same seed gives the same flips,True,ADAUSDT,2024-02-01
+p=0.7: seeds 0 and 1 differ,True,ADAUSDT,2024-02-01
+p=0.6: flips constant within each 100 ms block,True,ADAUSDT,2024-02-01
+p=0.6: flip share within 4 s.e. of 1 - p (0.4006),True,ADAUSDT,2024-02-01
+p=0.6: same seed gives the same flips,True,ADAUSDT,2024-02-01
+p=0.6: seeds 0 and 1 differ,True,ADAUSDT,2024-02-01
+S0 L=5 pessimistic: fills = Phase 16,True,ADAUSDT,2024-03-01
+oracle h=100 g=10 L=5 pessimistic: fills = Phase 16,True,ADAUSDT,2024-03-01
+oracle h=500 g=10 L=5 pessimistic: fills = Phase 16,True,ADAUSDT,2024-03-01
+S0 L=5 proportional: fills = Phase 16,True,ADAUSDT,2024-03-01
+oracle h=100 g=10 L=5 proportional: fills = Phase 16,True,ADAUSDT,2024-03-01
+oracle h=500 g=10 L=5 proportional: fills = Phase 16,True,ADAUSDT,2024-03-01
+p=0.9: flips constant within each 100 ms block,True,ADAUSDT,2024-03-01
+p=0.9: flip share within 4 s.e. of 1 - p (0.1001),True,ADAUSDT,2024-03-01
+p=0.9: same seed gives the same flips,True,ADAUSDT,2024-03-01
+p=0.9: seeds 0 and 1 differ,True,ADAUSDT,2024-03-01
+p=0.8: flips constant within each 100 ms block,True,ADAUSDT,2024-03-01
+p=0.8: flip share within 4 s.e. of 1 - p (0.2003),True,ADAUSDT,2024-03-01
+p=0.8: same seed gives the same flips,True,ADAUSDT,2024-03-01
+p=0.8: seeds 0 and 1 differ,True,ADAUSDT,2024-03-01
+p=0.7: flips constant within each 100 ms block,True,ADAUSDT,2024-03-01
+p=0.7: flip share within 4 s.e. of 1 - p (0.3007),True,ADAUSDT,2024-03-01
+p=0.7: same seed gives the same flips,True,ADAUSDT,2024-03-01
+p=0.7: seeds 0 and 1 differ,True,ADAUSDT,2024-03-01
+p=0.6: flips constant within each 100 ms block,True,ADAUSDT,2024-03-01
+p=0.6: flip share within 4 s.e. of 1 - p (0.3999),True,ADAUSDT,2024-03-01
+p=0.6: same seed gives the same flips,True,ADAUSDT,2024-03-01
+p=0.6: seeds 0 and 1 differ,True,ADAUSDT,2024-03-01
+S0 L=5 pessimistic: fills = Phase 16,True,BNBUSDT,2023-08-01
+oracle h=100 g=10 L=5 pessimistic: fills = Phase 16,True,BNBUSDT,2023-08-01
+oracle h=500 g=10 L=5 pessimistic: fills = Phase 16,True,BNBUSDT,2023-08-01
+S0 L=5 proportional: fills = Phase 16,True,BNBUSDT,2023-08-01
+oracle h=100 g=10 L=5 proportional: fills = Phase 16,True,BNBUSDT,2023-08-01
+oracle h=500 g=10 L=5 proportional: fills = Phase 16,True,BNBUSDT,2023-08-01
+p=0.9: flips constant within each 100 ms block,True,BNBUSDT,2023-08-01
+p=0.9: flip share within 4 s.e. of 1 - p (0.1003),True,BNBUSDT,2023-08-01
+p=0.9: same seed gives the same flips,True,BNBUSDT,2023-08-01
+p=0.9: seeds 0 and 1 differ,True,BNBUSDT,2023-08-01
+p=0.8: flips constant within each 100 ms block,True,BNBUSDT,2023-08-01
+p=0.8: flip share within 4 s.e. of 1 - p (0.2003),True,BNBUSDT,2023-08-01
+p=0.8: same seed gives the same flips,True,BNBUSDT,2023-08-01
+p=0.8: seeds 0 and 1 differ,True,BNBUSDT,2023-08-01
+p=0.7: flips constant within each 100 ms block,True,BNBUSDT,2023-08-01
+p=0.7: flip share within 4 s.e. of 1 - p (0.2992),True,BNBUSDT,2023-08-01
+p=0.7: same seed gives the same flips,True,BNBUSDT,2023-08-01
+p=0.7: seeds 0 and 1 differ,True,BNBUSDT,2023-08-01
+p=0.6: flips constant within each 100 ms block,True,BNBUSDT,2023-08-01
+p=0.6: flip share within 4 s.e. of 1 - p (0.4008),True,BNBUSDT,2023-08-01
+p=0.6: same seed gives the same flips,True,BNBUSDT,2023-08-01
+p=0.6: seeds 0 and 1 differ,True,BNBUSDT,2023-08-01
+S0 L=5 pessimistic: fills = Phase 16,True,BNBUSDT,2023-09-01
+oracle h=100 g=10 L=5 pessimistic: fills = Phase 16,True,BNBUSDT,2023-09-01
+oracle h=500 g=10 L=5 pessimistic: fills = Phase 16,True,BNBUSDT,2023-09-01
+S0 L=5 proportional: fills = Phase 16,True,BNBUSDT,2023-09-01
+oracle h=100 g=10 L=5 proportional: fills = Phase 16,True,BNBUSDT,2023-09-01
+oracle h=500 g=10 L=5 proportional: fills = Phase 16,True,BNBUSDT,2023-09-01
+p=0.9: flips constant within each 100 ms block,True,BNBUSDT,2023-09-01
+p=0.9: flip share within 4 s.e. of 1 - p (0.1001),True,BNBUSDT,2023-09-01
+p=0.9: same seed gives the same flips,True,BNBUSDT,2023-09-01
+p=0.9: seeds 0 and 1 differ,True,BNBUSDT,2023-09-01
+p=0.8: flips constant within each 100 ms block,True,BNBUSDT,2023-09-01
+p=0.8: flip share within 4 s.e. of 1 - p (0.1994),True,BNBUSDT,2023-09-01
+p=0.8: same seed gives the same flips,True,BNBUSDT,2023-09-01
+p=0.8: seeds 0 and 1 differ,True,BNBUSDT,2023-09-01
+p=0.7: flips constant within each 100 ms block,True,BNBUSDT,2023-09-01
+p=0.7: flip share within 4 s.e. of 1 - p (0.2999),True,BNBUSDT,2023-09-01
+p=0.7: same seed gives the same flips,True,BNBUSDT,2023-09-01
+p=0.7: seeds 0 and 1 differ,True,BNBUSDT,2023-09-01
+p=0.6: flips constant within each 100 ms block,True,BNBUSDT,2023-09-01
+p=0.6: flip share within 4 s.e. of 1 - p (0.4001),True,BNBUSDT,2023-09-01
+p=0.6: same seed gives the same flips,True,BNBUSDT,2023-09-01
+p=0.6: seeds 0 and 1 differ,True,BNBUSDT,2023-09-01
+S0 L=5 pessimistic: fills = Phase 16,True,BNBUSDT,2023-10-01
+oracle h=100 g=10 L=5 pessimistic: fills = Phase 16,True,BNBUSDT,2023-10-01
+oracle h=500 g=10 L=5 pessimistic: fills = Phase 16,True,BNBUSDT,2023-10-01
+S0 L=5 proportional: fills = Phase 16,True,BNBUSDT,2023-10-01
+oracle h=100 g=10 L=5 proportional: fills = Phase 16,True,BNBUSDT,2023-10-01
+oracle h=500 g=10 L=5 proportional: fills = Phase 16,True,BNBUSDT,2023-10-01
+p=0.9: flips constant within each 100 ms block,True,BNBUSDT,2023-10-01
+p=0.9: flip share within 4 s.e. of 1 - p (0.1003),True,BNBUSDT,2023-10-01
+p=0.9: same seed gives the same flips,True,BNBUSDT,2023-10-01
+p=0.9: seeds 0 and 1 differ,True,BNBUSDT,2023-10-01
+p=0.8: flips constant within each 100 ms block,True,BNBUSDT,2023-10-01
+p=0.8: flip share within 4 s.e. of 1 - p (0.2006),True,BNBUSDT,2023-10-01
+p=0.8: same seed gives the same flips,True,BNBUSDT,2023-10-01
+p=0.8: seeds 0 and 1 differ,True,BNBUSDT,2023-10-01
+p=0.7: flips constant within each 100 ms block,True,BNBUSDT,2023-10-01
+p=0.7: flip share within 4 s.e. of 1 - p (0.3010),True,BNBUSDT,2023-10-01
+p=0.7: same seed gives the same flips,True,BNBUSDT,2023-10-01
+p=0.7: seeds 0 and 1 differ,True,BNBUSDT,2023-10-01
+p=0.6: flips constant within each 100 ms block,True,BNBUSDT,2023-10-01
+p=0.6: flip share within 4 s.e. of 1 - p (0.3997),True,BNBUSDT,2023-10-01
+p=0.6: same seed gives the same flips,True,BNBUSDT,2023-10-01
+p=0.6: seeds 0 and 1 differ,True,BNBUSDT,2023-10-01
+S0 L=5 pessimistic: fills = Phase 16,True,BNBUSDT,2023-11-01
+oracle h=100 g=10 L=5 pessimistic: fills = Phase 16,True,BNBUSDT,2023-11-01
+oracle h=500 g=10 L=5 pessimistic: fills = Phase 16,True,BNBUSDT,2023-11-01
+S0 L=5 proportional: fills = Phase 16,True,BNBUSDT,2023-11-01
+oracle h=100 g=10 L=5 proportional: fills = Phase 16,True,BNBUSDT,2023-11-01
+oracle h=500 g=10 L=5 proportional: fills = Phase 16,True,BNBUSDT,2023-11-01
+p=0.9: flips constant within each 100 ms block,True,BNBUSDT,2023-11-01
+p=0.9: flip share within 4 s.e. of 1 - p (0.1009),True,BNBUSDT,2023-11-01
+p=0.9: same seed gives the same flips,True,BNBUSDT,2023-11-01
+p=0.9: seeds 0 and 1 differ,True,BNBUSDT,2023-11-01
+p=0.8: flips constant within each 100 ms block,True,BNBUSDT,2023-11-01
+p=0.8: flip share within 4 s.e. of 1 - p (0.1999),True,BNBUSDT,2023-11-01
+p=0.8: same seed gives the same flips,True,BNBUSDT,2023-11-01
+p=0.8: seeds 0 and 1 differ,True,BNBUSDT,2023-11-01
+p=0.7: flips constant within each 100 ms block,True,BNBUSDT,2023-11-01
+p=0.7: flip share within 4 s.e. of 1 - p (0.2999),True,BNBUSDT,2023-11-01
+p=0.7: same seed gives the same flips,True,BNBUSDT,2023-11-01
+p=0.7: seeds 0 and 1 differ,True,BNBUSDT,2023-11-01
+p=0.6: flips constant within each 100 ms block,True,BNBUSDT,2023-11-01
+p=0.6: flip share within 4 s.e. of 1 - p (0.4000),True,BNBUSDT,2023-11-01
+p=0.6: same seed gives the same flips,True,BNBUSDT,2023-11-01
+p=0.6: seeds 0 and 1 differ,True,BNBUSDT,2023-11-01
+S0 L=5 pessimistic: fills = Phase 16,True,BNBUSDT,2023-12-01
+oracle h=100 g=10 L=5 pessimistic: fills = Phase 16,True,BNBUSDT,2023-12-01
+oracle h=500 g=10 L=5 pessimistic: fills = Phase 16,True,BNBUSDT,2023-12-01
+S0 L=5 proportional: fills = Phase 16,True,BNBUSDT,2023-12-01
+oracle h=100 g=10 L=5 proportional: fills = Phase 16,True,BNBUSDT,2023-12-01
+oracle h=500 g=10 L=5 proportional: fills = Phase 16,True,BNBUSDT,2023-12-01
+p=0.9: flips constant within each 100 ms block,True,BNBUSDT,2023-12-01
+p=0.9: flip share within 4 s.e. of 1 - p (0.1003),True,BNBUSDT,2023-12-01
+p=0.9: same seed gives the same flips,True,BNBUSDT,2023-12-01
+p=0.9: seeds 0 and 1 differ,True,BNBUSDT,2023-12-01
+p=0.8: flips constant within each 100 ms block,True,BNBUSDT,2023-12-01
+p=0.8: flip share within 4 s.e. of 1 - p (0.2009),True,BNBUSDT,2023-12-01
+p=0.8: same seed gives the same flips,True,BNBUSDT,2023-12-01
+p=0.8: seeds 0 and 1 differ,True,BNBUSDT,2023-12-01
+p=0.7: flips constant within each 100 ms block,True,BNBUSDT,2023-12-01
+p=0.7: flip share within 4 s.e. of 1 - p (0.2998),True,BNBUSDT,2023-12-01
+p=0.7: same seed gives the same flips,True,BNBUSDT,2023-12-01
+p=0.7: seeds 0 and 1 differ,True,BNBUSDT,2023-12-01
+p=0.6: flips constant within each 100 ms block,True,BNBUSDT,2023-12-01
+p=0.6: flip share within 4 s.e. of 1 - p (0.4003),True,BNBUSDT,2023-12-01
+p=0.6: same seed gives the same flips,True,BNBUSDT,2023-12-01
+p=0.6: seeds 0 and 1 differ,True,BNBUSDT,2023-12-01
+S0 L=5 pessimistic: fills = Phase 16,True,BNBUSDT,2024-01-01
+oracle h=100 g=10 L=5 pessimistic: fills = Phase 16,True,BNBUSDT,2024-01-01
+oracle h=500 g=10 L=5 pessimistic: fills = Phase 16,True,BNBUSDT,2024-01-01
+S0 L=5 proportional: fills = Phase 16,True,BNBUSDT,2024-01-01
+oracle h=100 g=10 L=5 proportional: fills = Phase 16,True,BNBUSDT,2024-01-01
+oracle h=500 g=10 L=5 proportional: fills = Phase 16,True,BNBUSDT,2024-01-01
+p=0.9: flips constant within each 100 ms block,True,BNBUSDT,2024-01-01
+p=0.9: flip share within 4 s.e. of 1 - p (0.0997),True,BNBUSDT,2024-01-01
+p=0.9: same seed gives the same flips,True,BNBUSDT,2024-01-01
+p=0.9: seeds 0 and 1 differ,True,BNBUSDT,2024-01-01
+p=0.8: flips constant within each 100 ms block,True,BNBUSDT,2024-01-01
+p=0.8: flip share within 4 s.e. of 1 - p (0.2005),True,BNBUSDT,2024-01-01
+p=0.8: same seed gives the same flips,True,BNBUSDT,2024-01-01
+p=0.8: seeds 0 and 1 differ,True,BNBUSDT,2024-01-01
+p=0.7: flips constant within each 100 ms block,True,BNBUSDT,2024-01-01
+p=0.7: flip share within 4 s.e. of 1 - p (0.3012),True,BNBUSDT,2024-01-01
+p=0.7: same seed gives the same flips,True,BNBUSDT,2024-01-01
+p=0.7: seeds 0 and 1 differ,True,BNBUSDT,2024-01-01
+p=0.6: flips constant within each 100 ms block,True,BNBUSDT,2024-01-01
+p=0.6: flip share within 4 s.e. of 1 - p (0.4003),True,BNBUSDT,2024-01-01
+p=0.6: same seed gives the same flips,True,BNBUSDT,2024-01-01
+p=0.6: seeds 0 and 1 differ,True,BNBUSDT,2024-01-01
+S0 L=5 pessimistic: fills = Phase 16,True,BNBUSDT,2024-02-01
+oracle h=100 g=10 L=5 pessimistic: fills = Phase 16,True,BNBUSDT,2024-02-01
+oracle h=500 g=10 L=5 pessimistic: fills = Phase 16,True,BNBUSDT,2024-02-01
+S0 L=5 proportional: fills = Phase 16,True,BNBUSDT,2024-02-01
+oracle h=100 g=10 L=5 proportional: fills = Phase 16,True,BNBUSDT,2024-02-01
+oracle h=500 g=10 L=5 proportional: fills = Phase 16,True,BNBUSDT,2024-02-01
+p=0.9: flips constant within each 100 ms block,True,BNBUSDT,2024-02-01
+p=0.9: flip share within 4 s.e. of 1 - p (0.0997),True,BNBUSDT,2024-02-01
+p=0.9: same seed gives the same flips,True,BNBUSDT,2024-02-01
+p=0.9: seeds 0 and 1 differ,True,BNBUSDT,2024-02-01
+p=0.8: flips constant within each 100 ms block,True,BNBUSDT,2024-02-01
+p=0.8: flip share within 4 s.e. of 1 - p (0.2001),True,BNBUSDT,2024-02-01
+p=0.8: same seed gives the same flips,True,BNBUSDT,2024-02-01
+p=0.8: seeds 0 and 1 differ,True,BNBUSDT,2024-02-01
+p=0.7: flips constant within each 100 ms block,True,BNBUSDT,2024-02-01
+p=0.7: flip share within 4 s.e. of 1 - p (0.3013),True,BNBUSDT,2024-02-01
+p=0.7: same seed gives the same flips,True,BNBUSDT,2024-02-01
+p=0.7: seeds 0 and 1 differ,True,BNBUSDT,2024-02-01
+p=0.6: flips constant within each 100 ms block,True,BNBUSDT,2024-02-01
+p=0.6: flip share within 4 s.e. of 1 - p (0.4002),True,BNBUSDT,2024-02-01
+p=0.6: same seed gives the same flips,True,BNBUSDT,2024-02-01
+p=0.6: seeds 0 and 1 differ,True,BNBUSDT,2024-02-01
+S0 L=5 pessimistic: fills = Phase 16,True,BNBUSDT,2024-03-01
+oracle h=100 g=10 L=5 pessimistic: fills = Phase 16,True,BNBUSDT,2024-03-01
+oracle h=500 g=10 L=5 pessimistic: fills = Phase 16,True,BNBUSDT,2024-03-01
+S0 L=5 proportional: fills = Phase 16,True,BNBUSDT,2024-03-01
+oracle h=100 g=10 L=5 proportional: fills = Phase 16,True,BNBUSDT,2024-03-01
+oracle h=500 g=10 L=5 proportional: fills = Phase 16,True,BNBUSDT,2024-03-01
+p=0.9: flips constant within each 100 ms block,True,BNBUSDT,2024-03-01
+p=0.9: flip share within 4 s.e. of 1 - p (0.1003),True,BNBUSDT,2024-03-01
+p=0.9: same seed gives the same flips,True,BNBUSDT,2024-03-01
+p=0.9: seeds 0 and 1 differ,True,BNBUSDT,2024-03-01
+p=0.8: flips constant within each 100 ms block,True,BNBUSDT,2024-03-01
+p=0.8: flip share within 4 s.e. of 1 - p (0.1996),True,BNBUSDT,2024-03-01
+p=0.8: same seed gives the same flips,True,BNBUSDT,2024-03-01
+p=0.8: seeds 0 and 1 differ,True,BNBUSDT,2024-03-01
+p=0.7: flips constant within each 100 ms block,True,BNBUSDT,2024-03-01
+p=0.7: flip share within 4 s.e. of 1 - p (0.2999),True,BNBUSDT,2024-03-01
+p=0.7: same seed gives the same flips,True,BNBUSDT,2024-03-01
+p=0.7: seeds 0 and 1 differ,True,BNBUSDT,2024-03-01
+p=0.6: flips constant within each 100 ms block,True,BNBUSDT,2024-03-01
+p=0.6: flip share within 4 s.e. of 1 - p (0.4010),True,BNBUSDT,2024-03-01
+p=0.6: same seed gives the same flips,True,BNBUSDT,2024-03-01
+p=0.6: seeds 0 and 1 differ,True,BNBUSDT,2024-03-01
+S0 L=5 pessimistic: fills = Phase 16,True,BTCUSDT,2023-08-01
+oracle h=100 g=10 L=5 pessimistic: fills = Phase 16,True,BTCUSDT,2023-08-01
+oracle h=500 g=10 L=5 pessimistic: fills = Phase 16,True,BTCUSDT,2023-08-01
+S0 L=5 proportional: fills = Phase 16,True,BTCUSDT,2023-08-01
+oracle h=100 g=10 L=5 proportional: fills = Phase 16,True,BTCUSDT,2023-08-01
+oracle h=500 g=10 L=5 proportional: fills = Phase 16,True,BTCUSDT,2023-08-01
+p=0.9: flips constant within each 100 ms block,True,BTCUSDT,2023-08-01
+p=0.9: flip share within 4 s.e. of 1 - p (0.1004),True,BTCUSDT,2023-08-01
+p=0.9: same seed gives the same flips,True,BTCUSDT,2023-08-01
+p=0.9: seeds 0 and 1 differ,True,BTCUSDT,2023-08-01
+p=0.8: flips constant within each 100 ms block,True,BTCUSDT,2023-08-01
+p=0.8: flip share within 4 s.e. of 1 - p (0.1999),True,BTCUSDT,2023-08-01
+p=0.8: same seed gives the same flips,True,BTCUSDT,2023-08-01
+p=0.8: seeds 0 and 1 differ,True,BTCUSDT,2023-08-01
+p=0.7: flips constant within each 100 ms block,True,BTCUSDT,2023-08-01
+p=0.7: flip share within 4 s.e. of 1 - p (0.2998),True,BTCUSDT,2023-08-01
+p=0.7: same seed gives the same flips,True,BTCUSDT,2023-08-01
+p=0.7: seeds 0 and 1 differ,True,BTCUSDT,2023-08-01
+p=0.6: flips constant within each 100 ms block,True,BTCUSDT,2023-08-01
+p=0.6: flip share within 4 s.e. of 1 - p (0.3989),True,BTCUSDT,2023-08-01
+p=0.6: same seed gives the same flips,True,BTCUSDT,2023-08-01
+p=0.6: seeds 0 and 1 differ,True,BTCUSDT,2023-08-01
+S0 L=5 pessimistic: fills = Phase 16,True,BTCUSDT,2023-09-01
+oracle h=100 g=10 L=5 pessimistic: fills = Phase 16,True,BTCUSDT,2023-09-01
+oracle h=500 g=10 L=5 pessimistic: fills = Phase 16,True,BTCUSDT,2023-09-01
+S0 L=5 proportional: fills = Phase 16,True,BTCUSDT,2023-09-01
+oracle h=100 g=10 L=5 proportional: fills = Phase 16,True,BTCUSDT,2023-09-01
+oracle h=500 g=10 L=5 proportional: fills = Phase 16,True,BTCUSDT,2023-09-01
+p=0.9: flips constant within each 100 ms block,True,BTCUSDT,2023-09-01
+p=0.9: flip share within 4 s.e. of 1 - p (0.1001),True,BTCUSDT,2023-09-01
+p=0.9: same seed gives the same flips,True,BTCUSDT,2023-09-01
+p=0.9: seeds 0 and 1 differ,True,BTCUSDT,2023-09-01
+p=0.8: flips constant within each 100 ms block,True,BTCUSDT,2023-09-01
+p=0.8: flip share within 4 s.e. of 1 - p (0.1993),True,BTCUSDT,2023-09-01
+p=0.8: same seed gives the same flips,True,BTCUSDT,2023-09-01
+p=0.8: seeds 0 and 1 differ,True,BTCUSDT,2023-09-01
+p=0.7: flips constant within each 100 ms block,True,BTCUSDT,2023-09-01
+p=0.7: flip share within 4 s.e. of 1 - p (0.3001),True,BTCUSDT,2023-09-01
+p=0.7: same seed gives the same flips,True,BTCUSDT,2023-09-01
+p=0.7: seeds 0 and 1 differ,True,BTCUSDT,2023-09-01
+p=0.6: flips constant within each 100 ms block,True,BTCUSDT,2023-09-01
+p=0.6: flip share within 4 s.e. of 1 - p (0.4001),True,BTCUSDT,2023-09-01
+p=0.6: same seed gives the same flips,True,BTCUSDT,2023-09-01
+p=0.6: seeds 0 and 1 differ,True,BTCUSDT,2023-09-01
+S0 L=5 pessimistic: fills = Phase 16,True,BTCUSDT,2023-10-01
+oracle h=100 g=10 L=5 pessimistic: fills = Phase 16,True,BTCUSDT,2023-10-01
+oracle h=500 g=10 L=5 pessimistic: fills = Phase 16,True,BTCUSDT,2023-10-01
+S0 L=5 proportional: fills = Phase 16,True,BTCUSDT,2023-10-01
+oracle h=100 g=10 L=5 proportional: fills = Phase 16,True,BTCUSDT,2023-10-01
+oracle h=500 g=10 L=5 proportional: fills = Phase 16,True,BTCUSDT,2023-10-01
+p=0.9: flips constant within each 100 ms block,True,BTCUSDT,2023-10-01
+p=0.9: flip share within 4 s.e. of 1 - p (0.1005),True,BTCUSDT,2023-10-01
+p=0.9: same seed gives the same flips,True,BTCUSDT,2023-10-01
+p=0.9: seeds 0 and 1 differ,True,BTCUSDT,2023-10-01
+p=0.8: flips constant within each 100 ms block,True,BTCUSDT,2023-10-01
+p=0.8: flip share within 4 s.e. of 1 - p (0.2001),True,BTCUSDT,2023-10-01
+p=0.8: same seed gives the same flips,True,BTCUSDT,2023-10-01
+p=0.8: seeds 0 and 1 differ,True,BTCUSDT,2023-10-01
+p=0.7: flips constant within each 100 ms block,True,BTCUSDT,2023-10-01
+p=0.7: flip share within 4 s.e. of 1 - p (0.3006),True,BTCUSDT,2023-10-01
+p=0.7: same seed gives the same flips,True,BTCUSDT,2023-10-01
+p=0.7: seeds 0 and 1 differ,True,BTCUSDT,2023-10-01
+p=0.6: flips constant within each 100 ms block,True,BTCUSDT,2023-10-01
+p=0.6: flip share within 4 s.e. of 1 - p (0.4003),True,BTCUSDT,2023-10-01
+p=0.6: same seed gives the same flips,True,BTCUSDT,2023-10-01
+p=0.6: seeds 0 and 1 differ,True,BTCUSDT,2023-10-01
+S0 L=5 pessimistic: fills = Phase 16,True,BTCUSDT,2023-11-01
+oracle h=100 g=10 L=5 pessimistic: fills = Phase 16,True,BTCUSDT,2023-11-01
+oracle h=500 g=10 L=5 pessimistic: fills = Phase 16,True,BTCUSDT,2023-11-01
+S0 L=5 proportional: fills = Phase 16,True,BTCUSDT,2023-11-01
+oracle h=100 g=10 L=5 proportional: fills = Phase 16,True,BTCUSDT,2023-11-01
+oracle h=500 g=10 L=5 proportional: fills = Phase 16,True,BTCUSDT,2023-11-01
+p=0.9: flips constant within each 100 ms block,True,BTCUSDT,2023-11-01
+p=0.9: flip share within 4 s.e. of 1 - p (0.0999),True,BTCUSDT,2023-11-01
+p=0.9: same seed gives the same flips,True,BTCUSDT,2023-11-01
+p=0.9: seeds 0 and 1 differ,True,BTCUSDT,2023-11-01
+p=0.8: flips constant within each 100 ms block,True,BTCUSDT,2023-11-01
+p=0.8: flip share within 4 s.e. of 1 - p (0.2004),True,BTCUSDT,2023-11-01
+p=0.8: same seed gives the same flips,True,BTCUSDT,2023-11-01
+p=0.8: seeds 0 and 1 differ,True,BTCUSDT,2023-11-01
+p=0.7: flips constant within each 100 ms block,True,BTCUSDT,2023-11-01
+p=0.7: flip share within 4 s.e. of 1 - p (0.3001),True,BTCUSDT,2023-11-01
+p=0.7: same seed gives the same flips,True,BTCUSDT,2023-11-01
+p=0.7: seeds 0 and 1 differ,True,BTCUSDT,2023-11-01
+p=0.6: flips constant within each 100 ms block,True,BTCUSDT,2023-11-01
+p=0.6: flip share within 4 s.e. of 1 - p (0.4001),True,BTCUSDT,2023-11-01
+p=0.6: same seed gives the same flips,True,BTCUSDT,2023-11-01
+p=0.6: seeds 0 and 1 differ,True,BTCUSDT,2023-11-01
+S0 L=5 pessimistic: fills = Phase 16,True,BTCUSDT,2023-12-01
+oracle h=100 g=10 L=5 pessimistic: fills = Phase 16,True,BTCUSDT,2023-12-01
+oracle h=500 g=10 L=5 pessimistic: fills = Phase 16,True,BTCUSDT,2023-12-01
+S0 L=5 proportional: fills = Phase 16,True,BTCUSDT,2023-12-01
+oracle h=100 g=10 L=5 proportional: fills = Phase 16,True,BTCUSDT,2023-12-01
+oracle h=500 g=10 L=5 proportional: fills = Phase 16,True,BTCUSDT,2023-12-01
+p=0.9: flips constant within each 100 ms block,True,BTCUSDT,2023-12-01
+p=0.9: flip share within 4 s.e. of 1 - p (0.1002),True,BTCUSDT,2023-12-01
+p=0.9: same seed gives the same flips,True,BTCUSDT,2023-12-01
+p=0.9: seeds 0 and 1 differ,True,BTCUSDT,2023-12-01
+p=0.8: flips constant within each 100 ms block,True,BTCUSDT,2023-12-01
+p=0.8: flip share within 4 s.e. of 1 - p (0.2005),True,BTCUSDT,2023-12-01
+p=0.8: same seed gives the same flips,True,BTCUSDT,2023-12-01
+p=0.8: seeds 0 and 1 differ,True,BTCUSDT,2023-12-01
+p=0.7: flips constant within each 100 ms block,True,BTCUSDT,2023-12-01
+p=0.7: flip share within 4 s.e. of 1 - p (0.3000),True,BTCUSDT,2023-12-01
+p=0.7: same seed gives the same flips,True,BTCUSDT,2023-12-01
+p=0.7: seeds 0 and 1 differ,True,BTCUSDT,2023-12-01
+p=0.6: flips constant within each 100 ms block,True,BTCUSDT,2023-12-01
+p=0.6: flip share within 4 s.e. of 1 - p (0.4003),True,BTCUSDT,2023-12-01
+p=0.6: same seed gives the same flips,True,BTCUSDT,2023-12-01
+p=0.6: seeds 0 and 1 differ,True,BTCUSDT,2023-12-01
+S0 L=5 pessimistic: fills = Phase 16,True,BTCUSDT,2024-01-01
+oracle h=100 g=10 L=5 pessimistic: fills = Phase 16,True,BTCUSDT,2024-01-01
+oracle h=500 g=10 L=5 pessimistic: fills = Phase 16,True,BTCUSDT,2024-01-01
+S0 L=5 proportional: fills = Phase 16,True,BTCUSDT,2024-01-01
+oracle h=100 g=10 L=5 proportional: fills = Phase 16,True,BTCUSDT,2024-01-01
+oracle h=500 g=10 L=5 proportional: fills = Phase 16,True,BTCUSDT,2024-01-01
+p=0.9: flips constant within each 100 ms block,True,BTCUSDT,2024-01-01
+p=0.9: flip share within 4 s.e. of 1 - p (0.1004),True,BTCUSDT,2024-01-01
+p=0.9: same seed gives the same flips,True,BTCUSDT,2024-01-01
+p=0.9: seeds 0 and 1 differ,True,BTCUSDT,2024-01-01
+p=0.8: flips constant within each 100 ms block,True,BTCUSDT,2024-01-01
+p=0.8: flip share within 4 s.e. of 1 - p (0.1998),True,BTCUSDT,2024-01-01
+p=0.8: same seed gives the same flips,True,BTCUSDT,2024-01-01
+p=0.8: seeds 0 and 1 differ,True,BTCUSDT,2024-01-01
+p=0.7: flips constant within each 100 ms block,True,BTCUSDT,2024-01-01
+p=0.7: flip share within 4 s.e. of 1 - p (0.3004),True,BTCUSDT,2024-01-01
+p=0.7: same seed gives the same flips,True,BTCUSDT,2024-01-01
+p=0.7: seeds 0 and 1 differ,True,BTCUSDT,2024-01-01
+p=0.6: flips constant within each 100 ms block,True,BTCUSDT,2024-01-01
+p=0.6: flip share within 4 s.e. of 1 - p (0.4010),True,BTCUSDT,2024-01-01
+p=0.6: same seed gives the same flips,True,BTCUSDT,2024-01-01
+p=0.6: seeds 0 and 1 differ,True,BTCUSDT,2024-01-01
+S0 L=5 pessimistic: fills = Phase 16,True,BTCUSDT,2024-02-01
+oracle h=100 g=10 L=5 pessimistic: fills = Phase 16,True,BTCUSDT,2024-02-01
+oracle h=500 g=10 L=5 pessimistic: fills = Phase 16,True,BTCUSDT,2024-02-01
+S0 L=5 proportional: fills = Phase 16,True,BTCUSDT,2024-02-01
+oracle h=100 g=10 L=5 proportional: fills = Phase 16,True,BTCUSDT,2024-02-01
+oracle h=500 g=10 L=5 proportional: fills = Phase 16,True,BTCUSDT,2024-02-01
+p=0.9: flips constant within each 100 ms block,True,BTCUSDT,2024-02-01
+p=0.9: flip share within 4 s.e. of 1 - p (0.0996),True,BTCUSDT,2024-02-01
+p=0.9: same seed gives the same flips,True,BTCUSDT,2024-02-01
+p=0.9: seeds 0 and 1 differ,True,BTCUSDT,2024-02-01
+p=0.8: flips constant within each 100 ms block,True,BTCUSDT,2024-02-01
+p=0.8: flip share within 4 s.e. of 1 - p (0.2002),True,BTCUSDT,2024-02-01
+p=0.8: same seed gives the same flips,True,BTCUSDT,2024-02-01
+p=0.8: seeds 0 and 1 differ,True,BTCUSDT,2024-02-01
+p=0.7: flips constant within each 100 ms block,True,BTCUSDT,2024-02-01
+p=0.7: flip share within 4 s.e. of 1 - p (0.2991),True,BTCUSDT,2024-02-01
+p=0.7: same seed gives the same flips,True,BTCUSDT,2024-02-01
+p=0.7: seeds 0 and 1 differ,True,BTCUSDT,2024-02-01
+p=0.6: flips constant within each 100 ms block,True,BTCUSDT,2024-02-01
+p=0.6: flip share within 4 s.e. of 1 - p (0.3995),True,BTCUSDT,2024-02-01
+p=0.6: same seed gives the same flips,True,BTCUSDT,2024-02-01
+p=0.6: seeds 0 and 1 differ,True,BTCUSDT,2024-02-01
+S0 L=5 pessimistic: fills = Phase 16,True,BTCUSDT,2024-03-01
+oracle h=100 g=10 L=5 pessimistic: fills = Phase 16,True,BTCUSDT,2024-03-01
+oracle h=500 g=10 L=5 pessimistic: fills = Phase 16,True,BTCUSDT,2024-03-01
+S0 L=5 proportional: fills = Phase 16,True,BTCUSDT,2024-03-01
+oracle h=100 g=10 L=5 proportional: fills = Phase 16,True,BTCUSDT,2024-03-01
+oracle h=500 g=10 L=5 proportional: fills = Phase 16,True,BTCUSDT,2024-03-01
+p=0.9: flips constant within each 100 ms block,True,BTCUSDT,2024-03-01
+p=0.9: flip share within 4 s.e. of 1 - p (0.0994),True,BTCUSDT,2024-03-01
+p=0.9: same seed gives the same flips,True,BTCUSDT,2024-03-01
+p=0.9: seeds 0 and 1 differ,True,BTCUSDT,2024-03-01
+p=0.8: flips constant within each 100 ms block,True,BTCUSDT,2024-03-01
+p=0.8: flip share within 4 s.e. of 1 - p (0.2001),True,BTCUSDT,2024-03-01
+p=0.8: same seed gives the same flips,True,BTCUSDT,2024-03-01
+p=0.8: seeds 0 and 1 differ,True,BTCUSDT,2024-03-01
+p=0.7: flips constant within each 100 ms block,True,BTCUSDT,2024-03-01
+p=0.7: flip share within 4 s.e. of 1 - p (0.3002),True,BTCUSDT,2024-03-01
+p=0.7: same seed gives the same flips,True,BTCUSDT,2024-03-01
+p=0.7: seeds 0 and 1 differ,True,BTCUSDT,2024-03-01
+p=0.6: flips constant within each 100 ms block,True,BTCUSDT,2024-03-01
+p=0.6: flip share within 4 s.e. of 1 - p (0.4008),True,BTCUSDT,2024-03-01
+p=0.6: same seed gives the same flips,True,BTCUSDT,2024-03-01
+p=0.6: seeds 0 and 1 differ,True,BTCUSDT,2024-03-01
+S0 L=5 pessimistic: fills = Phase 16,True,DOGEUSDT,2023-08-01
+oracle h=100 g=10 L=5 pessimistic: fills = Phase 16,True,DOGEUSDT,2023-08-01
+oracle h=500 g=10 L=5 pessimistic: fills = Phase 16,True,DOGEUSDT,2023-08-01
+S0 L=5 proportional: fills = Phase 16,True,DOGEUSDT,2023-08-01
+oracle h=100 g=10 L=5 proportional: fills = Phase 16,True,DOGEUSDT,2023-08-01
+oracle h=500 g=10 L=5 proportional: fills = Phase 16,True,DOGEUSDT,2023-08-01
+p=0.9: flips constant within each 100 ms block,True,DOGEUSDT,2023-08-01
+p=0.9: flip share within 4 s.e. of 1 - p (0.0997),True,DOGEUSDT,2023-08-01
+p=0.9: same seed gives the same flips,True,DOGEUSDT,2023-08-01
+p=0.9: seeds 0 and 1 differ,True,DOGEUSDT,2023-08-01
+p=0.8: flips constant within each 100 ms block,True,DOGEUSDT,2023-08-01
+p=0.8: flip share within 4 s.e. of 1 - p (0.2000),True,DOGEUSDT,2023-08-01
+p=0.8: same seed gives the same flips,True,DOGEUSDT,2023-08-01
+p=0.8: seeds 0 and 1 differ,True,DOGEUSDT,2023-08-01
+p=0.7: flips constant within each 100 ms block,True,DOGEUSDT,2023-08-01
+p=0.7: flip share within 4 s.e. of 1 - p (0.2999),True,DOGEUSDT,2023-08-01
+p=0.7: same seed gives the same flips,True,DOGEUSDT,2023-08-01
+p=0.7: seeds 0 and 1 differ,True,DOGEUSDT,2023-08-01
+p=0.6: flips constant within each 100 ms block,True,DOGEUSDT,2023-08-01
+p=0.6: flip share within 4 s.e. of 1 - p (0.4006),True,DOGEUSDT,2023-08-01
+p=0.6: same seed gives the same flips,True,DOGEUSDT,2023-08-01
+p=0.6: seeds 0 and 1 differ,True,DOGEUSDT,2023-08-01
+S0 L=5 pessimistic: fills = Phase 16,True,DOGEUSDT,2023-09-01
+oracle h=100 g=10 L=5 pessimistic: fills = Phase 16,True,DOGEUSDT,2023-09-01
+oracle h=500 g=10 L=5 pessimistic: fills = Phase 16,True,DOGEUSDT,2023-09-01
+S0 L=5 proportional: fills = Phase 16,True,DOGEUSDT,2023-09-01
+oracle h=100 g=10 L=5 proportional: fills = Phase 16,True,DOGEUSDT,2023-09-01
+oracle h=500 g=10 L=5 proportional: fills = Phase 16,True,DOGEUSDT,2023-09-01
+p=0.9: flips constant within each 100 ms block,True,DOGEUSDT,2023-09-01
+p=0.9: flip share within 4 s.e. of 1 - p (0.1001),True,DOGEUSDT,2023-09-01
+p=0.9: same seed gives the same flips,True,DOGEUSDT,2023-09-01
+p=0.9: seeds 0 and 1 differ,True,DOGEUSDT,2023-09-01
+p=0.8: flips constant within each 100 ms block,True,DOGEUSDT,2023-09-01
+p=0.8: flip share within 4 s.e. of 1 - p (0.1994),True,DOGEUSDT,2023-09-01
+p=0.8: same seed gives the same flips,True,DOGEUSDT,2023-09-01
+p=0.8: seeds 0 and 1 differ,True,DOGEUSDT,2023-09-01
+p=0.7: flips constant within each 100 ms block,True,DOGEUSDT,2023-09-01
+p=0.7: flip share within 4 s.e. of 1 - p (0.2992),True,DOGEUSDT,2023-09-01
+p=0.7: same seed gives the same flips,True,DOGEUSDT,2023-09-01
+p=0.7: seeds 0 and 1 differ,True,DOGEUSDT,2023-09-01
+p=0.6: flips constant within each 100 ms block,True,DOGEUSDT,2023-09-01
+p=0.6: flip share within 4 s.e. of 1 - p (0.3995),True,DOGEUSDT,2023-09-01
+p=0.6: same seed gives the same flips,True,DOGEUSDT,2023-09-01
+p=0.6: seeds 0 and 1 differ,True,DOGEUSDT,2023-09-01
+S0 L=5 pessimistic: fills = Phase 16,True,DOGEUSDT,2023-10-01
+oracle h=100 g=10 L=5 pessimistic: fills = Phase 16,True,DOGEUSDT,2023-10-01
+oracle h=500 g=10 L=5 pessimistic: fills = Phase 16,True,DOGEUSDT,2023-10-01
+S0 L=5 proportional: fills = Phase 16,True,DOGEUSDT,2023-10-01
+oracle h=100 g=10 L=5 proportional: fills = Phase 16,True,DOGEUSDT,2023-10-01
+oracle h=500 g=10 L=5 proportional: fills = Phase 16,True,DOGEUSDT,2023-10-01
+p=0.9: flips constant within each 100 ms block,True,DOGEUSDT,2023-10-01
+p=0.9: flip share within 4 s.e. of 1 - p (0.1003),True,DOGEUSDT,2023-10-01
+p=0.9: same seed gives the same flips,True,DOGEUSDT,2023-10-01
+p=0.9: seeds 0 and 1 differ,True,DOGEUSDT,2023-10-01
+p=0.8: flips constant within each 100 ms block,True,DOGEUSDT,2023-10-01
+p=0.8: flip share within 4 s.e. of 1 - p (0.2001),True,DOGEUSDT,2023-10-01
+p=0.8: same seed gives the same flips,True,DOGEUSDT,2023-10-01
+p=0.8: seeds 0 and 1 differ,True,DOGEUSDT,2023-10-01
+p=0.7: flips constant within each 100 ms block,True,DOGEUSDT,2023-10-01
+p=0.7: flip share within 4 s.e. of 1 - p (0.2996),True,DOGEUSDT,2023-10-01
+p=0.7: same seed gives the same flips,True,DOGEUSDT,2023-10-01
+p=0.7: seeds 0 and 1 differ,True,DOGEUSDT,2023-10-01
+p=0.6: flips constant within each 100 ms block,True,DOGEUSDT,2023-10-01
+p=0.6: flip share within 4 s.e. of 1 - p (0.3995),True,DOGEUSDT,2023-10-01
+p=0.6: same seed gives the same flips,True,DOGEUSDT,2023-10-01
+p=0.6: seeds 0 and 1 differ,True,DOGEUSDT,2023-10-01
+S0 L=5 pessimistic: fills = Phase 16,True,DOGEUSDT,2023-11-01
+oracle h=100 g=10 L=5 pessimistic: fills = Phase 16,True,DOGEUSDT,2023-11-01
+oracle h=500 g=10 L=5 pessimistic: fills = Phase 16,True,DOGEUSDT,2023-11-01
+S0 L=5 proportional: fills = Phase 16,True,DOGEUSDT,2023-11-01
+oracle h=100 g=10 L=5 proportional: fills = Phase 16,True,DOGEUSDT,2023-11-01
+oracle h=500 g=10 L=5 proportional: fills = Phase 16,True,DOGEUSDT,2023-11-01
+p=0.9: flips constant within each 100 ms block,True,DOGEUSDT,2023-11-01
+p=0.9: flip share within 4 s.e. of 1 - p (0.0999),True,DOGEUSDT,2023-11-01
+p=0.9: same seed gives the same flips,True,DOGEUSDT,2023-11-01
+p=0.9: seeds 0 and 1 differ,True,DOGEUSDT,2023-11-01
+p=0.8: flips constant within each 100 ms block,True,DOGEUSDT,2023-11-01
+p=0.8: flip share within 4 s.e. of 1 - p (0.2000),True,DOGEUSDT,2023-11-01
+p=0.8: same seed gives the same flips,True,DOGEUSDT,2023-11-01
+p=0.8: seeds 0 and 1 differ,True,DOGEUSDT,2023-11-01
+p=0.7: flips constant within each 100 ms block,True,DOGEUSDT,2023-11-01
+p=0.7: flip share within 4 s.e. of 1 - p (0.2997),True,DOGEUSDT,2023-11-01
+p=0.7: same seed gives the same flips,True,DOGEUSDT,2023-11-01
+p=0.7: seeds 0 and 1 differ,True,DOGEUSDT,2023-11-01
+p=0.6: flips constant within each 100 ms block,True,DOGEUSDT,2023-11-01
+p=0.6: flip share within 4 s.e. of 1 - p (0.3998),True,DOGEUSDT,2023-11-01
+p=0.6: same seed gives the same flips,True,DOGEUSDT,2023-11-01
+p=0.6: seeds 0 and 1 differ,True,DOGEUSDT,2023-11-01
+S0 L=5 pessimistic: fills = Phase 16,True,DOGEUSDT,2023-12-01
+oracle h=100 g=10 L=5 pessimistic: fills = Phase 16,True,DOGEUSDT,2023-12-01
+oracle h=500 g=10 L=5 pessimistic: fills = Phase 16,True,DOGEUSDT,2023-12-01
+S0 L=5 proportional: fills = Phase 16,True,DOGEUSDT,2023-12-01
+oracle h=100 g=10 L=5 proportional: fills = Phase 16,True,DOGEUSDT,2023-12-01
+oracle h=500 g=10 L=5 proportional: fills = Phase 16,True,DOGEUSDT,2023-12-01
+p=0.9: flips constant within each 100 ms block,True,DOGEUSDT,2023-12-01
+p=0.9: flip share within 4 s.e. of 1 - p (0.1000),True,DOGEUSDT,2023-12-01
+p=0.9: same seed gives the same flips,True,DOGEUSDT,2023-12-01
+p=0.9: seeds 0 and 1 differ,True,DOGEUSDT,2023-12-01
+p=0.8: flips constant within each 100 ms block,True,DOGEUSDT,2023-12-01
+p=0.8: flip share within 4 s.e. of 1 - p (0.2009),True,DOGEUSDT,2023-12-01
+p=0.8: same seed gives the same flips,True,DOGEUSDT,2023-12-01
+p=0.8: seeds 0 and 1 differ,True,DOGEUSDT,2023-12-01
+p=0.7: flips constant within each 100 ms block,True,DOGEUSDT,2023-12-01
+p=0.7: flip share within 4 s.e. of 1 - p (0.3001),True,DOGEUSDT,2023-12-01
+p=0.7: same seed gives the same flips,True,DOGEUSDT,2023-12-01
+p=0.7: seeds 0 and 1 differ,True,DOGEUSDT,2023-12-01
+p=0.6: flips constant within each 100 ms block,True,DOGEUSDT,2023-12-01
+p=0.6: flip share within 4 s.e. of 1 - p (0.4007),True,DOGEUSDT,2023-12-01
+p=0.6: same seed gives the same flips,True,DOGEUSDT,2023-12-01
+p=0.6: seeds 0 and 1 differ,True,DOGEUSDT,2023-12-01
+S0 L=5 pessimistic: fills = Phase 16,True,DOGEUSDT,2024-01-01
+oracle h=100 g=10 L=5 pessimistic: fills = Phase 16,True,DOGEUSDT,2024-01-01
+oracle h=500 g=10 L=5 pessimistic: fills = Phase 16,True,DOGEUSDT,2024-01-01
+S0 L=5 proportional: fills = Phase 16,True,DOGEUSDT,2024-01-01
+oracle h=100 g=10 L=5 proportional: fills = Phase 16,True,DOGEUSDT,2024-01-01
+oracle h=500 g=10 L=5 proportional: fills = Phase 16,True,DOGEUSDT,2024-01-01
+p=0.9: flips constant within each 100 ms block,True,DOGEUSDT,2024-01-01
+p=0.9: flip share within 4 s.e. of 1 - p (0.1005),True,DOGEUSDT,2024-01-01
+p=0.9: same seed gives the same flips,True,DOGEUSDT,2024-01-01
+p=0.9: seeds 0 and 1 differ,True,DOGEUSDT,2024-01-01
+p=0.8: flips constant within each 100 ms block,True,DOGEUSDT,2024-01-01
+p=0.8: flip share within 4 s.e. of 1 - p (0.2001),True,DOGEUSDT,2024-01-01
+p=0.8: same seed gives the same flips,True,DOGEUSDT,2024-01-01
+p=0.8: seeds 0 and 1 differ,True,DOGEUSDT,2024-01-01
+p=0.7: flips constant within each 100 ms block,True,DOGEUSDT,2024-01-01
+p=0.7: flip share within 4 s.e. of 1 - p (0.2999),True,DOGEUSDT,2024-01-01
+p=0.7: same seed gives the same flips,True,DOGEUSDT,2024-01-01
+p=0.7: seeds 0 and 1 differ,True,DOGEUSDT,2024-01-01
+p=0.6: flips constant within each 100 ms block,True,DOGEUSDT,2024-01-01
+p=0.6: flip share within 4 s.e. of 1 - p (0.4000),True,DOGEUSDT,2024-01-01
+p=0.6: same seed gives the same flips,True,DOGEUSDT,2024-01-01
+p=0.6: seeds 0 and 1 differ,True,DOGEUSDT,2024-01-01
+S0 L=5 pessimistic: fills = Phase 16,True,DOGEUSDT,2024-02-01
+oracle h=100 g=10 L=5 pessimistic: fills = Phase 16,True,DOGEUSDT,2024-02-01
+oracle h=500 g=10 L=5 pessimistic: fills = Phase 16,True,DOGEUSDT,2024-02-01
+S0 L=5 proportional: fills = Phase 16,True,DOGEUSDT,2024-02-01
+oracle h=100 g=10 L=5 proportional: fills = Phase 16,True,DOGEUSDT,2024-02-01
+oracle h=500 g=10 L=5 proportional: fills = Phase 16,True,DOGEUSDT,2024-02-01
+p=0.9: flips constant within each 100 ms block,True,DOGEUSDT,2024-02-01
+p=0.9: flip share within 4 s.e. of 1 - p (0.1003),True,DOGEUSDT,2024-02-01
+p=0.9: same seed gives the same flips,True,DOGEUSDT,2024-02-01
+p=0.9: seeds 0 and 1 differ,True,DOGEUSDT,2024-02-01
+p=0.8: flips constant within each 100 ms block,True,DOGEUSDT,2024-02-01
+p=0.8: flip share within 4 s.e. of 1 - p (0.1999),True,DOGEUSDT,2024-02-01
+p=0.8: same seed gives the same flips,True,DOGEUSDT,2024-02-01
+p=0.8: seeds 0 and 1 differ,True,DOGEUSDT,2024-02-01
+p=0.7: flips constant within each 100 ms block,True,DOGEUSDT,2024-02-01
+p=0.7: flip share within 4 s.e. of 1 - p (0.2995),True,DOGEUSDT,2024-02-01
+p=0.7: same seed gives the same flips,True,DOGEUSDT,2024-02-01
+p=0.7: seeds 0 and 1 differ,True,DOGEUSDT,2024-02-01
+p=0.6: flips constant within each 100 ms block,True,DOGEUSDT,2024-02-01
+p=0.6: flip share within 4 s.e. of 1 - p (0.3998),True,DOGEUSDT,2024-02-01
+p=0.6: same seed gives the same flips,True,DOGEUSDT,2024-02-01
+p=0.6: seeds 0 and 1 differ,True,DOGEUSDT,2024-02-01
+S0 L=5 pessimistic: fills = Phase 16,True,DOGEUSDT,2024-03-01
+oracle h=100 g=10 L=5 pessimistic: fills = Phase 16,True,DOGEUSDT,2024-03-01
+oracle h=500 g=10 L=5 pessimistic: fills = Phase 16,True,DOGEUSDT,2024-03-01
+S0 L=5 proportional: fills = Phase 16,True,DOGEUSDT,2024-03-01
+oracle h=100 g=10 L=5 proportional: fills = Phase 16,True,DOGEUSDT,2024-03-01
+oracle h=500 g=10 L=5 proportional: fills = Phase 16,True,DOGEUSDT,2024-03-01
+p=0.9: flips constant within each 100 ms block,True,DOGEUSDT,2024-03-01
+p=0.9: flip share within 4 s.e. of 1 - p (0.1002),True,DOGEUSDT,2024-03-01
+p=0.9: same seed gives the same flips,True,DOGEUSDT,2024-03-01
+p=0.9: seeds 0 and 1 differ,True,DOGEUSDT,2024-03-01
+p=0.8: flips constant within each 100 ms block,True,DOGEUSDT,2024-03-01
+p=0.8: flip share within 4 s.e. of 1 - p (0.1999),True,DOGEUSDT,2024-03-01
+p=0.8: same seed gives the same flips,True,DOGEUSDT,2024-03-01
+p=0.8: seeds 0 and 1 differ,True,DOGEUSDT,2024-03-01
+p=0.7: flips constant within each 100 ms block,True,DOGEUSDT,2024-03-01
+p=0.7: flip share within 4 s.e. of 1 - p (0.3004),True,DOGEUSDT,2024-03-01
+p=0.7: same seed gives the same flips,True,DOGEUSDT,2024-03-01
+p=0.7: seeds 0 and 1 differ,True,DOGEUSDT,2024-03-01
+p=0.6: flips constant within each 100 ms block,True,DOGEUSDT,2024-03-01
+p=0.6: flip share within 4 s.e. of 1 - p (0.4000),True,DOGEUSDT,2024-03-01
+p=0.6: same seed gives the same flips,True,DOGEUSDT,2024-03-01
+p=0.6: seeds 0 and 1 differ,True,DOGEUSDT,2024-03-01
+S0 L=5 pessimistic: fills = Phase 16,True,ETHUSDT,2023-08-01
+oracle h=100 g=10 L=5 pessimistic: fills = Phase 16,True,ETHUSDT,2023-08-01
+oracle h=500 g=10 L=5 pessimistic: fills = Phase 16,True,ETHUSDT,2023-08-01
+S0 L=5 proportional: fills = Phase 16,True,ETHUSDT,2023-08-01
+oracle h=100 g=10 L=5 proportional: fills = Phase 16,True,ETHUSDT,2023-08-01
+oracle h=500 g=10 L=5 proportional: fills = Phase 16,True,ETHUSDT,2023-08-01
+p=0.9: flips constant within each 100 ms block,True,ETHUSDT,2023-08-01
+p=0.9: flip share within 4 s.e. of 1 - p (0.1004),True,ETHUSDT,2023-08-01
+p=0.9: same seed gives the same flips,True,ETHUSDT,2023-08-01
+p=0.9: seeds 0 and 1 differ,True,ETHUSDT,2023-08-01
+p=0.8: flips constant within each 100 ms block,True,ETHUSDT,2023-08-01
+p=0.8: flip share within 4 s.e. of 1 - p (0.2003),True,ETHUSDT,2023-08-01
+p=0.8: same seed gives the same flips,True,ETHUSDT,2023-08-01
+p=0.8: seeds 0 and 1 differ,True,ETHUSDT,2023-08-01
+p=0.7: flips constant within each 100 ms block,True,ETHUSDT,2023-08-01
+p=0.7: flip share within 4 s.e. of 1 - p (0.3007),True,ETHUSDT,2023-08-01
+p=0.7: same seed gives the same flips,True,ETHUSDT,2023-08-01
+p=0.7: seeds 0 and 1 differ,True,ETHUSDT,2023-08-01
+p=0.6: flips constant within each 100 ms block,True,ETHUSDT,2023-08-01
+p=0.6: flip share within 4 s.e. of 1 - p (0.4000),True,ETHUSDT,2023-08-01
+p=0.6: same seed gives the same flips,True,ETHUSDT,2023-08-01
+p=0.6: seeds 0 and 1 differ,True,ETHUSDT,2023-08-01
+S0 L=5 pessimistic: fills = Phase 16,True,ETHUSDT,2023-09-01
+oracle h=100 g=10 L=5 pessimistic: fills = Phase 16,True,ETHUSDT,2023-09-01
+oracle h=500 g=10 L=5 pessimistic: fills = Phase 16,True,ETHUSDT,2023-09-01
+S0 L=5 proportional: fills = Phase 16,True,ETHUSDT,2023-09-01
+oracle h=100 g=10 L=5 proportional: fills = Phase 16,True,ETHUSDT,2023-09-01
+oracle h=500 g=10 L=5 proportional: fills = Phase 16,True,ETHUSDT,2023-09-01
+p=0.9: flips constant within each 100 ms block,True,ETHUSDT,2023-09-01
+p=0.9: flip share within 4 s.e. of 1 - p (0.0997),True,ETHUSDT,2023-09-01
+p=0.9: same seed gives the same flips,True,ETHUSDT,2023-09-01
+p=0.9: seeds 0 and 1 differ,True,ETHUSDT,2023-09-01
+p=0.8: flips constant within each 100 ms block,True,ETHUSDT,2023-09-01
+p=0.8: flip share within 4 s.e. of 1 - p (0.2003),True,ETHUSDT,2023-09-01
+p=0.8: same seed gives the same flips,True,ETHUSDT,2023-09-01
+p=0.8: seeds 0 and 1 differ,True,ETHUSDT,2023-09-01
+p=0.7: flips constant within each 100 ms block,True,ETHUSDT,2023-09-01
+p=0.7: flip share within 4 s.e. of 1 - p (0.2995),True,ETHUSDT,2023-09-01
+p=0.7: same seed gives the same flips,True,ETHUSDT,2023-09-01
+p=0.7: seeds 0 and 1 differ,True,ETHUSDT,2023-09-01
+p=0.6: flips constant within each 100 ms block,True,ETHUSDT,2023-09-01
+p=0.6: flip share within 4 s.e. of 1 - p (0.3997),True,ETHUSDT,2023-09-01
+p=0.6: same seed gives the same flips,True,ETHUSDT,2023-09-01
+p=0.6: seeds 0 and 1 differ,True,ETHUSDT,2023-09-01
+S0 L=5 pessimistic: fills = Phase 16,True,ETHUSDT,2023-10-01
+oracle h=100 g=10 L=5 pessimistic: fills = Phase 16,True,ETHUSDT,2023-10-01
+oracle h=500 g=10 L=5 pessimistic: fills = Phase 16,True,ETHUSDT,2023-10-01
+S0 L=5 proportional: fills = Phase 16,True,ETHUSDT,2023-10-01
+oracle h=100 g=10 L=5 proportional: fills = Phase 16,True,ETHUSDT,2023-10-01
+oracle h=500 g=10 L=5 proportional: fills = Phase 16,True,ETHUSDT,2023-10-01
+p=0.9: flips constant within each 100 ms block,True,ETHUSDT,2023-10-01
+p=0.9: flip share within 4 s.e. of 1 - p (0.0998),True,ETHUSDT,2023-10-01
+p=0.9: same seed gives the same flips,True,ETHUSDT,2023-10-01
+p=0.9: seeds 0 and 1 differ,True,ETHUSDT,2023-10-01
+p=0.8: flips constant within each 100 ms block,True,ETHUSDT,2023-10-01
+p=0.8: flip share within 4 s.e. of 1 - p (0.1997),True,ETHUSDT,2023-10-01
+p=0.8: same seed gives the same flips,True,ETHUSDT,2023-10-01
+p=0.8: seeds 0 and 1 differ,True,ETHUSDT,2023-10-01
+p=0.7: flips constant within each 100 ms block,True,ETHUSDT,2023-10-01
+p=0.7: flip share within 4 s.e. of 1 - p (0.2997),True,ETHUSDT,2023-10-01
+p=0.7: same seed gives the same flips,True,ETHUSDT,2023-10-01
+p=0.7: seeds 0 and 1 differ,True,ETHUSDT,2023-10-01
+p=0.6: flips constant within each 100 ms block,True,ETHUSDT,2023-10-01
+p=0.6: flip share within 4 s.e. of 1 - p (0.4003),True,ETHUSDT,2023-10-01
+p=0.6: same seed gives the same flips,True,ETHUSDT,2023-10-01
+p=0.6: seeds 0 and 1 differ,True,ETHUSDT,2023-10-01
+S0 L=5 pessimistic: fills = Phase 16,True,ETHUSDT,2023-11-01
+oracle h=100 g=10 L=5 pessimistic: fills = Phase 16,True,ETHUSDT,2023-11-01
+oracle h=500 g=10 L=5 pessimistic: fills = Phase 16,True,ETHUSDT,2023-11-01
+S0 L=5 proportional: fills = Phase 16,True,ETHUSDT,2023-11-01
+oracle h=100 g=10 L=5 proportional: fills = Phase 16,True,ETHUSDT,2023-11-01
+oracle h=500 g=10 L=5 proportional: fills = Phase 16,True,ETHUSDT,2023-11-01
+p=0.9: flips constant within each 100 ms block,True,ETHUSDT,2023-11-01
+p=0.9: flip share within 4 s.e. of 1 - p (0.1003),True,ETHUSDT,2023-11-01
+p=0.9: same seed gives the same flips,True,ETHUSDT,2023-11-01
+p=0.9: seeds 0 and 1 differ,True,ETHUSDT,2023-11-01
+p=0.8: flips constant within each 100 ms block,True,ETHUSDT,2023-11-01
+p=0.8: flip share within 4 s.e. of 1 - p (0.1997),True,ETHUSDT,2023-11-01
+p=0.8: same seed gives the same flips,True,ETHUSDT,2023-11-01
+p=0.8: seeds 0 and 1 differ,True,ETHUSDT,2023-11-01
+p=0.7: flips constant within each 100 ms block,True,ETHUSDT,2023-11-01
+p=0.7: flip share within 4 s.e. of 1 - p (0.3004),True,ETHUSDT,2023-11-01
+p=0.7: same seed gives the same flips,True,ETHUSDT,2023-11-01
+p=0.7: seeds 0 and 1 differ,True,ETHUSDT,2023-11-01
+p=0.6: flips constant within each 100 ms block,True,ETHUSDT,2023-11-01
+p=0.6: flip share within 4 s.e. of 1 - p (0.4007),True,ETHUSDT,2023-11-01
+p=0.6: same seed gives the same flips,True,ETHUSDT,2023-11-01
+p=0.6: seeds 0 and 1 differ,True,ETHUSDT,2023-11-01
+S0 L=5 pessimistic: fills = Phase 16,True,ETHUSDT,2023-12-01
+oracle h=100 g=10 L=5 pessimistic: fills = Phase 16,True,ETHUSDT,2023-12-01
+oracle h=500 g=10 L=5 pessimistic: fills = Phase 16,True,ETHUSDT,2023-12-01
+S0 L=5 proportional: fills = Phase 16,True,ETHUSDT,2023-12-01
+oracle h=100 g=10 L=5 proportional: fills = Phase 16,True,ETHUSDT,2023-12-01
+oracle h=500 g=10 L=5 proportional: fills = Phase 16,True,ETHUSDT,2023-12-01
+p=0.9: flips constant within each 100 ms block,True,ETHUSDT,2023-12-01
+p=0.9: flip share within 4 s.e. of 1 - p (0.0997),True,ETHUSDT,2023-12-01
+p=0.9: same seed gives the same flips,True,ETHUSDT,2023-12-01
+p=0.9: seeds 0 and 1 differ,True,ETHUSDT,2023-12-01
+p=0.8: flips constant within each 100 ms block,True,ETHUSDT,2023-12-01
+p=0.8: flip share within 4 s.e. of 1 - p (0.2001),True,ETHUSDT,2023-12-01
+p=0.8: same seed gives the same flips,True,ETHUSDT,2023-12-01
+p=0.8: seeds 0 and 1 differ,True,ETHUSDT,2023-12-01
+p=0.7: flips constant within each 100 ms block,True,ETHUSDT,2023-12-01
+p=0.7: flip share within 4 s.e. of 1 - p (0.2992),True,ETHUSDT,2023-12-01
+p=0.7: same seed gives the same flips,True,ETHUSDT,2023-12-01
+p=0.7: seeds 0 and 1 differ,True,ETHUSDT,2023-12-01
+p=0.6: flips constant within each 100 ms block,True,ETHUSDT,2023-12-01
+p=0.6: flip share within 4 s.e. of 1 - p (0.4005),True,ETHUSDT,2023-12-01
+p=0.6: same seed gives the same flips,True,ETHUSDT,2023-12-01
+p=0.6: seeds 0 and 1 differ,True,ETHUSDT,2023-12-01
+S0 L=5 pessimistic: fills = Phase 16,True,ETHUSDT,2024-01-01
+oracle h=100 g=10 L=5 pessimistic: fills = Phase 16,True,ETHUSDT,2024-01-01
+oracle h=500 g=10 L=5 pessimistic: fills = Phase 16,True,ETHUSDT,2024-01-01
+S0 L=5 proportional: fills = Phase 16,True,ETHUSDT,2024-01-01
+oracle h=100 g=10 L=5 proportional: fills = Phase 16,True,ETHUSDT,2024-01-01
+oracle h=500 g=10 L=5 proportional: fills = Phase 16,True,ETHUSDT,2024-01-01
+p=0.9: flips constant within each 100 ms block,True,ETHUSDT,2024-01-01
+p=0.9: flip share within 4 s.e. of 1 - p (0.0998),True,ETHUSDT,2024-01-01
+p=0.9: same seed gives the same flips,True,ETHUSDT,2024-01-01
+p=0.9: seeds 0 and 1 differ,True,ETHUSDT,2024-01-01
+p=0.8: flips constant within each 100 ms block,True,ETHUSDT,2024-01-01
+p=0.8: flip share within 4 s.e. of 1 - p (0.1999),True,ETHUSDT,2024-01-01
+p=0.8: same seed gives the same flips,True,ETHUSDT,2024-01-01
+p=0.8: seeds 0 and 1 differ,True,ETHUSDT,2024-01-01
+p=0.7: flips constant within each 100 ms block,True,ETHUSDT,2024-01-01
+p=0.7: flip share within 4 s.e. of 1 - p (0.2994),True,ETHUSDT,2024-01-01
+p=0.7: same seed gives the same flips,True,ETHUSDT,2024-01-01
+p=0.7: seeds 0 and 1 differ,True,ETHUSDT,2024-01-01
+p=0.6: flips constant within each 100 ms block,True,ETHUSDT,2024-01-01
+p=0.6: flip share within 4 s.e. of 1 - p (0.3998),True,ETHUSDT,2024-01-01
+p=0.6: same seed gives the same flips,True,ETHUSDT,2024-01-01
+p=0.6: seeds 0 and 1 differ,True,ETHUSDT,2024-01-01
+S0 L=5 pessimistic: fills = Phase 16,True,ETHUSDT,2024-02-01
+oracle h=100 g=10 L=5 pessimistic: fills = Phase 16,True,ETHUSDT,2024-02-01
+oracle h=500 g=10 L=5 pessimistic: fills = Phase 16,True,ETHUSDT,2024-02-01
+S0 L=5 proportional: fills = Phase 16,True,ETHUSDT,2024-02-01
+oracle h=100 g=10 L=5 proportional: fills = Phase 16,True,ETHUSDT,2024-02-01
+oracle h=500 g=10 L=5 proportional: fills = Phase 16,True,ETHUSDT,2024-02-01
+p=0.9: flips constant within each 100 ms block,True,ETHUSDT,2024-02-01
+p=0.9: flip share within 4 s.e. of 1 - p (0.0998),True,ETHUSDT,2024-02-01
+p=0.9: same seed gives the same flips,True,ETHUSDT,2024-02-01
+p=0.9: seeds 0 and 1 differ,True,ETHUSDT,2024-02-01
+p=0.8: flips constant within each 100 ms block,True,ETHUSDT,2024-02-01
+p=0.8: flip share within 4 s.e. of 1 - p (0.2004),True,ETHUSDT,2024-02-01
+p=0.8: same seed gives the same flips,True,ETHUSDT,2024-02-01
+p=0.8: seeds 0 and 1 differ,True,ETHUSDT,2024-02-01
+p=0.7: flips constant within each 100 ms block,True,ETHUSDT,2024-02-01
+p=0.7: flip share within 4 s.e. of 1 - p (0.3011),True,ETHUSDT,2024-02-01
+p=0.7: same seed gives the same flips,True,ETHUSDT,2024-02-01
+p=0.7: seeds 0 and 1 differ,True,ETHUSDT,2024-02-01
+p=0.6: flips constant within each 100 ms block,True,ETHUSDT,2024-02-01
+p=0.6: flip share within 4 s.e. of 1 - p (0.3996),True,ETHUSDT,2024-02-01
+p=0.6: same seed gives the same flips,True,ETHUSDT,2024-02-01
+p=0.6: seeds 0 and 1 differ,True,ETHUSDT,2024-02-01
+S0 L=5 pessimistic: fills = Phase 16,True,ETHUSDT,2024-03-01
+oracle h=100 g=10 L=5 pessimistic: fills = Phase 16,True,ETHUSDT,2024-03-01
+oracle h=500 g=10 L=5 pessimistic: fills = Phase 16,True,ETHUSDT,2024-03-01
+S0 L=5 proportional: fills = Phase 16,True,ETHUSDT,2024-03-01
+oracle h=100 g=10 L=5 proportional: fills = Phase 16,True,ETHUSDT,2024-03-01
+oracle h=500 g=10 L=5 proportional: fills = Phase 16,True,ETHUSDT,2024-03-01
+p=0.9: flips constant within each 100 ms block,True,ETHUSDT,2024-03-01
+p=0.9: flip share within 4 s.e. of 1 - p (0.0994),True,ETHUSDT,2024-03-01
+p=0.9: same seed gives the same flips,True,ETHUSDT,2024-03-01
+p=0.9: seeds 0 and 1 differ,True,ETHUSDT,2024-03-01
+p=0.8: flips constant within each 100 ms block,True,ETHUSDT,2024-03-01
+p=0.8: flip share within 4 s.e. of 1 - p (0.2003),True,ETHUSDT,2024-03-01
+p=0.8: same seed gives the same flips,True,ETHUSDT,2024-03-01
+p=0.8: seeds 0 and 1 differ,True,ETHUSDT,2024-03-01
+p=0.7: flips constant within each 100 ms block,True,ETHUSDT,2024-03-01
+p=0.7: flip share within 4 s.e. of 1 - p (0.3001),True,ETHUSDT,2024-03-01
+p=0.7: same seed gives the same flips,True,ETHUSDT,2024-03-01
+p=0.7: seeds 0 and 1 differ,True,ETHUSDT,2024-03-01
+p=0.6: flips constant within each 100 ms block,True,ETHUSDT,2024-03-01
+p=0.6: flip share within 4 s.e. of 1 - p (0.4004),True,ETHUSDT,2024-03-01
+p=0.6: same seed gives the same flips,True,ETHUSDT,2024-03-01
+p=0.6: seeds 0 and 1 differ,True,ETHUSDT,2024-03-01
+S0 L=5 pessimistic: fills = Phase 16,True,LINKUSDT,2023-08-01
+oracle h=100 g=10 L=5 pessimistic: fills = Phase 16,True,LINKUSDT,2023-08-01
+oracle h=500 g=10 L=5 pessimistic: fills = Phase 16,True,LINKUSDT,2023-08-01
+S0 L=5 proportional: fills = Phase 16,True,LINKUSDT,2023-08-01
+oracle h=100 g=10 L=5 proportional: fills = Phase 16,True,LINKUSDT,2023-08-01
+oracle h=500 g=10 L=5 proportional: fills = Phase 16,True,LINKUSDT,2023-08-01
+p=0.9: flips constant within each 100 ms block,True,LINKUSDT,2023-08-01
+p=0.9: flip share within 4 s.e. of 1 - p (0.0999),True,LINKUSDT,2023-08-01
+p=0.9: same seed gives the same flips,True,LINKUSDT,2023-08-01
+p=0.9: seeds 0 and 1 differ,True,LINKUSDT,2023-08-01
+p=0.8: flips constant within each 100 ms block,True,LINKUSDT,2023-08-01
+p=0.8: flip share within 4 s.e. of 1 - p (0.2000),True,LINKUSDT,2023-08-01
+p=0.8: same seed gives the same flips,True,LINKUSDT,2023-08-01
+p=0.8: seeds 0 and 1 differ,True,LINKUSDT,2023-08-01
+p=0.7: flips constant within each 100 ms block,True,LINKUSDT,2023-08-01
+p=0.7: flip share within 4 s.e. of 1 - p (0.3002),True,LINKUSDT,2023-08-01
+p=0.7: same seed gives the same flips,True,LINKUSDT,2023-08-01
+p=0.7: seeds 0 and 1 differ,True,LINKUSDT,2023-08-01
+p=0.6: flips constant within each 100 ms block,True,LINKUSDT,2023-08-01
+p=0.6: flip share within 4 s.e. of 1 - p (0.3992),True,LINKUSDT,2023-08-01
+p=0.6: same seed gives the same flips,True,LINKUSDT,2023-08-01
+p=0.6: seeds 0 and 1 differ,True,LINKUSDT,2023-08-01
+S0 L=5 pessimistic: fills = Phase 16,True,LINKUSDT,2023-09-01
+oracle h=100 g=10 L=5 pessimistic: fills = Phase 16,True,LINKUSDT,2023-09-01
+oracle h=500 g=10 L=5 pessimistic: fills = Phase 16,True,LINKUSDT,2023-09-01
+S0 L=5 proportional: fills = Phase 16,True,LINKUSDT,2023-09-01
+oracle h=100 g=10 L=5 proportional: fills = Phase 16,True,LINKUSDT,2023-09-01
+oracle h=500 g=10 L=5 proportional: fills = Phase 16,True,LINKUSDT,2023-09-01
+p=0.9: flips constant within each 100 ms block,True,LINKUSDT,2023-09-01
+p=0.9: flip share within 4 s.e. of 1 - p (0.1001),True,LINKUSDT,2023-09-01
+p=0.9: same seed gives the same flips,True,LINKUSDT,2023-09-01
+p=0.9: seeds 0 and 1 differ,True,LINKUSDT,2023-09-01
+p=0.8: flips constant within each 100 ms block,True,LINKUSDT,2023-09-01
+p=0.8: flip share within 4 s.e. of 1 - p (0.2007),True,LINKUSDT,2023-09-01
+p=0.8: same seed gives the same flips,True,LINKUSDT,2023-09-01
+p=0.8: seeds 0 and 1 differ,True,LINKUSDT,2023-09-01
+p=0.7: flips constant within each 100 ms block,True,LINKUSDT,2023-09-01
+p=0.7: flip share within 4 s.e. of 1 - p (0.2997),True,LINKUSDT,2023-09-01
+p=0.7: same seed gives the same flips,True,LINKUSDT,2023-09-01
+p=0.7: seeds 0 and 1 differ,True,LINKUSDT,2023-09-01
+p=0.6: flips constant within each 100 ms block,True,LINKUSDT,2023-09-01
+p=0.6: flip share within 4 s.e. of 1 - p (0.4000),True,LINKUSDT,2023-09-01
+p=0.6: same seed gives the same flips,True,LINKUSDT,2023-09-01
+p=0.6: seeds 0 and 1 differ,True,LINKUSDT,2023-09-01
+S0 L=5 pessimistic: fills = Phase 16,True,LINKUSDT,2023-10-01
+oracle h=100 g=10 L=5 pessimistic: fills = Phase 16,True,LINKUSDT,2023-10-01
+oracle h=500 g=10 L=5 pessimistic: fills = Phase 16,True,LINKUSDT,2023-10-01
+S0 L=5 proportional: fills = Phase 16,True,LINKUSDT,2023-10-01
+oracle h=100 g=10 L=5 proportional: fills = Phase 16,True,LINKUSDT,2023-10-01
+oracle h=500 g=10 L=5 proportional: fills = Phase 16,True,LINKUSDT,2023-10-01
+p=0.9: flips constant within each 100 ms block,True,LINKUSDT,2023-10-01
+p=0.9: flip share within 4 s.e. of 1 - p (0.1000),True,LINKUSDT,2023-10-01
+p=0.9: same seed gives the same flips,True,LINKUSDT,2023-10-01
+p=0.9: seeds 0 and 1 differ,True,LINKUSDT,2023-10-01
+p=0.8: flips constant within each 100 ms block,True,LINKUSDT,2023-10-01
+p=0.8: flip share within 4 s.e. of 1 - p (0.2007),True,LINKUSDT,2023-10-01
+p=0.8: same seed gives the same flips,True,LINKUSDT,2023-10-01
+p=0.8: seeds 0 and 1 differ,True,LINKUSDT,2023-10-01
+p=0.7: flips constant within each 100 ms block,True,LINKUSDT,2023-10-01
+p=0.7: flip share within 4 s.e. of 1 - p (0.3006),True,LINKUSDT,2023-10-01
+p=0.7: same seed gives the same flips,True,LINKUSDT,2023-10-01
+p=0.7: seeds 0 and 1 differ,True,LINKUSDT,2023-10-01
+p=0.6: flips constant within each 100 ms block,True,LINKUSDT,2023-10-01
+p=0.6: flip share within 4 s.e. of 1 - p (0.3999),True,LINKUSDT,2023-10-01
+p=0.6: same seed gives the same flips,True,LINKUSDT,2023-10-01
+p=0.6: seeds 0 and 1 differ,True,LINKUSDT,2023-10-01
+S0 L=5 pessimistic: fills = Phase 16,True,LINKUSDT,2023-11-01
+oracle h=100 g=10 L=5 pessimistic: fills = Phase 16,True,LINKUSDT,2023-11-01
+oracle h=500 g=10 L=5 pessimistic: fills = Phase 16,True,LINKUSDT,2023-11-01
+S0 L=5 proportional: fills = Phase 16,True,LINKUSDT,2023-11-01
+oracle h=100 g=10 L=5 proportional: fills = Phase 16,True,LINKUSDT,2023-11-01
+oracle h=500 g=10 L=5 proportional: fills = Phase 16,True,LINKUSDT,2023-11-01
+p=0.9: flips constant within each 100 ms block,True,LINKUSDT,2023-11-01
+p=0.9: flip share within 4 s.e. of 1 - p (0.0999),True,LINKUSDT,2023-11-01
+p=0.9: same seed gives the same flips,True,LINKUSDT,2023-11-01
+p=0.9: seeds 0 and 1 differ,True,LINKUSDT,2023-11-01
+p=0.8: flips constant within each 100 ms block,True,LINKUSDT,2023-11-01
+p=0.8: flip share within 4 s.e. of 1 - p (0.1996),True,LINKUSDT,2023-11-01
+p=0.8: same seed gives the same flips,True,LINKUSDT,2023-11-01
+p=0.8: seeds 0 and 1 differ,True,LINKUSDT,2023-11-01
+p=0.7: flips constant within each 100 ms block,True,LINKUSDT,2023-11-01
+p=0.7: flip share within 4 s.e. of 1 - p (0.3008),True,LINKUSDT,2023-11-01
+p=0.7: same seed gives the same flips,True,LINKUSDT,2023-11-01
+p=0.7: seeds 0 and 1 differ,True,LINKUSDT,2023-11-01
+p=0.6: flips constant within each 100 ms block,True,LINKUSDT,2023-11-01
+p=0.6: flip share within 4 s.e. of 1 - p (0.4005),True,LINKUSDT,2023-11-01
+p=0.6: same seed gives the same flips,True,LINKUSDT,2023-11-01
+p=0.6: seeds 0 and 1 differ,True,LINKUSDT,2023-11-01
+S0 L=5 pessimistic: fills = Phase 16,True,LINKUSDT,2023-12-01
+oracle h=100 g=10 L=5 pessimistic: fills = Phase 16,True,LINKUSDT,2023-12-01
+oracle h=500 g=10 L=5 pessimistic: fills = Phase 16,True,LINKUSDT,2023-12-01
+S0 L=5 proportional: fills = Phase 16,True,LINKUSDT,2023-12-01
+oracle h=100 g=10 L=5 proportional: fills = Phase 16,True,LINKUSDT,2023-12-01
+oracle h=500 g=10 L=5 proportional: fills = Phase 16,True,LINKUSDT,2023-12-01
+p=0.9: flips constant within each 100 ms block,True,LINKUSDT,2023-12-01
+p=0.9: flip share within 4 s.e. of 1 - p (0.0995),True,LINKUSDT,2023-12-01
+p=0.9: same seed gives the same flips,True,LINKUSDT,2023-12-01
+p=0.9: seeds 0 and 1 differ,True,LINKUSDT,2023-12-01
+p=0.8: flips constant within each 100 ms block,True,LINKUSDT,2023-12-01
+p=0.8: flip share within 4 s.e. of 1 - p (0.1998),True,LINKUSDT,2023-12-01
+p=0.8: same seed gives the same flips,True,LINKUSDT,2023-12-01
+p=0.8: seeds 0 and 1 differ,True,LINKUSDT,2023-12-01
+p=0.7: flips constant within each 100 ms block,True,LINKUSDT,2023-12-01
+p=0.7: flip share within 4 s.e. of 1 - p (0.3002),True,LINKUSDT,2023-12-01
+p=0.7: same seed gives the same flips,True,LINKUSDT,2023-12-01
+p=0.7: seeds 0 and 1 differ,True,LINKUSDT,2023-12-01
+p=0.6: flips constant within each 100 ms block,True,LINKUSDT,2023-12-01
+p=0.6: flip share within 4 s.e. of 1 - p (0.3997),True,LINKUSDT,2023-12-01
+p=0.6: same seed gives the same flips,True,LINKUSDT,2023-12-01
+p=0.6: seeds 0 and 1 differ,True,LINKUSDT,2023-12-01
+S0 L=5 pessimistic: fills = Phase 16,True,LINKUSDT,2024-01-01
+oracle h=100 g=10 L=5 pessimistic: fills = Phase 16,True,LINKUSDT,2024-01-01
+oracle h=500 g=10 L=5 pessimistic: fills = Phase 16,True,LINKUSDT,2024-01-01
+S0 L=5 proportional: fills = Phase 16,True,LINKUSDT,2024-01-01
+oracle h=100 g=10 L=5 proportional: fills = Phase 16,True,LINKUSDT,2024-01-01
+oracle h=500 g=10 L=5 proportional: fills = Phase 16,True,LINKUSDT,2024-01-01
+p=0.9: flips constant within each 100 ms block,True,LINKUSDT,2024-01-01
+p=0.9: flip share within 4 s.e. of 1 - p (0.1001),True,LINKUSDT,2024-01-01
+p=0.9: same seed gives the same flips,True,LINKUSDT,2024-01-01
+p=0.9: seeds 0 and 1 differ,True,LINKUSDT,2024-01-01
+p=0.8: flips constant within each 100 ms block,True,LINKUSDT,2024-01-01
+p=0.8: flip share within 4 s.e. of 1 - p (0.2003),True,LINKUSDT,2024-01-01
+p=0.8: same seed gives the same flips,True,LINKUSDT,2024-01-01
+p=0.8: seeds 0 and 1 differ,True,LINKUSDT,2024-01-01
+p=0.7: flips constant within each 100 ms block,True,LINKUSDT,2024-01-01
+p=0.7: flip share within 4 s.e. of 1 - p (0.3002),True,LINKUSDT,2024-01-01
+p=0.7: same seed gives the same flips,True,LINKUSDT,2024-01-01
+p=0.7: seeds 0 and 1 differ,True,LINKUSDT,2024-01-01
+p=0.6: flips constant within each 100 ms block,True,LINKUSDT,2024-01-01
+p=0.6: flip share within 4 s.e. of 1 - p (0.3997),True,LINKUSDT,2024-01-01
+p=0.6: same seed gives the same flips,True,LINKUSDT,2024-01-01
+p=0.6: seeds 0 and 1 differ,True,LINKUSDT,2024-01-01
+S0 L=5 pessimistic: fills = Phase 16,True,LINKUSDT,2024-02-01
+oracle h=100 g=10 L=5 pessimistic: fills = Phase 16,True,LINKUSDT,2024-02-01
+oracle h=500 g=10 L=5 pessimistic: fills = Phase 16,True,LINKUSDT,2024-02-01
+S0 L=5 proportional: fills = Phase 16,True,LINKUSDT,2024-02-01
+oracle h=100 g=10 L=5 proportional: fills = Phase 16,True,LINKUSDT,2024-02-01
+oracle h=500 g=10 L=5 proportional: fills = Phase 16,True,LINKUSDT,2024-02-01
+p=0.9: flips constant within each 100 ms block,True,LINKUSDT,2024-02-01
+p=0.9: flip share within 4 s.e. of 1 - p (0.0996),True,LINKUSDT,2024-02-01
+p=0.9: same seed gives the same flips,True,LINKUSDT,2024-02-01
+p=0.9: seeds 0 and 1 differ,True,LINKUSDT,2024-02-01
+p=0.8: flips constant within each 100 ms block,True,LINKUSDT,2024-02-01
+p=0.8: flip share within 4 s.e. of 1 - p (0.1999),True,LINKUSDT,2024-02-01
+p=0.8: same seed gives the same flips,True,LINKUSDT,2024-02-01
+p=0.8: seeds 0 and 1 differ,True,LINKUSDT,2024-02-01
+p=0.7: flips constant within each 100 ms block,True,LINKUSDT,2024-02-01
+p=0.7: flip share within 4 s.e. of 1 - p (0.2990),True,LINKUSDT,2024-02-01
+p=0.7: same seed gives the same flips,True,LINKUSDT,2024-02-01
+p=0.7: seeds 0 and 1 differ,True,LINKUSDT,2024-02-01
+p=0.6: flips constant within each 100 ms block,True,LINKUSDT,2024-02-01
+p=0.6: flip share within 4 s.e. of 1 - p (0.4000),True,LINKUSDT,2024-02-01
+p=0.6: same seed gives the same flips,True,LINKUSDT,2024-02-01
+p=0.6: seeds 0 and 1 differ,True,LINKUSDT,2024-02-01
+S0 L=5 pessimistic: fills = Phase 16,True,LINKUSDT,2024-03-01
+oracle h=100 g=10 L=5 pessimistic: fills = Phase 16,True,LINKUSDT,2024-03-01
+oracle h=500 g=10 L=5 pessimistic: fills = Phase 16,True,LINKUSDT,2024-03-01
+S0 L=5 proportional: fills = Phase 16,True,LINKUSDT,2024-03-01
+oracle h=100 g=10 L=5 proportional: fills = Phase 16,True,LINKUSDT,2024-03-01
+oracle h=500 g=10 L=5 proportional: fills = Phase 16,True,LINKUSDT,2024-03-01
+p=0.9: flips constant within each 100 ms block,True,LINKUSDT,2024-03-01
+p=0.9: flip share within 4 s.e. of 1 - p (0.0999),True,LINKUSDT,2024-03-01
+p=0.9: same seed gives the same flips,True,LINKUSDT,2024-03-01
+p=0.9: seeds 0 and 1 differ,True,LINKUSDT,2024-03-01
+p=0.8: flips constant within each 100 ms block,True,LINKUSDT,2024-03-01
+p=0.8: flip share within 4 s.e. of 1 - p (0.2003),True,LINKUSDT,2024-03-01
+p=0.8: same seed gives the same flips,True,LINKUSDT,2024-03-01
+p=0.8: seeds 0 and 1 differ,True,LINKUSDT,2024-03-01
+p=0.7: flips constant within each 100 ms block,True,LINKUSDT,2024-03-01
+p=0.7: flip share within 4 s.e. of 1 - p (0.2997),True,LINKUSDT,2024-03-01
+p=0.7: same seed gives the same flips,True,LINKUSDT,2024-03-01
+p=0.7: seeds 0 and 1 differ,True,LINKUSDT,2024-03-01
+p=0.6: flips constant within each 100 ms block,True,LINKUSDT,2024-03-01
+p=0.6: flip share within 4 s.e. of 1 - p (0.4005),True,LINKUSDT,2024-03-01
+p=0.6: same seed gives the same flips,True,LINKUSDT,2024-03-01
+p=0.6: seeds 0 and 1 differ,True,LINKUSDT,2024-03-01
+S0 L=5 pessimistic: fills = Phase 16,True,LTCUSDT,2023-08-01
+oracle h=100 g=10 L=5 pessimistic: fills = Phase 16,True,LTCUSDT,2023-08-01
+oracle h=500 g=10 L=5 pessimistic: fills = Phase 16,True,LTCUSDT,2023-08-01
+S0 L=5 proportional: fills = Phase 16,True,LTCUSDT,2023-08-01
+oracle h=100 g=10 L=5 proportional: fills = Phase 16,True,LTCUSDT,2023-08-01
+oracle h=500 g=10 L=5 proportional: fills = Phase 16,True,LTCUSDT,2023-08-01
+p=0.9: flips constant within each 100 ms block,True,LTCUSDT,2023-08-01
+p=0.9: flip share within 4 s.e. of 1 - p (0.1004),True,LTCUSDT,2023-08-01
+p=0.9: same seed gives the same flips,True,LTCUSDT,2023-08-01
+p=0.9: seeds 0 and 1 differ,True,LTCUSDT,2023-08-01
+p=0.8: flips constant within each 100 ms block,True,LTCUSDT,2023-08-01
+p=0.8: flip share within 4 s.e. of 1 - p (0.1999),True,LTCUSDT,2023-08-01
+p=0.8: same seed gives the same flips,True,LTCUSDT,2023-08-01
+p=0.8: seeds 0 and 1 differ,True,LTCUSDT,2023-08-01
+p=0.7: flips constant within each 100 ms block,True,LTCUSDT,2023-08-01
+p=0.7: flip share within 4 s.e. of 1 - p (0.2994),True,LTCUSDT,2023-08-01
+p=0.7: same seed gives the same flips,True,LTCUSDT,2023-08-01
+p=0.7: seeds 0 and 1 differ,True,LTCUSDT,2023-08-01
+p=0.6: flips constant within each 100 ms block,True,LTCUSDT,2023-08-01
+p=0.6: flip share within 4 s.e. of 1 - p (0.4001),True,LTCUSDT,2023-08-01
+p=0.6: same seed gives the same flips,True,LTCUSDT,2023-08-01
+p=0.6: seeds 0 and 1 differ,True,LTCUSDT,2023-08-01
+S0 L=5 pessimistic: fills = Phase 16,True,LTCUSDT,2023-09-01
+oracle h=100 g=10 L=5 pessimistic: fills = Phase 16,True,LTCUSDT,2023-09-01
+oracle h=500 g=10 L=5 pessimistic: fills = Phase 16,True,LTCUSDT,2023-09-01
+S0 L=5 proportional: fills = Phase 16,True,LTCUSDT,2023-09-01
+oracle h=100 g=10 L=5 proportional: fills = Phase 16,True,LTCUSDT,2023-09-01
+oracle h=500 g=10 L=5 proportional: fills = Phase 16,True,LTCUSDT,2023-09-01
+p=0.9: flips constant within each 100 ms block,True,LTCUSDT,2023-09-01
+p=0.9: flip share within 4 s.e. of 1 - p (0.1004),True,LTCUSDT,2023-09-01
+p=0.9: same seed gives the same flips,True,LTCUSDT,2023-09-01
+p=0.9: seeds 0 and 1 differ,True,LTCUSDT,2023-09-01
+p=0.8: flips constant within each 100 ms block,True,LTCUSDT,2023-09-01
+p=0.8: flip share within 4 s.e. of 1 - p (0.1995),True,LTCUSDT,2023-09-01
+p=0.8: same seed gives the same flips,True,LTCUSDT,2023-09-01
+p=0.8: seeds 0 and 1 differ,True,LTCUSDT,2023-09-01
+p=0.7: flips constant within each 100 ms block,True,LTCUSDT,2023-09-01
+p=0.7: flip share within 4 s.e. of 1 - p (0.3006),True,LTCUSDT,2023-09-01
+p=0.7: same seed gives the same flips,True,LTCUSDT,2023-09-01
+p=0.7: seeds 0 and 1 differ,True,LTCUSDT,2023-09-01
+p=0.6: flips constant within each 100 ms block,True,LTCUSDT,2023-09-01
+p=0.6: flip share within 4 s.e. of 1 - p (0.4003),True,LTCUSDT,2023-09-01
+p=0.6: same seed gives the same flips,True,LTCUSDT,2023-09-01
+p=0.6: seeds 0 and 1 differ,True,LTCUSDT,2023-09-01
+S0 L=5 pessimistic: fills = Phase 16,True,LTCUSDT,2023-10-01
+oracle h=100 g=10 L=5 pessimistic: fills = Phase 16,True,LTCUSDT,2023-10-01
+oracle h=500 g=10 L=5 pessimistic: fills = Phase 16,True,LTCUSDT,2023-10-01
+S0 L=5 proportional: fills = Phase 16,True,LTCUSDT,2023-10-01
+oracle h=100 g=10 L=5 proportional: fills = Phase 16,True,LTCUSDT,2023-10-01
+oracle h=500 g=10 L=5 proportional: fills = Phase 16,True,LTCUSDT,2023-10-01
+p=0.9: flips constant within each 100 ms block,True,LTCUSDT,2023-10-01
+p=0.9: flip share within 4 s.e. of 1 - p (0.0997),True,LTCUSDT,2023-10-01
+p=0.9: same seed gives the same flips,True,LTCUSDT,2023-10-01
+p=0.9: seeds 0 and 1 differ,True,LTCUSDT,2023-10-01
+p=0.8: flips constant within each 100 ms block,True,LTCUSDT,2023-10-01
+p=0.8: flip share within 4 s.e. of 1 - p (0.1998),True,LTCUSDT,2023-10-01
+p=0.8: same seed gives the same flips,True,LTCUSDT,2023-10-01
+p=0.8: seeds 0 and 1 differ,True,LTCUSDT,2023-10-01
+p=0.7: flips constant within each 100 ms block,True,LTCUSDT,2023-10-01
+p=0.7: flip share within 4 s.e. of 1 - p (0.3004),True,LTCUSDT,2023-10-01
+p=0.7: same seed gives the same flips,True,LTCUSDT,2023-10-01
+p=0.7: seeds 0 and 1 differ,True,LTCUSDT,2023-10-01
+p=0.6: flips constant within each 100 ms block,True,LTCUSDT,2023-10-01
+p=0.6: flip share within 4 s.e. of 1 - p (0.3997),True,LTCUSDT,2023-10-01
+p=0.6: same seed gives the same flips,True,LTCUSDT,2023-10-01
+p=0.6: seeds 0 and 1 differ,True,LTCUSDT,2023-10-01
+S0 L=5 pessimistic: fills = Phase 16,True,LTCUSDT,2023-11-01
+oracle h=100 g=10 L=5 pessimistic: fills = Phase 16,True,LTCUSDT,2023-11-01
+oracle h=500 g=10 L=5 pessimistic: fills = Phase 16,True,LTCUSDT,2023-11-01
+S0 L=5 proportional: fills = Phase 16,True,LTCUSDT,2023-11-01
+oracle h=100 g=10 L=5 proportional: fills = Phase 16,True,LTCUSDT,2023-11-01
+oracle h=500 g=10 L=5 proportional: fills = Phase 16,True,LTCUSDT,2023-11-01
+p=0.9: flips constant within each 100 ms block,True,LTCUSDT,2023-11-01
+p=0.9: flip share within 4 s.e. of 1 - p (0.1000),True,LTCUSDT,2023-11-01
+p=0.9: same seed gives the same flips,True,LTCUSDT,2023-11-01
+p=0.9: seeds 0 and 1 differ,True,LTCUSDT,2023-11-01
+p=0.8: flips constant within each 100 ms block,True,LTCUSDT,2023-11-01
+p=0.8: flip share within 4 s.e. of 1 - p (0.1998),True,LTCUSDT,2023-11-01
+p=0.8: same seed gives the same flips,True,LTCUSDT,2023-11-01
+p=0.8: seeds 0 and 1 differ,True,LTCUSDT,2023-11-01
+p=0.7: flips constant within each 100 ms block,True,LTCUSDT,2023-11-01
+p=0.7: flip share within 4 s.e. of 1 - p (0.2997),True,LTCUSDT,2023-11-01
+p=0.7: same seed gives the same flips,True,LTCUSDT,2023-11-01
+p=0.7: seeds 0 and 1 differ,True,LTCUSDT,2023-11-01
+p=0.6: flips constant within each 100 ms block,True,LTCUSDT,2023-11-01
+p=0.6: flip share within 4 s.e. of 1 - p (0.4000),True,LTCUSDT,2023-11-01
+p=0.6: same seed gives the same flips,True,LTCUSDT,2023-11-01
+p=0.6: seeds 0 and 1 differ,True,LTCUSDT,2023-11-01
+S0 L=5 pessimistic: fills = Phase 16,True,LTCUSDT,2023-12-01
+oracle h=100 g=10 L=5 pessimistic: fills = Phase 16,True,LTCUSDT,2023-12-01
+oracle h=500 g=10 L=5 pessimistic: fills = Phase 16,True,LTCUSDT,2023-12-01
+S0 L=5 proportional: fills = Phase 16,True,LTCUSDT,2023-12-01
+oracle h=100 g=10 L=5 proportional: fills = Phase 16,True,LTCUSDT,2023-12-01
+oracle h=500 g=10 L=5 proportional: fills = Phase 16,True,LTCUSDT,2023-12-01
+p=0.9: flips constant within each 100 ms block,True,LTCUSDT,2023-12-01
+p=0.9: flip share within 4 s.e. of 1 - p (0.1003),True,LTCUSDT,2023-12-01
+p=0.9: same seed gives the same flips,True,LTCUSDT,2023-12-01
+p=0.9: seeds 0 and 1 differ,True,LTCUSDT,2023-12-01
+p=0.8: flips constant within each 100 ms block,True,LTCUSDT,2023-12-01
+p=0.8: flip share within 4 s.e. of 1 - p (0.2000),True,LTCUSDT,2023-12-01
+p=0.8: same seed gives the same flips,True,LTCUSDT,2023-12-01
+p=0.8: seeds 0 and 1 differ,True,LTCUSDT,2023-12-01
+p=0.7: flips constant within each 100 ms block,True,LTCUSDT,2023-12-01
+p=0.7: flip share within 4 s.e. of 1 - p (0.2991),True,LTCUSDT,2023-12-01
+p=0.7: same seed gives the same flips,True,LTCUSDT,2023-12-01
+p=0.7: seeds 0 and 1 differ,True,LTCUSDT,2023-12-01
+p=0.6: flips constant within each 100 ms block,True,LTCUSDT,2023-12-01
+p=0.6: flip share within 4 s.e. of 1 - p (0.3995),True,LTCUSDT,2023-12-01
+p=0.6: same seed gives the same flips,True,LTCUSDT,2023-12-01
+p=0.6: seeds 0 and 1 differ,True,LTCUSDT,2023-12-01
+S0 L=5 pessimistic: fills = Phase 16,True,LTCUSDT,2024-01-01
+oracle h=100 g=10 L=5 pessimistic: fills = Phase 16,True,LTCUSDT,2024-01-01
+oracle h=500 g=10 L=5 pessimistic: fills = Phase 16,True,LTCUSDT,2024-01-01
+S0 L=5 proportional: fills = Phase 16,True,LTCUSDT,2024-01-01
+oracle h=100 g=10 L=5 proportional: fills = Phase 16,True,LTCUSDT,2024-01-01
+oracle h=500 g=10 L=5 proportional: fills = Phase 16,True,LTCUSDT,2024-01-01
+p=0.9: flips constant within each 100 ms block,True,LTCUSDT,2024-01-01
+p=0.9: flip share within 4 s.e. of 1 - p (0.0998),True,LTCUSDT,2024-01-01
+p=0.9: same seed gives the same flips,True,LTCUSDT,2024-01-01
+p=0.9: seeds 0 and 1 differ,True,LTCUSDT,2024-01-01
+p=0.8: flips constant within each 100 ms block,True,LTCUSDT,2024-01-01
+p=0.8: flip share within 4 s.e. of 1 - p (0.1999),True,LTCUSDT,2024-01-01
+p=0.8: same seed gives the same flips,True,LTCUSDT,2024-01-01
+p=0.8: seeds 0 and 1 differ,True,LTCUSDT,2024-01-01
+p=0.7: flips constant within each 100 ms block,True,LTCUSDT,2024-01-01
+p=0.7: flip share within 4 s.e. of 1 - p (0.2999),True,LTCUSDT,2024-01-01
+p=0.7: same seed gives the same flips,True,LTCUSDT,2024-01-01
+p=0.7: seeds 0 and 1 differ,True,LTCUSDT,2024-01-01
+p=0.6: flips constant within each 100 ms block,True,LTCUSDT,2024-01-01
+p=0.6: flip share within 4 s.e. of 1 - p (0.3998),True,LTCUSDT,2024-01-01
+p=0.6: same seed gives the same flips,True,LTCUSDT,2024-01-01
+p=0.6: seeds 0 and 1 differ,True,LTCUSDT,2024-01-01
+S0 L=5 pessimistic: fills = Phase 16,True,LTCUSDT,2024-02-01
+oracle h=100 g=10 L=5 pessimistic: fills = Phase 16,True,LTCUSDT,2024-02-01
+oracle h=500 g=10 L=5 pessimistic: fills = Phase 16,True,LTCUSDT,2024-02-01
+S0 L=5 proportional: fills = Phase 16,True,LTCUSDT,2024-02-01
+oracle h=100 g=10 L=5 proportional: fills = Phase 16,True,LTCUSDT,2024-02-01
+oracle h=500 g=10 L=5 proportional: fills = Phase 16,True,LTCUSDT,2024-02-01
+p=0.9: flips constant within each 100 ms block,True,LTCUSDT,2024-02-01
+p=0.9: flip share within 4 s.e. of 1 - p (0.0999),True,LTCUSDT,2024-02-01
+p=0.9: same seed gives the same flips,True,LTCUSDT,2024-02-01
+p=0.9: seeds 0 and 1 differ,True,LTCUSDT,2024-02-01
+p=0.8: flips constant within each 100 ms block,True,LTCUSDT,2024-02-01
+p=0.8: flip share within 4 s.e. of 1 - p (0.2004),True,LTCUSDT,2024-02-01
+p=0.8: same seed gives the same flips,True,LTCUSDT,2024-02-01
+p=0.8: seeds 0 and 1 differ,True,LTCUSDT,2024-02-01
+p=0.7: flips constant within each 100 ms block,True,LTCUSDT,2024-02-01
+p=0.7: flip share within 4 s.e. of 1 - p (0.3002),True,LTCUSDT,2024-02-01
+p=0.7: same seed gives the same flips,True,LTCUSDT,2024-02-01
+p=0.7: seeds 0 and 1 differ,True,LTCUSDT,2024-02-01
+p=0.6: flips constant within each 100 ms block,True,LTCUSDT,2024-02-01
+p=0.6: flip share within 4 s.e. of 1 - p (0.4008),True,LTCUSDT,2024-02-01
+p=0.6: same seed gives the same flips,True,LTCUSDT,2024-02-01
+p=0.6: seeds 0 and 1 differ,True,LTCUSDT,2024-02-01
+S0 L=5 pessimistic: fills = Phase 16,True,LTCUSDT,2024-03-01
+oracle h=100 g=10 L=5 pessimistic: fills = Phase 16,True,LTCUSDT,2024-03-01
+oracle h=500 g=10 L=5 pessimistic: fills = Phase 16,True,LTCUSDT,2024-03-01
+S0 L=5 proportional: fills = Phase 16,True,LTCUSDT,2024-03-01
+oracle h=100 g=10 L=5 proportional: fills = Phase 16,True,LTCUSDT,2024-03-01
+oracle h=500 g=10 L=5 proportional: fills = Phase 16,True,LTCUSDT,2024-03-01
+p=0.9: flips constant within each 100 ms block,True,LTCUSDT,2024-03-01
+p=0.9: flip share within 4 s.e. of 1 - p (0.1002),True,LTCUSDT,2024-03-01
+p=0.9: same seed gives the same flips,True,LTCUSDT,2024-03-01
+p=0.9: seeds 0 and 1 differ,True,LTCUSDT,2024-03-01
+p=0.8: flips constant within each 100 ms block,True,LTCUSDT,2024-03-01
+p=0.8: flip share within 4 s.e. of 1 - p (0.1995),True,LTCUSDT,2024-03-01
+p=0.8: same seed gives the same flips,True,LTCUSDT,2024-03-01
+p=0.8: seeds 0 and 1 differ,True,LTCUSDT,2024-03-01
+p=0.7: flips constant within each 100 ms block,True,LTCUSDT,2024-03-01
+p=0.7: flip share within 4 s.e. of 1 - p (0.3003),True,LTCUSDT,2024-03-01
+p=0.7: same seed gives the same flips,True,LTCUSDT,2024-03-01
+p=0.7: seeds 0 and 1 differ,True,LTCUSDT,2024-03-01
+p=0.6: flips constant within each 100 ms block,True,LTCUSDT,2024-03-01
+p=0.6: flip share within 4 s.e. of 1 - p (0.4010),True,LTCUSDT,2024-03-01
+p=0.6: same seed gives the same flips,True,LTCUSDT,2024-03-01
+p=0.6: seeds 0 and 1 differ,True,LTCUSDT,2024-03-01
+S0 L=5 pessimistic: fills = Phase 16,True,SOLUSDT,2023-08-01
+oracle h=100 g=10 L=5 pessimistic: fills = Phase 16,True,SOLUSDT,2023-08-01
+oracle h=500 g=10 L=5 pessimistic: fills = Phase 16,True,SOLUSDT,2023-08-01
+S0 L=5 proportional: fills = Phase 16,True,SOLUSDT,2023-08-01
+oracle h=100 g=10 L=5 proportional: fills = Phase 16,True,SOLUSDT,2023-08-01
+oracle h=500 g=10 L=5 proportional: fills = Phase 16,True,SOLUSDT,2023-08-01
+p=0.9: flips constant within each 100 ms block,True,SOLUSDT,2023-08-01
+p=0.9: flip share within 4 s.e. of 1 - p (0.1006),True,SOLUSDT,2023-08-01
+p=0.9: same seed gives the same flips,True,SOLUSDT,2023-08-01
+p=0.9: seeds 0 and 1 differ,True,SOLUSDT,2023-08-01
+p=0.8: flips constant within each 100 ms block,True,SOLUSDT,2023-08-01
+p=0.8: flip share within 4 s.e. of 1 - p (0.2009),True,SOLUSDT,2023-08-01
+p=0.8: same seed gives the same flips,True,SOLUSDT,2023-08-01
+p=0.8: seeds 0 and 1 differ,True,SOLUSDT,2023-08-01
+p=0.7: flips constant within each 100 ms block,True,SOLUSDT,2023-08-01
+p=0.7: flip share within 4 s.e. of 1 - p (0.2997),True,SOLUSDT,2023-08-01
+p=0.7: same seed gives the same flips,True,SOLUSDT,2023-08-01
+p=0.7: seeds 0 and 1 differ,True,SOLUSDT,2023-08-01
+p=0.6: flips constant within each 100 ms block,True,SOLUSDT,2023-08-01
+p=0.6: flip share within 4 s.e. of 1 - p (0.4009),True,SOLUSDT,2023-08-01
+p=0.6: same seed gives the same flips,True,SOLUSDT,2023-08-01
+p=0.6: seeds 0 and 1 differ,True,SOLUSDT,2023-08-01
+S0 L=5 pessimistic: fills = Phase 16,True,SOLUSDT,2023-09-01
+oracle h=100 g=10 L=5 pessimistic: fills = Phase 16,True,SOLUSDT,2023-09-01
+oracle h=500 g=10 L=5 pessimistic: fills = Phase 16,True,SOLUSDT,2023-09-01
+S0 L=5 proportional: fills = Phase 16,True,SOLUSDT,2023-09-01
+oracle h=100 g=10 L=5 proportional: fills = Phase 16,True,SOLUSDT,2023-09-01
+oracle h=500 g=10 L=5 proportional: fills = Phase 16,True,SOLUSDT,2023-09-01
+p=0.9: flips constant within each 100 ms block,True,SOLUSDT,2023-09-01
+p=0.9: flip share within 4 s.e. of 1 - p (0.1002),True,SOLUSDT,2023-09-01
+p=0.9: same seed gives the same flips,True,SOLUSDT,2023-09-01
+p=0.9: seeds 0 and 1 differ,True,SOLUSDT,2023-09-01
+p=0.8: flips constant within each 100 ms block,True,SOLUSDT,2023-09-01
+p=0.8: flip share within 4 s.e. of 1 - p (0.1996),True,SOLUSDT,2023-09-01
+p=0.8: same seed gives the same flips,True,SOLUSDT,2023-09-01
+p=0.8: seeds 0 and 1 differ,True,SOLUSDT,2023-09-01
+p=0.7: flips constant within each 100 ms block,True,SOLUSDT,2023-09-01
+p=0.7: flip share within 4 s.e. of 1 - p (0.3002),True,SOLUSDT,2023-09-01
+p=0.7: same seed gives the same flips,True,SOLUSDT,2023-09-01
+p=0.7: seeds 0 and 1 differ,True,SOLUSDT,2023-09-01
+p=0.6: flips constant within each 100 ms block,True,SOLUSDT,2023-09-01
+p=0.6: flip share within 4 s.e. of 1 - p (0.3994),True,SOLUSDT,2023-09-01
+p=0.6: same seed gives the same flips,True,SOLUSDT,2023-09-01
+p=0.6: seeds 0 and 1 differ,True,SOLUSDT,2023-09-01
+S0 L=5 pessimistic: fills = Phase 16,True,SOLUSDT,2023-10-01
+oracle h=100 g=10 L=5 pessimistic: fills = Phase 16,True,SOLUSDT,2023-10-01
+oracle h=500 g=10 L=5 pessimistic: fills = Phase 16,True,SOLUSDT,2023-10-01
+S0 L=5 proportional: fills = Phase 16,True,SOLUSDT,2023-10-01
+oracle h=100 g=10 L=5 proportional: fills = Phase 16,True,SOLUSDT,2023-10-01
+oracle h=500 g=10 L=5 proportional: fills = Phase 16,True,SOLUSDT,2023-10-01
+p=0.9: flips constant within each 100 ms block,True,SOLUSDT,2023-10-01
+p=0.9: flip share within 4 s.e. of 1 - p (0.1004),True,SOLUSDT,2023-10-01
+p=0.9: same seed gives the same flips,True,SOLUSDT,2023-10-01
+p=0.9: seeds 0 and 1 differ,True,SOLUSDT,2023-10-01
+p=0.8: flips constant within each 100 ms block,True,SOLUSDT,2023-10-01
+p=0.8: flip share within 4 s.e. of 1 - p (0.1992),True,SOLUSDT,2023-10-01
+p=0.8: same seed gives the same flips,True,SOLUSDT,2023-10-01
+p=0.8: seeds 0 and 1 differ,True,SOLUSDT,2023-10-01
+p=0.7: flips constant within each 100 ms block,True,SOLUSDT,2023-10-01
+p=0.7: flip share within 4 s.e. of 1 - p (0.2998),True,SOLUSDT,2023-10-01
+p=0.7: same seed gives the same flips,True,SOLUSDT,2023-10-01
+p=0.7: seeds 0 and 1 differ,True,SOLUSDT,2023-10-01
+p=0.6: flips constant within each 100 ms block,True,SOLUSDT,2023-10-01
+p=0.6: flip share within 4 s.e. of 1 - p (0.4003),True,SOLUSDT,2023-10-01
+p=0.6: same seed gives the same flips,True,SOLUSDT,2023-10-01
+p=0.6: seeds 0 and 1 differ,True,SOLUSDT,2023-10-01
+S0 L=5 pessimistic: fills = Phase 16,True,SOLUSDT,2023-11-01
+oracle h=100 g=10 L=5 pessimistic: fills = Phase 16,True,SOLUSDT,2023-11-01
+oracle h=500 g=10 L=5 pessimistic: fills = Phase 16,True,SOLUSDT,2023-11-01
+S0 L=5 proportional: fills = Phase 16,True,SOLUSDT,2023-11-01
+oracle h=100 g=10 L=5 proportional: fills = Phase 16,True,SOLUSDT,2023-11-01
+oracle h=500 g=10 L=5 proportional: fills = Phase 16,True,SOLUSDT,2023-11-01
+p=0.9: flips constant within each 100 ms block,True,SOLUSDT,2023-11-01
+p=0.9: flip share within 4 s.e. of 1 - p (0.1002),True,SOLUSDT,2023-11-01
+p=0.9: same seed gives the same flips,True,SOLUSDT,2023-11-01
+p=0.9: seeds 0 and 1 differ,True,SOLUSDT,2023-11-01
+p=0.8: flips constant within each 100 ms block,True,SOLUSDT,2023-11-01
+p=0.8: flip share within 4 s.e. of 1 - p (0.1998),True,SOLUSDT,2023-11-01
+p=0.8: same seed gives the same flips,True,SOLUSDT,2023-11-01
+p=0.8: seeds 0 and 1 differ,True,SOLUSDT,2023-11-01
+p=0.7: flips constant within each 100 ms block,True,SOLUSDT,2023-11-01
+p=0.7: flip share within 4 s.e. of 1 - p (0.3004),True,SOLUSDT,2023-11-01
+p=0.7: same seed gives the same flips,True,SOLUSDT,2023-11-01
+p=0.7: seeds 0 and 1 differ,True,SOLUSDT,2023-11-01
+p=0.6: flips constant within each 100 ms block,True,SOLUSDT,2023-11-01
+p=0.6: flip share within 4 s.e. of 1 - p (0.3987),True,SOLUSDT,2023-11-01
+p=0.6: same seed gives the same flips,True,SOLUSDT,2023-11-01
+p=0.6: seeds 0 and 1 differ,True,SOLUSDT,2023-11-01
+S0 L=5 pessimistic: fills = Phase 16,True,SOLUSDT,2023-12-01
+oracle h=100 g=10 L=5 pessimistic: fills = Phase 16,True,SOLUSDT,2023-12-01
+oracle h=500 g=10 L=5 pessimistic: fills = Phase 16,True,SOLUSDT,2023-12-01
+S0 L=5 proportional: fills = Phase 16,True,SOLUSDT,2023-12-01
+oracle h=100 g=10 L=5 proportional: fills = Phase 16,True,SOLUSDT,2023-12-01
+oracle h=500 g=10 L=5 proportional: fills = Phase 16,True,SOLUSDT,2023-12-01
+p=0.9: flips constant within each 100 ms block,True,SOLUSDT,2023-12-01
+p=0.9: flip share within 4 s.e. of 1 - p (0.1000),True,SOLUSDT,2023-12-01
+p=0.9: same seed gives the same flips,True,SOLUSDT,2023-12-01
+p=0.9: seeds 0 and 1 differ,True,SOLUSDT,2023-12-01
+p=0.8: flips constant within each 100 ms block,True,SOLUSDT,2023-12-01
+p=0.8: flip share within 4 s.e. of 1 - p (0.1996),True,SOLUSDT,2023-12-01
+p=0.8: same seed gives the same flips,True,SOLUSDT,2023-12-01
+p=0.8: seeds 0 and 1 differ,True,SOLUSDT,2023-12-01
+p=0.7: flips constant within each 100 ms block,True,SOLUSDT,2023-12-01
+p=0.7: flip share within 4 s.e. of 1 - p (0.3003),True,SOLUSDT,2023-12-01
+p=0.7: same seed gives the same flips,True,SOLUSDT,2023-12-01
+p=0.7: seeds 0 and 1 differ,True,SOLUSDT,2023-12-01
+p=0.6: flips constant within each 100 ms block,True,SOLUSDT,2023-12-01
+p=0.6: flip share within 4 s.e. of 1 - p (0.3995),True,SOLUSDT,2023-12-01
+p=0.6: same seed gives the same flips,True,SOLUSDT,2023-12-01
+p=0.6: seeds 0 and 1 differ,True,SOLUSDT,2023-12-01
+S0 L=5 pessimistic: fills = Phase 16,True,SOLUSDT,2024-01-01
+oracle h=100 g=10 L=5 pessimistic: fills = Phase 16,True,SOLUSDT,2024-01-01
+oracle h=500 g=10 L=5 pessimistic: fills = Phase 16,True,SOLUSDT,2024-01-01
+S0 L=5 proportional: fills = Phase 16,True,SOLUSDT,2024-01-01
+oracle h=100 g=10 L=5 proportional: fills = Phase 16,True,SOLUSDT,2024-01-01
+oracle h=500 g=10 L=5 proportional: fills = Phase 16,True,SOLUSDT,2024-01-01
+p=0.9: flips constant within each 100 ms block,True,SOLUSDT,2024-01-01
+p=0.9: flip share within 4 s.e. of 1 - p (0.1000),True,SOLUSDT,2024-01-01
+p=0.9: same seed gives the same flips,True,SOLUSDT,2024-01-01
+p=0.9: seeds 0 and 1 differ,True,SOLUSDT,2024-01-01
+p=0.8: flips constant within each 100 ms block,True,SOLUSDT,2024-01-01
+p=0.8: flip share within 4 s.e. of 1 - p (0.1997),True,SOLUSDT,2024-01-01
+p=0.8: same seed gives the same flips,True,SOLUSDT,2024-01-01
+p=0.8: seeds 0 and 1 differ,True,SOLUSDT,2024-01-01
+p=0.7: flips constant within each 100 ms block,True,SOLUSDT,2024-01-01
+p=0.7: flip share within 4 s.e. of 1 - p (0.3002),True,SOLUSDT,2024-01-01
+p=0.7: same seed gives the same flips,True,SOLUSDT,2024-01-01
+p=0.7: seeds 0 and 1 differ,True,SOLUSDT,2024-01-01
+p=0.6: flips constant within each 100 ms block,True,SOLUSDT,2024-01-01
+p=0.6: flip share within 4 s.e. of 1 - p (0.4002),True,SOLUSDT,2024-01-01
+p=0.6: same seed gives the same flips,True,SOLUSDT,2024-01-01
+p=0.6: seeds 0 and 1 differ,True,SOLUSDT,2024-01-01
+S0 L=5 pessimistic: fills = Phase 16,True,SOLUSDT,2024-02-01
+oracle h=100 g=10 L=5 pessimistic: fills = Phase 16,True,SOLUSDT,2024-02-01
+oracle h=500 g=10 L=5 pessimistic: fills = Phase 16,True,SOLUSDT,2024-02-01
+S0 L=5 proportional: fills = Phase 16,True,SOLUSDT,2024-02-01
+oracle h=100 g=10 L=5 proportional: fills = Phase 16,True,SOLUSDT,2024-02-01
+oracle h=500 g=10 L=5 proportional: fills = Phase 16,True,SOLUSDT,2024-02-01
+p=0.9: flips constant within each 100 ms block,True,SOLUSDT,2024-02-01
+p=0.9: flip share within 4 s.e. of 1 - p (0.1003),True,SOLUSDT,2024-02-01
+p=0.9: same seed gives the same flips,True,SOLUSDT,2024-02-01
+p=0.9: seeds 0 and 1 differ,True,SOLUSDT,2024-02-01
+p=0.8: flips constant within each 100 ms block,True,SOLUSDT,2024-02-01
+p=0.8: flip share within 4 s.e. of 1 - p (0.1999),True,SOLUSDT,2024-02-01
+p=0.8: same seed gives the same flips,True,SOLUSDT,2024-02-01
+p=0.8: seeds 0 and 1 differ,True,SOLUSDT,2024-02-01
+p=0.7: flips constant within each 100 ms block,True,SOLUSDT,2024-02-01
+p=0.7: flip share within 4 s.e. of 1 - p (0.2997),True,SOLUSDT,2024-02-01
+p=0.7: same seed gives the same flips,True,SOLUSDT,2024-02-01
+p=0.7: seeds 0 and 1 differ,True,SOLUSDT,2024-02-01
+p=0.6: flips constant within each 100 ms block,True,SOLUSDT,2024-02-01
+p=0.6: flip share within 4 s.e. of 1 - p (0.4001),True,SOLUSDT,2024-02-01
+p=0.6: same seed gives the same flips,True,SOLUSDT,2024-02-01
+p=0.6: seeds 0 and 1 differ,True,SOLUSDT,2024-02-01
+S0 L=5 pessimistic: fills = Phase 16,True,SOLUSDT,2024-03-01
+oracle h=100 g=10 L=5 pessimistic: fills = Phase 16,True,SOLUSDT,2024-03-01
+oracle h=500 g=10 L=5 pessimistic: fills = Phase 16,True,SOLUSDT,2024-03-01
+S0 L=5 proportional: fills = Phase 16,True,SOLUSDT,2024-03-01
+oracle h=100 g=10 L=5 proportional: fills = Phase 16,True,SOLUSDT,2024-03-01
+oracle h=500 g=10 L=5 proportional: fills = Phase 16,True,SOLUSDT,2024-03-01
+p=0.9: flips constant within each 100 ms block,True,SOLUSDT,2024-03-01
+p=0.9: flip share within 4 s.e. of 1 - p (0.1004),True,SOLUSDT,2024-03-01
+p=0.9: same seed gives the same flips,True,SOLUSDT,2024-03-01
+p=0.9: seeds 0 and 1 differ,True,SOLUSDT,2024-03-01
+p=0.8: flips constant within each 100 ms block,True,SOLUSDT,2024-03-01
+p=0.8: flip share within 4 s.e. of 1 - p (0.1999),True,SOLUSDT,2024-03-01
+p=0.8: same seed gives the same flips,True,SOLUSDT,2024-03-01
+p=0.8: seeds 0 and 1 differ,True,SOLUSDT,2024-03-01
+p=0.7: flips constant within each 100 ms block,True,SOLUSDT,2024-03-01
+p=0.7: flip share within 4 s.e. of 1 - p (0.2999),True,SOLUSDT,2024-03-01
+p=0.7: same seed gives the same flips,True,SOLUSDT,2024-03-01
+p=0.7: seeds 0 and 1 differ,True,SOLUSDT,2024-03-01
+p=0.6: flips constant within each 100 ms block,True,SOLUSDT,2024-03-01
+p=0.6: flip share within 4 s.e. of 1 - p (0.3997),True,SOLUSDT,2024-03-01
+p=0.6: same seed gives the same flips,True,SOLUSDT,2024-03-01
+p=0.6: seeds 0 and 1 differ,True,SOLUSDT,2024-03-01
+S0 L=5 pessimistic: fills = Phase 16,True,XRPUSDT,2023-08-01
+oracle h=100 g=10 L=5 pessimistic: fills = Phase 16,True,XRPUSDT,2023-08-01
+oracle h=500 g=10 L=5 pessimistic: fills = Phase 16,True,XRPUSDT,2023-08-01
+S0 L=5 proportional: fills = Phase 16,True,XRPUSDT,2023-08-01
+oracle h=100 g=10 L=5 proportional: fills = Phase 16,True,XRPUSDT,2023-08-01
+oracle h=500 g=10 L=5 proportional: fills = Phase 16,True,XRPUSDT,2023-08-01
+p=0.9: flips constant within each 100 ms block,True,XRPUSDT,2023-08-01
+p=0.9: flip share within 4 s.e. of 1 - p (0.0999),True,XRPUSDT,2023-08-01
+p=0.9: same seed gives the same flips,True,XRPUSDT,2023-08-01
+p=0.9: seeds 0 and 1 differ,True,XRPUSDT,2023-08-01
+p=0.8: flips constant within each 100 ms block,True,XRPUSDT,2023-08-01
+p=0.8: flip share within 4 s.e. of 1 - p (0.2004),True,XRPUSDT,2023-08-01
+p=0.8: same seed gives the same flips,True,XRPUSDT,2023-08-01
+p=0.8: seeds 0 and 1 differ,True,XRPUSDT,2023-08-01
+p=0.7: flips constant within each 100 ms block,True,XRPUSDT,2023-08-01
+p=0.7: flip share within 4 s.e. of 1 - p (0.3005),True,XRPUSDT,2023-08-01
+p=0.7: same seed gives the same flips,True,XRPUSDT,2023-08-01
+p=0.7: seeds 0 and 1 differ,True,XRPUSDT,2023-08-01
+p=0.6: flips constant within each 100 ms block,True,XRPUSDT,2023-08-01
+p=0.6: flip share within 4 s.e. of 1 - p (0.3994),True,XRPUSDT,2023-08-01
+p=0.6: same seed gives the same flips,True,XRPUSDT,2023-08-01
+p=0.6: seeds 0 and 1 differ,True,XRPUSDT,2023-08-01
+S0 L=5 pessimistic: fills = Phase 16,True,XRPUSDT,2023-09-01
+oracle h=100 g=10 L=5 pessimistic: fills = Phase 16,True,XRPUSDT,2023-09-01
+oracle h=500 g=10 L=5 pessimistic: fills = Phase 16,True,XRPUSDT,2023-09-01
+S0 L=5 proportional: fills = Phase 16,True,XRPUSDT,2023-09-01
+oracle h=100 g=10 L=5 proportional: fills = Phase 16,True,XRPUSDT,2023-09-01
+oracle h=500 g=10 L=5 proportional: fills = Phase 16,True,XRPUSDT,2023-09-01
+p=0.9: flips constant within each 100 ms block,True,XRPUSDT,2023-09-01
+p=0.9: flip share within 4 s.e. of 1 - p (0.1002),True,XRPUSDT,2023-09-01
+p=0.9: same seed gives the same flips,True,XRPUSDT,2023-09-01
+p=0.9: seeds 0 and 1 differ,True,XRPUSDT,2023-09-01
+p=0.8: flips constant within each 100 ms block,True,XRPUSDT,2023-09-01
+p=0.8: flip share within 4 s.e. of 1 - p (0.1999),True,XRPUSDT,2023-09-01
+p=0.8: same seed gives the same flips,True,XRPUSDT,2023-09-01
+p=0.8: seeds 0 and 1 differ,True,XRPUSDT,2023-09-01
+p=0.7: flips constant within each 100 ms block,True,XRPUSDT,2023-09-01
+p=0.7: flip share within 4 s.e. of 1 - p (0.2991),True,XRPUSDT,2023-09-01
+p=0.7: same seed gives the same flips,True,XRPUSDT,2023-09-01
+p=0.7: seeds 0 and 1 differ,True,XRPUSDT,2023-09-01
+p=0.6: flips constant within each 100 ms block,True,XRPUSDT,2023-09-01
+p=0.6: flip share within 4 s.e. of 1 - p (0.3998),True,XRPUSDT,2023-09-01
+p=0.6: same seed gives the same flips,True,XRPUSDT,2023-09-01
+p=0.6: seeds 0 and 1 differ,True,XRPUSDT,2023-09-01
+S0 L=5 pessimistic: fills = Phase 16,True,XRPUSDT,2023-10-01
+oracle h=100 g=10 L=5 pessimistic: fills = Phase 16,True,XRPUSDT,2023-10-01
+oracle h=500 g=10 L=5 pessimistic: fills = Phase 16,True,XRPUSDT,2023-10-01
+S0 L=5 proportional: fills = Phase 16,True,XRPUSDT,2023-10-01
+oracle h=100 g=10 L=5 proportional: fills = Phase 16,True,XRPUSDT,2023-10-01
+oracle h=500 g=10 L=5 proportional: fills = Phase 16,True,XRPUSDT,2023-10-01
+p=0.9: flips constant within each 100 ms block,True,XRPUSDT,2023-10-01
+p=0.9: flip share within 4 s.e. of 1 - p (0.1000),True,XRPUSDT,2023-10-01
+p=0.9: same seed gives the same flips,True,XRPUSDT,2023-10-01
+p=0.9: seeds 0 and 1 differ,True,XRPUSDT,2023-10-01
+p=0.8: flips constant within each 100 ms block,True,XRPUSDT,2023-10-01
+p=0.8: flip share within 4 s.e. of 1 - p (0.2001),True,XRPUSDT,2023-10-01
+p=0.8: same seed gives the same flips,True,XRPUSDT,2023-10-01
+p=0.8: seeds 0 and 1 differ,True,XRPUSDT,2023-10-01
+p=0.7: flips constant within each 100 ms block,True,XRPUSDT,2023-10-01
+p=0.7: flip share within 4 s.e. of 1 - p (0.2997),True,XRPUSDT,2023-10-01
+p=0.7: same seed gives the same flips,True,XRPUSDT,2023-10-01
+p=0.7: seeds 0 and 1 differ,True,XRPUSDT,2023-10-01
+p=0.6: flips constant within each 100 ms block,True,XRPUSDT,2023-10-01
+p=0.6: flip share within 4 s.e. of 1 - p (0.3999),True,XRPUSDT,2023-10-01
+p=0.6: same seed gives the same flips,True,XRPUSDT,2023-10-01
+p=0.6: seeds 0 and 1 differ,True,XRPUSDT,2023-10-01
+S0 L=5 pessimistic: fills = Phase 16,True,XRPUSDT,2023-11-01
+oracle h=100 g=10 L=5 pessimistic: fills = Phase 16,True,XRPUSDT,2023-11-01
+oracle h=500 g=10 L=5 pessimistic: fills = Phase 16,True,XRPUSDT,2023-11-01
+S0 L=5 proportional: fills = Phase 16,True,XRPUSDT,2023-11-01
+oracle h=100 g=10 L=5 proportional: fills = Phase 16,True,XRPUSDT,2023-11-01
+oracle h=500 g=10 L=5 proportional: fills = Phase 16,True,XRPUSDT,2023-11-01
+p=0.9: flips constant within each 100 ms block,True,XRPUSDT,2023-11-01
+p=0.9: flip share within 4 s.e. of 1 - p (0.1003),True,XRPUSDT,2023-11-01
+p=0.9: same seed gives the same flips,True,XRPUSDT,2023-11-01
+p=0.9: seeds 0 and 1 differ,True,XRPUSDT,2023-11-01
+p=0.8: flips constant within each 100 ms block,True,XRPUSDT,2023-11-01
+p=0.8: flip share within 4 s.e. of 1 - p (0.1997),True,XRPUSDT,2023-11-01
+p=0.8: same seed gives the same flips,True,XRPUSDT,2023-11-01
+p=0.8: seeds 0 and 1 differ,True,XRPUSDT,2023-11-01
+p=0.7: flips constant within each 100 ms block,True,XRPUSDT,2023-11-01
+p=0.7: flip share within 4 s.e. of 1 - p (0.2993),True,XRPUSDT,2023-11-01
+p=0.7: same seed gives the same flips,True,XRPUSDT,2023-11-01
+p=0.7: seeds 0 and 1 differ,True,XRPUSDT,2023-11-01
+p=0.6: flips constant within each 100 ms block,True,XRPUSDT,2023-11-01
+p=0.6: flip share within 4 s.e. of 1 - p (0.4000),True,XRPUSDT,2023-11-01
+p=0.6: same seed gives the same flips,True,XRPUSDT,2023-11-01
+p=0.6: seeds 0 and 1 differ,True,XRPUSDT,2023-11-01
+S0 L=5 pessimistic: fills = Phase 16,True,XRPUSDT,2023-12-01
+oracle h=100 g=10 L=5 pessimistic: fills = Phase 16,True,XRPUSDT,2023-12-01
+oracle h=500 g=10 L=5 pessimistic: fills = Phase 16,True,XRPUSDT,2023-12-01
+S0 L=5 proportional: fills = Phase 16,True,XRPUSDT,2023-12-01
+oracle h=100 g=10 L=5 proportional: fills = Phase 16,True,XRPUSDT,2023-12-01
+oracle h=500 g=10 L=5 proportional: fills = Phase 16,True,XRPUSDT,2023-12-01
+p=0.9: flips constant within each 100 ms block,True,XRPUSDT,2023-12-01
+p=0.9: flip share within 4 s.e. of 1 - p (0.0997),True,XRPUSDT,2023-12-01
+p=0.9: same seed gives the same flips,True,XRPUSDT,2023-12-01
+p=0.9: seeds 0 and 1 differ,True,XRPUSDT,2023-12-01
+p=0.8: flips constant within each 100 ms block,True,XRPUSDT,2023-12-01
+p=0.8: flip share within 4 s.e. of 1 - p (0.2008),True,XRPUSDT,2023-12-01
+p=0.8: same seed gives the same flips,True,XRPUSDT,2023-12-01
+p=0.8: seeds 0 and 1 differ,True,XRPUSDT,2023-12-01
+p=0.7: flips constant within each 100 ms block,True,XRPUSDT,2023-12-01
+p=0.7: flip share within 4 s.e. of 1 - p (0.3007),True,XRPUSDT,2023-12-01
+p=0.7: same seed gives the same flips,True,XRPUSDT,2023-12-01
+p=0.7: seeds 0 and 1 differ,True,XRPUSDT,2023-12-01
+p=0.6: flips constant within each 100 ms block,True,XRPUSDT,2023-12-01
+p=0.6: flip share within 4 s.e. of 1 - p (0.4001),True,XRPUSDT,2023-12-01
+p=0.6: same seed gives the same flips,True,XRPUSDT,2023-12-01
+p=0.6: seeds 0 and 1 differ,True,XRPUSDT,2023-12-01
+S0 L=5 pessimistic: fills = Phase 16,True,XRPUSDT,2024-01-01
+oracle h=100 g=10 L=5 pessimistic: fills = Phase 16,True,XRPUSDT,2024-01-01
+oracle h=500 g=10 L=5 pessimistic: fills = Phase 16,True,XRPUSDT,2024-01-01
+S0 L=5 proportional: fills = Phase 16,True,XRPUSDT,2024-01-01
+oracle h=100 g=10 L=5 proportional: fills = Phase 16,True,XRPUSDT,2024-01-01
+oracle h=500 g=10 L=5 proportional: fills = Phase 16,True,XRPUSDT,2024-01-01
+p=0.9: flips constant within each 100 ms block,True,XRPUSDT,2024-01-01
+p=0.9: flip share within 4 s.e. of 1 - p (0.0998),True,XRPUSDT,2024-01-01
+p=0.9: same seed gives the same flips,True,XRPUSDT,2024-01-01
+p=0.9: seeds 0 and 1 differ,True,XRPUSDT,2024-01-01
+p=0.8: flips constant within each 100 ms block,True,XRPUSDT,2024-01-01
+p=0.8: flip share within 4 s.e. of 1 - p (0.2006),True,XRPUSDT,2024-01-01
+p=0.8: same seed gives the same flips,True,XRPUSDT,2024-01-01
+p=0.8: seeds 0 and 1 differ,True,XRPUSDT,2024-01-01
+p=0.7: flips constant within each 100 ms block,True,XRPUSDT,2024-01-01
+p=0.7: flip share within 4 s.e. of 1 - p (0.2998),True,XRPUSDT,2024-01-01
+p=0.7: same seed gives the same flips,True,XRPUSDT,2024-01-01
+p=0.7: seeds 0 and 1 differ,True,XRPUSDT,2024-01-01
+p=0.6: flips constant within each 100 ms block,True,XRPUSDT,2024-01-01
+p=0.6: flip share within 4 s.e. of 1 - p (0.4001),True,XRPUSDT,2024-01-01
+p=0.6: same seed gives the same flips,True,XRPUSDT,2024-01-01
+p=0.6: seeds 0 and 1 differ,True,XRPUSDT,2024-01-01
+S0 L=5 pessimistic: fills = Phase 16,True,XRPUSDT,2024-02-01
+oracle h=100 g=10 L=5 pessimistic: fills = Phase 16,True,XRPUSDT,2024-02-01
+oracle h=500 g=10 L=5 pessimistic: fills = Phase 16,True,XRPUSDT,2024-02-01
+S0 L=5 proportional: fills = Phase 16,True,XRPUSDT,2024-02-01
+oracle h=100 g=10 L=5 proportional: fills = Phase 16,True,XRPUSDT,2024-02-01
+oracle h=500 g=10 L=5 proportional: fills = Phase 16,True,XRPUSDT,2024-02-01
+p=0.9: flips constant within each 100 ms block,True,XRPUSDT,2024-02-01
+p=0.9: flip share within 4 s.e. of 1 - p (0.1002),True,XRPUSDT,2024-02-01
+p=0.9: same seed gives the same flips,True,XRPUSDT,2024-02-01
+p=0.9: seeds 0 and 1 differ,True,XRPUSDT,2024-02-01
+p=0.8: flips constant within each 100 ms block,True,XRPUSDT,2024-02-01
+p=0.8: flip share within 4 s.e. of 1 - p (0.1991),True,XRPUSDT,2024-02-01
+p=0.8: same seed gives the same flips,True,XRPUSDT,2024-02-01
+p=0.8: seeds 0 and 1 differ,True,XRPUSDT,2024-02-01
+p=0.7: flips constant within each 100 ms block,True,XRPUSDT,2024-02-01
+p=0.7: flip share within 4 s.e. of 1 - p (0.2993),True,XRPUSDT,2024-02-01
+p=0.7: same seed gives the same flips,True,XRPUSDT,2024-02-01
+p=0.7: seeds 0 and 1 differ,True,XRPUSDT,2024-02-01
+p=0.6: flips constant within each 100 ms block,True,XRPUSDT,2024-02-01
+p=0.6: flip share within 4 s.e. of 1 - p (0.3999),True,XRPUSDT,2024-02-01
+p=0.6: same seed gives the same flips,True,XRPUSDT,2024-02-01
+p=0.6: seeds 0 and 1 differ,True,XRPUSDT,2024-02-01
+S0 L=5 pessimistic: fills = Phase 16,True,XRPUSDT,2024-03-01
+oracle h=100 g=10 L=5 pessimistic: fills = Phase 16,True,XRPUSDT,2024-03-01
+oracle h=500 g=10 L=5 pessimistic: fills = Phase 16,True,XRPUSDT,2024-03-01
+S0 L=5 proportional: fills = Phase 16,True,XRPUSDT,2024-03-01
+oracle h=100 g=10 L=5 proportional: fills = Phase 16,True,XRPUSDT,2024-03-01
+oracle h=500 g=10 L=5 proportional: fills = Phase 16,True,XRPUSDT,2024-03-01
+p=0.9: flips constant within each 100 ms block,True,XRPUSDT,2024-03-01
+p=0.9: flip share within 4 s.e. of 1 - p (0.0994),True,XRPUSDT,2024-03-01
+p=0.9: same seed gives the same flips,True,XRPUSDT,2024-03-01
+p=0.9: seeds 0 and 1 differ,True,XRPUSDT,2024-03-01
+p=0.8: flips constant within each 100 ms block,True,XRPUSDT,2024-03-01
+p=0.8: flip share within 4 s.e. of 1 - p (0.2002),True,XRPUSDT,2024-03-01
+p=0.8: same seed gives the same flips,True,XRPUSDT,2024-03-01
+p=0.8: seeds 0 and 1 differ,True,XRPUSDT,2024-03-01
+p=0.7: flips constant within each 100 ms block,True,XRPUSDT,2024-03-01
+p=0.7: flip share within 4 s.e. of 1 - p (0.3003),True,XRPUSDT,2024-03-01
+p=0.7: same seed gives the same flips,True,XRPUSDT,2024-03-01
+p=0.7: seeds 0 and 1 differ,True,XRPUSDT,2024-03-01
+p=0.6: flips constant within each 100 ms block,True,XRPUSDT,2024-03-01
+p=0.6: flip share within 4 s.e. of 1 - p (0.4002),True,XRPUSDT,2024-03-01
+p=0.6: same seed gives the same flips,True,XRPUSDT,2024-03-01
+p=0.6: seeds 0 and 1 differ,True,XRPUSDT,2024-03-01
