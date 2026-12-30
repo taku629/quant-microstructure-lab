@@ -458,12 +458,20 @@ by horizon, refresh, latency and action (item 72).
 129. ~~**sim: oracle decomposition**~~ — done: P16-1 … P16-3. The quoter
      breaks even between 100 ms and 500 ms of perfect foresight; the gain
      runs through cancels
-130. **sim: break-even foresight** — horizons between 100 ms and 500 ms, and
-     an oracle that is right only with a given probability, to place real
-     forecasts on the same scale — `sim`, `research`
+130. ~~**sim: break-even foresight**~~ — done in Phase 17 (P17-1 … P17-3): a
+     perfect oracle earns from about 200–300 ms of foresight; at 500 ms it
+     needs p ≥ 0.9
 131. **sim: message limits** — the cancelling oracle sends many more cancels;
      exchange message limits and cancel-to-fill ratios are not modelled —
      `sim`
 
-Phase 17+ (do **not** start without approval): multi-level depth (Tardis.dev
+Phase 17 (implemented; plan in [phase17-plan.md](phase17-plan.md), results
+in [results-phase17.md](results-phase17.md)): break-even foresight (item 130).
+
+132. **sim: timing versus direction** — the degraded oracle still knows when
+     the mid moves (flips never turn a zero into a move). A p = 0.5 cell, or
+     an error model in which zeros can become moves, would separate the two
+     — `sim`, `research`
+
+Phase 18+ (do **not** start without approval): multi-level depth (Tardis.dev
 free files, once the anonymous quota allows), other venues, larger models.

@@ -156,5 +156,10 @@ pipeline; it is **not** enough for general conclusions.
   latency and cancel versus keep, varied one at a time on Phase 7's quoter.
   Mostly the 100 ms refresh; the quoter breaks even between 100 ms and
   500 ms of perfect foresight.
+* **Phase 17 (done, see [phase17-plan.md](phase17-plan.md), [results-phase17.md](results-phase17.md)).**
+  Break-even foresight: horizons of 100–500 ms and an oracle right with
+  probability p. A perfect oracle earns from about 200–300 ms; no 100 ms
+  oracle earns; at 500 ms a positive lower end needs p ≥ 0.9. The error
+  model keeps the timing of moves, so these are upper bounds.
 * **Later phases (not started; need approval).** Depth beyond L1, other
   venues, larger models. No live trading, ever.

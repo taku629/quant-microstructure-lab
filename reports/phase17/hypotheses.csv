@@ -1,0 +1,5 @@
+hypothesis,comparison,criterion,pessimistic mean,pessimistic lo,pessimistic hi,proportional mean,proportional lo,proportional hi,holds
+H78,"h = 200 ms, perfect, L = 5 ms: PnL per fill > 0",pooled lower end > 0 under both queue models,0.14173237483205162,-0.05154715100504079,0.335011900669144,0.18514094806299405,0.049589693452521705,0.32069220267346643,False
+H79,accuracy at h = 500 ms: p = 1.0 − p = 0.8 > 0,pooled lower end > 0 under both queue models,0.970242194908914,0.7839206711336075,1.1565637186842204,0.6802195433951613,0.5102236353472993,0.8502154514430234,True
+H80,"h = 500 ms, p = 0.7, L = 5 ms: PnL per fill > 0",pooled lower end > 0 under both queue models,-0.4370226165237051,-0.515907818449336,-0.35813741459807424,-0.24999636888720758,-0.3387456343138949,-0.16124710346052024,False
+H81,"h = 100 ms, p = 0.9, L = 5 ms − S0 at 5 ms > 0",pooled lower end > 0 under both queue models,0.41519530868016763,0.3192294260470919,0.5111611913132433,0.4370336552404138,0.3550801103442055,0.5189872001366221,True

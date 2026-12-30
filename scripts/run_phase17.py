@@ -330,7 +330,7 @@ def stage_report(root: Path, out: Path) -> None:
         holds = True
         for model in QUEUE_MODELS:
             a = select(df, model, cell(**ka))
-            d = a if kb is None else a - select(df, model, kb if kb.get("s0") else cell(**kb))
+            d = a if kb is None else a - select(df, model, cell(**kb))
             q = pooled(d)
             r |= {f"{model} mean": q["mean"], f"{model} lo": q["lo"], f"{model} hi": q["hi"]}
             holds &= q["lo"] > 0

@@ -1,0 +1,52 @@
+{
+ "python": "3.13.18",
+ "numpy": "2.5.3",
+ "pandas": "3.0.5",
+ "symbols": [
+  "BTCUSDT",
+  "ETHUSDT",
+  "BNBUSDT",
+  "SOLUSDT",
+  "XRPUSDT",
+  "DOGEUSDT",
+  "ADAUSDT",
+  "LTCUSDT",
+  "LINKUSDT"
+ ],
+ "test_days": [
+  "2023-08-01",
+  "2023-09-01",
+  "2023-10-01",
+  "2023-11-01",
+  "2023-12-01",
+  "2024-01-01",
+  "2024-02-01",
+  "2024-03-01"
+ ],
+ "horizons_ms": [
+  100,
+  200,
+  300,
+  500
+ ],
+ "accuracies": [
+  1.0,
+  0.9,
+  0.8,
+  0.7,
+  0.6
+ ],
+ "latencies_ms": [
+  1,
+  5,
+  50
+ ],
+ "seeds": [
+  0,
+  1
+ ],
+ "refresh_ms": 10,
+ "flip_block_us": 100000,
+ "min_fills": 20,
+ "compute_seconds_total": 14023.4
+}
