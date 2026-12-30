@@ -1,0 +1,23 @@
+item,identical,symbol,date
+S0 L=5 pessimistic: fills = Phase 16,True,BTCUSDT,2024-03-01
+oracle h=100 g=10 L=5 pessimistic: fills = Phase 16,True,BTCUSDT,2024-03-01
+oracle h=500 g=10 L=5 pessimistic: fills = Phase 16,True,BTCUSDT,2024-03-01
+S0 L=5 proportional: fills = Phase 16,True,BTCUSDT,2024-03-01
+oracle h=100 g=10 L=5 proportional: fills = Phase 16,True,BTCUSDT,2024-03-01
+oracle h=500 g=10 L=5 proportional: fills = Phase 16,True,BTCUSDT,2024-03-01
+p=0.9: flips constant within each 100 ms block,True,BTCUSDT,2024-03-01
+p=0.9: flip share within 4 s.e. of 1 - p (0.0994),True,BTCUSDT,2024-03-01
+p=0.9: same seed gives the same flips,True,BTCUSDT,2024-03-01
+p=0.9: seeds 0 and 1 differ,True,BTCUSDT,2024-03-01
+p=0.8: flips constant within each 100 ms block,True,BTCUSDT,2024-03-01
+p=0.8: flip share within 4 s.e. of 1 - p (0.2001),True,BTCUSDT,2024-03-01
+p=0.8: same seed gives the same flips,True,BTCUSDT,2024-03-01
+p=0.8: seeds 0 and 1 differ,True,BTCUSDT,2024-03-01
+p=0.7: flips constant within each 100 ms block,True,BTCUSDT,2024-03-01
+p=0.7: flip share within 4 s.e. of 1 - p (0.3002),True,BTCUSDT,2024-03-01
+p=0.7: same seed gives the same flips,True,BTCUSDT,2024-03-01
+p=0.7: seeds 0 and 1 differ,True,BTCUSDT,2024-03-01
+p=0.6: flips constant within each 100 ms block,True,BTCUSDT,2024-03-01
+p=0.6: flip share within 4 s.e. of 1 - p (0.4008),True,BTCUSDT,2024-03-01
+p=0.6: same seed gives the same flips,True,BTCUSDT,2024-03-01
+p=0.6: seeds 0 and 1 differ,True,BTCUSDT,2024-03-01
