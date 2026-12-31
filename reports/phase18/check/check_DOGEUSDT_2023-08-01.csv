@@ -1,0 +1,17 @@
+item,identical,symbol,date
+S0 h=None L=5 pessimistic: fills = Phase 17,True,DOGEUSDT,2023-08-01
+F h=500 L=5 pessimistic: fills = Phase 17,True,DOGEUSDT,2023-08-01
+S0 h=None L=5 proportional: fills = Phase 17,True,DOGEUSDT,2023-08-01
+F h=500 L=5 proportional: fills = Phase 17,True,DOGEUSDT,2023-08-01
+next-move sign = direct loop on 200 grid points,True,DOGEUSDT,2023-08-01
+next-move sign agrees with the realised 500 ms sign where non-zero (0.983),True,DOGEUSDT,2023-08-01
+D p=1.0: same seed gives the same signal,True,DOGEUSDT,2023-08-01
+D p=1.0: seeds 0 and 1 differ,True,DOGEUSDT,2023-08-01
+D p=1.0: act rate within 0.01 of the oracle's (0.0913 vs 0.0913),True,DOGEUSDT,2023-08-01
+D p=1.0: share of act points where the mid really moves within h (0.098; oracle base rate 0.091),True,DOGEUSDT,2023-08-01
+D p=1: side = next-move sign wherever it acts,True,DOGEUSDT,2023-08-01
+D p=0.5: same seed gives the same signal,True,DOGEUSDT,2023-08-01
+D p=0.5: seeds 0 and 1 differ,True,DOGEUSDT,2023-08-01
+D p=0.5: act rate within 0.01 of the oracle's (0.0913 vs 0.0913),True,DOGEUSDT,2023-08-01
+D p=0.5: share of act points where the mid really moves within h (0.092; oracle base rate 0.091),True,DOGEUSDT,2023-08-01
+D p=0.5: side right within 0.02 of 0.5 (0.5002),True,DOGEUSDT,2023-08-01
