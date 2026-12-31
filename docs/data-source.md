@@ -66,6 +66,30 @@ Checked on 2026-12-03/04 from this project's build environment.
   seem to be merged. Features that sum over events (OFI) may differ
   between the two feeds. A later-regime test would need overlap days in
   both feeds to measure this.
+* **First overlap day: the feeds carry the same updates; only the clock
+  differs** (BTCUSDT 2023-06-01, measured 2026-12-31,
+  `reports/feeds/feed_comparison.csv`).
+  * Both files have 11,395,780 raw rows. **The "about a third of the
+    updates" estimate above is wrong for this day.** It compared different
+    days (2024-04-01 against 2024-03-01). Whether the feed became thinner
+    later is not known.
+  * Tardis.dev's `timestamp` is the archive's `event_time` (median offset
+    0 ms, within ±2 ms for 98% of rows), not its `transaction_time` (median
+    offset 4 ms). The code had assumed the opposite (`qml.tardis_feed`,
+    corrected).
+  * `local_timestamp − timestamp` has a median of 3 ms but a 99th
+    percentile of 315 ms and a maximum of 4.7 s. It is above 500 ms in 227
+    seconds of the day, during bursts, when the collector falls behind.
+  * On Tardis.dev's capture clock, the 100 ms forward return correlates
+    only 0.57 with the archive's (sign agreement 99.0%). On its exchange
+    clock (`clock="exchange"`), the mid is the same on 99.9% of the 100 ms
+    grid; OBI correlates 0.9993, 100 ms OFI 0.9985, the 100 ms return
+    0.954 and the 1 s return 0.995.
+  * So a later-regime test on Tardis.dev files can use the exchange clock
+    and stay comparable with the archive panels. The capture clock is a
+    real receiver's clock: its multi-second backlogs fall in the bursts,
+    when adverse selection is worst, and the simulator's constant latency
+    does not model them.
 * `scripts/fetch_tardis_free.py` downloads free files (default:
   `binance-futures` `book_ticker` and `trades`, nine contracts,
   2024-04 … 2026-12). It records each file's SHA-256 in a manifest and

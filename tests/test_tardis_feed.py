@@ -44,3 +44,17 @@ def test_compare_feeds_identical_grids():
     out = m.compare(g, g.copy())
     assert out["n_grid_common"] == 50 and out["same_mid_share"] == 1.0
     assert abs(out["corr_obi"] - 1) < 1e-12 and out["sign_agree_ret_100ms"] == 1.0
+
+
+def test_apply_clock(tmp_path):
+    import pytest
+    p = tmp_path / "BTCUSDT_2024-04-01.csv.gz"
+    with gzip.open(p, "wt") as f:
+        f.write(ROWS)
+    df = tardis_feed.load_book_ticker(p)
+    assert tardis_feed.apply_clock(df, "local") is df
+    ex = tardis_feed.apply_clock(df, "exchange")
+    assert ex["local_timestamp"].tolist() == df["timestamp"].tolist()
+    assert df["local_timestamp"].tolist()[0] == 1711929600009940  # input unchanged
+    with pytest.raises(ValueError):
+        tardis_feed.apply_clock(df, "event")

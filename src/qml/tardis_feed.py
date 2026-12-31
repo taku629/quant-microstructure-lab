@@ -5,16 +5,23 @@ The free files (first day of each month, no API key) are fetched by
 ``exchange, symbol, timestamp, local_timestamp, ask_amount, ask_price,
 bid_price, bid_amount``.
 
-* ``timestamp`` is the exchange time (µs; ms precision). Its offset to
-  ``local_timestamp`` (median ≈ 5 ms on BTCUSDT 2024-04-01) matches the
-  archive's ``event_time − transaction_time``, so it plays the role of the
-  archive's ``transaction_time``.
+* ``timestamp`` is the exchange time (µs; ms precision). On the one day
+  both feeds cover (BTCUSDT 2023-06-01) it is the archive's ``event_time``
+  (median offset 0 ms, within ±2 ms for 98% of rows), **not** its
+  ``transaction_time`` (median offset 4 ms). An earlier version of this
+  docstring said the opposite.
 * ``local_timestamp`` is when Tardis.dev's collector received the message
-  (µs). It is the observation clock here, in place of the archive's
-  ``event_time``. The two clocks differ by network latency, so features on
-  the two feeds are not expected to be identical.
-* The feed is thinner than the archive (about a third of the rows on the
-  days measured; docs/data-source.md), so event sums such as OFI may differ.
+  (µs). ``local_timestamp − timestamp`` is network and collector delay: a
+  median of 3 ms on 2023-06-01, but seconds during bursts (up to 4.7 s; above
+  500 ms in 227 seconds of the day), when the collector falls behind.
+* ``clock`` in :func:`load_day` chooses the observation clock:
+  ``"local"`` (default) uses ``local_timestamp``, a real receiver's clock
+  with its backlogs; ``"exchange"`` uses ``timestamp``, the same clock as the
+  archive pipeline. With ``"exchange"`` the publication delay is 0, so trades
+  are aligned on their own time without the archive's ~4 ms offset.
+* On 2023-06-01 the two files have the same number of raw rows
+  (11,395,780). The earlier estimate of "about a third of the rows" compared
+  different days (docs/data-source.md).
 
 :func:`load_day` returns the same ``(book, trades, info)`` triple as
 :func:`qml.panel.load_day`, with trades from data.binance.vision, so
@@ -48,9 +55,23 @@ def load_book_ticker(path: Path) -> pd.DataFrame:
     return df
 
 
+def apply_clock(df: pd.DataFrame, clock: str) -> pd.DataFrame:
+    """Set the observation clock: ``local`` keeps ``local_timestamp``; ``exchange`` copies
+    ``timestamp`` into it (capture order ``seq`` stays the tie breaker)."""
+    if clock == "local":
+        return df
+    if clock != "exchange":
+        raise ValueError(f"clock must be 'local' or 'exchange', not {clock!r}")
+    df = df.copy()
+    df["local_timestamp"] = df["timestamp"]
+    return df
+
+
 def load_day(date: dt.date, root: Path, symbol: str = "BTCUSDT",
-             tick: float | None = panel.TICK) -> tuple[pd.DataFrame, pd.DataFrame, dict]:
+             tick: float | None = panel.TICK, clock: str = "local") -> tuple[pd.DataFrame, pd.DataFrame, dict]:
     """Like :func:`qml.panel.load_day`, with the book from a local Tardis.dev file.
+
+    ``clock`` is ``"local"`` or ``"exchange"`` (see the module docstring).
 
     The book file is never downloaded here (the free quota is scarce): it
     must already be in ``root/raw/tardis/``.
@@ -59,7 +80,7 @@ def load_day(date: dt.date, root: Path, symbol: str = "BTCUSDT",
     if not bpath.exists():
         raise FileNotFoundError(f"{bpath} not found; fetch it with scripts/fetch_tardis_free.py")
     tpath = binance_archive.download("futures/um", "trades", symbol, date, root)
-    df = load_book_ticker(bpath)
+    df = apply_clock(load_book_ticker(bpath), clock)
     inferred = {}
     if tick is None:
         tick, share = ticks.infer_tick(np.concatenate([df["bid_price"].to_numpy(), df["ask_price"].to_numpy()]))
@@ -69,7 +90,7 @@ def load_day(date: dt.date, root: Path, symbol: str = "BTCUSDT",
     book, brep = validate_and_clean(df)
     del df
     tr, trep = trades.validate_trades(binance_archive.load_futures_trades(tpath))
-    return book, tr, inferred | {"book_source": "tardis book_ticker",
+    return book, tr, inferred | {"book_source": "tardis book_ticker", "clock": clock,
                                  "n_off_tick_quotes_dropped": int(off.sum()),
                                  "book_cleaning": brep.to_dict(), "trade_validation": trep.to_dict(),
                                  "book_ticker_sha256": data.sha256(bpath),

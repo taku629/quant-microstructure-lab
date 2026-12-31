@@ -21,8 +21,12 @@ one row to ``reports/feeds/feed_comparison.csv``:
     where their sign agrees.
 
 Each grid is sampled on its own observation clock: the archive's
-``event_time`` and Tardis.dev's capture time, a few ms later. Even identical
-updates would therefore not give a same-mid share of 1.
+``event_time`` and Tardis.dev's capture time, a few ms later, and seconds
+later when the collector falls behind in bursts. Even identical updates
+would therefore not give a same-mid share of 1. The ``exchange_clock_*``
+columns repeat the comparison with the Tardis.dev file on its exchange
+``timestamp``, which is the archive's ``event_time``; they isolate the
+effect of the clock from the content of the two feeds.
 
 Usage:
 
@@ -119,6 +123,13 @@ def main(argv: list[str] | None = None) -> int:
                    "tardis_delay_ms_median": st["delta_pub_ms_median"],
                    "archive_sha256": sa["bookticker_sha256"], "tardis_sha256": st["book_ticker_sha256"]}
             row |= compare(ga, gt)
+            # the same Tardis.dev file on its exchange clock (= the archive's event_time)
+            dx = panel.build_day(d, root, s, tick=None,
+                                 loader=lambda *x, **k: tardis_feed.load_day(*x, clock="exchange", **k))
+            row |= {f"exchange_clock_{k}": v for k, v in compare(ga, dx.grid).items()}
+            row |= {"tardis_delay_ms_p99": st["delta_pub_ms_p99"]}
+            del dx, ga, gt
+            gc.collect()
             rows.append(row)
             pd.DataFrame(rows).to_csv(out / "feed_comparison.csv", index=False)
             if not a.keep_raw:  # zips this run downloaded (0.3–0.6 GB each); cached ones are kept
