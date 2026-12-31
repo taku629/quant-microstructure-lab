@@ -116,7 +116,7 @@ All at L = 5 ms. Each must hold **under both queue models**.
   less, and cancels cost queue position. If withdrawing at random is
   already worth something, T − N is smaller than T − S0.
 * **H84 is about even.** Where D acts, the mid moves within h only at the
-  base rate (about a quarter of points at h = 500 ms on the day checked).
+  base rate (median 13% of points at h = 500 ms; see "Check results").
   Elsewhere the next move may come long after the quote's risk has passed.
 * **H85 is likely.** Phase 17's oracle needed both timing and about 90%
   direction accuracy at 500 ms to earn per fill.
@@ -191,5 +191,25 @@ and 17. S0 and F reproduce Phase 17. Every T, D and N cell is new.
 
 ## Check results
 
-Pending: filled in from `reports/phase18/check_vs_phase17.csv` before this
-plan is final.
+**Passed: 1,152 of 1,152 items identical over all 72 symbol-days**
+(`reports/phase18/check_vs_phase17.csv`; one file per symbol-day in
+`reports/phase18/check/`). Every symbol-day passed all 16 items:
+* S0 and the perfect oracle at h = 500 ms reproduce Phase 17's fills under
+  both queue models;
+* the next-move sign equals the direct loop;
+* D's signal repeats with the same seed, differs between seeds, keeps the
+  oracle's act rate, uses the next-move sign at p = 1 and is right half the
+  time at p = 0.5.
+
+Reported without a pass mark (h = 500 ms, over 72 symbol-days, min /
+median / max):
+* where D(1) acts, the mid moves within h on 0.025 / 0.127 / 0.77 of the
+  points, against the oracle's base rate of 0.024 / 0.134 / 0.749. The
+  rotation removes the alignment with the moves.
+* the next-move sign agrees with the sign of the 500 ms return on
+  0.769 / 0.983 / 0.999 of the points where that return is non-zero.
+
+The base rate varies widely across contracts, from about 2% to 75% of grid
+points. On large-tick contracts the mid rarely moves within 500 ms.
+
+No T, D or N cell has been simulated.
