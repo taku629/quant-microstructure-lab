@@ -63,6 +63,7 @@ days.
 | A two-sided quoter at the touch loses, and the 100 ms forecast cannot rescue it | Phase 7: −0.58 to −1.09 bps per fill on every contract. Phases 7–8: withdrawing the side predicted to be picked off helps on no contract and is significantly worse on 4–6 of 9, with ridge, trees or CNN | no (simulated) |
 | Perfect foresight pays a quoter at the touch only through fresh signals and cancels | Phase 16: the quoter breaks even between 100 ms and 500 ms of perfect foresight. A fresh (10 ms) perfect 100 ms signal with a 1 ms round trip roughly breaks even; keeping resting orders gives back most of any gain | no (simulated, Phase 7's days) |
 | Break-even needs 200–300 ms of perfect foresight, or about 90% accuracy at 500 ms | Phase 17: a perfect oracle earns from h = 300 ms (1–5 ms round trip; 200 ms is marginal); no 100 ms oracle earns at any accuracy; at 500 ms a positive lower end needs p ≥ 0.9, and p = 0.7 loses. The error model keeps the timing of moves, so these are upper bounds, and Phase 7's real forecast (hit rate 0.83) did not beat S0 | no (simulated, Phase 7's days) |
+| The oracle's value needs timing and direction together | Phase 18 (h = 500 ms, L = 5 ms): timing alone beats S0 by +0.13 / +0.17 bps per fill, direction alone (next-move sign, 100% right) by +0.05 / +0.08, against +1.68 / +1.37 for the full oracle; a direction signal 80% right is slightly worse than S0; withdrawing at random costs 0.05 / 0.09 | no (simulated, Phase 7's days) |
 | Reacting to the public feed puts an order far back in the queue | Phase 5: at 1 ms already behind 2–9× the queue that created the level | no |
 
 ## 2. Overturned or fragile
@@ -81,6 +82,7 @@ result first reported was later weakened or reversed.
 | Larger-tick contracts are more predictable and give better passive fills | Both reversed: BTC and ETH are the most predictable at 100 ms, and passive fills are worse on large-tick contracts | Phase 4 |
 | Even a perfect 100 ms signal loses 0.24–0.65 bps per fill | Mostly the staleness of Phase 7's oracle: its signal was refreshed every 100 ms, so half its window had passed on average. Refreshed every 10 ms with a 1 ms round trip it loses 0.20 / 0.07 bps per fill and breaks even per day | Phase 7 → Phase 16 |
 | Phase 17's plan: a real forecast's errors fall on small moves, so they cost less than an oracle's at the same hit rate | Phase 7's forecast has a sign hit rate of 0.83 and did not beat S0; an oracle at p = 0.8 beats S0 by +0.30 / +0.33. Post hoc and confounded (the oracle knows when the mid moves, refreshes every 10 ms), so a pointer, not a result | Phase 17 |
+| Phase 17: every degraded oracle beats S0, so a noisy 500 ms signal (p = 0.6) is worth +0.27 / +0.30 | About half of that is timing the moves, which a flip never removes. At p = 0.5 (timing only) the gain is +0.13 / +0.17; direction without timing is worth +0.05 / +0.08 even when always right | Phase 17 → Phase 18 |
 
 **Lesson.** Per-contract count rules ("significant on ≥ 7 of 9") with
 8 test days mostly measure statistical power. Which contracts miss changes

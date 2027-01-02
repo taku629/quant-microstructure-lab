@@ -15,10 +15,10 @@ predictability, latency, and transaction costs (simulated, never live).
   [phase 9](docs/results-phase9.md), [phase 10](docs/results-phase10.md),
   [phase 11](docs/results-phase11.md), [phase 12](docs/results-phase12.md),
   [phase 13](docs/results-phase13.md), [phase 14](docs/results-phase14.md),
-  [phase 15](docs/results-phase15.md) [phase 16](docs/results-phase16.md) and [phase 17](docs/results-phase17.md), including the hypotheses that were
+  [phase 15](docs/results-phase15.md) [phase 16](docs/results-phase16.md) [phase 17](docs/results-phase17.md) and [phase 18](docs/results-phase18.md), including the hypotheses that were
   **not** supported.
 
-**Status: Phase 17 complete.** What the seventeen phases established, what was
+**Status: Phase 18 complete.** What the eighteen phases established, what was
 overturned and what is untested: [docs/synthesis.md](docs/synthesis.md). Phase 1: data pipeline and descriptive/univariate
 analysis on one day. Phase 2: trades, trade-flow imbalance, Stoikov micro-price,
 ridge models with bootstrap CIs, cost break-even, tick-by-tick vs conflated feeds.
@@ -66,6 +66,9 @@ varied one at a time on Phase 7's quoter.
 Phase 17: how much foresight, and how accurate, the same quoter needs to
 break even: horizons of 100–500 ms and an oracle whose sign is right only
 with probability p.
+Phase 18: how much of that oracle's value is knowing *when* the mid moves
+and how much is knowing *which way*, separated with timing-only,
+direction-only and no-information signals on the same quoter.
 No further phase is started. See [docs/research-plan.md](docs/research-plan.md).
 
 ## Reproduce Phase 1 (Ubuntu / WSL2)

@@ -161,5 +161,10 @@ pipeline; it is **not** enough for general conclusions.
   probability p. A perfect oracle earns from about 200–300 ms; no 100 ms
   oracle earns; at 500 ms a positive lower end needs p ≥ 0.9. The error
   model keeps the timing of moves, so these are upper bounds.
+* **Phase 18 (done, see [phase18-plan.md](phase18-plan.md), [results-phase18.md](results-phase18.md)).**
+  Timing versus direction: timing-only, direction-only and no-information
+  signals on the same quoter. Each alone is worth a small fraction of the
+  oracle's gain (timing +0.13 / +0.17, direction +0.05 / +0.08 bps per fill
+  against S0 at 500 ms); the value is in having both at once.
 * **Later phases (not started; need approval).** Depth beyond L1, other
   venues, larger models. No live trading, ever.

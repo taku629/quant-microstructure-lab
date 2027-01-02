@@ -477,10 +477,17 @@ by horizon, refresh, latency and action (item 72).
 Phase 17 (implemented; plan in [phase17-plan.md](phase17-plan.md), results
 in [results-phase17.md](results-phase17.md)): break-even foresight (item 130).
 
-132. **sim: timing versus direction** — the degraded oracle still knows when
-     the mid moves (flips never turn a zero into a move). A p = 0.5 cell, or
-     an error model in which zeros can become moves, would separate the two
-     — `sim`, `research`
+132. ~~**sim: timing versus direction**~~ — done in Phase 18 (P18-1 …
+     P18-3): timing alone recovers 8–12% of the oracle's gain over S0,
+     direction alone 3–6%; the rest needs both together
 
-Phase 18+ (do **not** start without approval): multi-level depth (Tardis.dev
+Phase 18 (implemented; plan in [phase18-plan.md](phase18-plan.md), results
+in [results-phase18.md](results-phase18.md)): timing versus direction
+(item 132).
+
+133. **sim: queue position after a cancel** — withdrawing at random makes
+     adverse selection worse (Phase 18, N − S0); whether this is the loss of
+     queue priority on re-entry is untested — `sim`, `research`
+
+Phase 19+ (do **not** start without approval): multi-level depth (Tardis.dev
 free files, once the anonymous quota allows), other venues, larger models.

@@ -1,0 +1,5 @@
+hypothesis,comparison,criterion,pessimistic mean,pessimistic lo,pessimistic hi,proportional mean,proportional lo,proportional hi,holds
+H82,timing alone beats always quoting: T(h = 500) − S0 > 0,pooled lower end > 0 under both queue models,0.12836830463683493,0.11200012521602333,0.14473648405764655,0.16700311809410204,0.14430819010233945,0.18969804608586463,True
+H83,"timing is information, not the act of withdrawing: T(h = 500) − N(h = 500) > 0",pooled lower end > 0 under both queue models,0.17653025068955913,0.15978684014750025,0.19327366123161802,0.253177501960257,0.22798368499010532,0.27837131893040873,True
+H84,"direction without timing has value: D(h = 500, p = 1) − N(h = 500) > 0",pooled lower end > 0 under both queue models,0.09501743683806331,0.07806130539518075,0.11197356828094587,0.1625528963382896,0.14012155924864755,0.18498423342793163,True
+H85,"perfect direction without timing still loses: D(h = 500, p = 1) PnL per fill < 0",pooled upper end < 0 under both queue models,-0.847421665957507,-0.9138031425613504,-0.7810401893536636,-0.6460686862311427,-0.7248766537509775,-0.5672607187113078,True
